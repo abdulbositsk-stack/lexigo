@@ -1,0 +1,17 @@
+/* Additions for the Vue app. Kept in the legacy visual language. */
+
+/* Battle arena overrides the legacy app injected at runtime. */
+.arena-card{padding:28px 18px!important}.arena-word{font-size:clamp(42px,8vw,82px)!important;line-height:1.06!important}.arena-word-num{font-size:15px!important}.arena-reveal{font-size:clamp(20px,3vw,30px)!important;padding:16px!important}.arena-marks button{font-size:18px!important;padding:16px 25px!important}
+
+
+/* Header account chip + sync indicator */
+.app-header { gap: 10px; }
+.app-title { min-width: 0; }
+.account-chip { margin-left: auto; flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 700; text-decoration: none; color: var(--text2); background: var(--surface); border: 1px solid var(--border2); box-shadow: 0 2px 8px rgba(13,27,62,.08); cursor: pointer; }
+.account-chip:hover { color: var(--blue-text); border-color: var(--blue-border); }
+.sync-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--text3); }
+.sync-dot.synced { background: #2fb865; }
+.sync-dot.syncing { background: #f0bb4e; }
+.sync-dot.error { background: #e0716a; }
+@media (max-width: 560px) { .account-chip .account-name { display: none; } }
+.account-chip.compact .account-name { display: none; }

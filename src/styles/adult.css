@@ -1,0 +1,556 @@
+/* ============================================================
+     MODE SELECTION SCREEN (shown when LexiGo opens)
+     Neutral by design — it belongs to neither Kids nor Adult theme.
+     ============================================================ */
+  .mode-select-screen {
+    position: fixed; inset: 0; z-index: 400;
+    display: none; align-items: center; justify-content: center;
+    background:
+      radial-gradient(1100px 600px at 15% -10%, rgba(86,108,214,0.28), transparent 60%),
+      radial-gradient(900px 560px at 110% 115%, rgba(140,102,214,0.22), transparent 55%),
+      linear-gradient(160deg, #0a0f22 0%, #101a3a 55%, #0c1226 100%);
+    overflow-y: auto; padding: 28px 16px;
+  }
+  #sec-mode-select.active .mode-select-screen { display: flex; }
+  .mode-select-screen::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0.5;
+    background-image: linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+    background-size: 44px 44px;
+    -webkit-mask-image: radial-gradient(closest-side at 50% 40%, #000 30%, transparent 100%);
+            mask-image: radial-gradient(closest-side at 50% 40%, #000 30%, transparent 100%);
+  }
+  .ms-inner { position: relative; z-index: 1; width: 100%; max-width: 780px; text-align: center; animation: ms-in 0.5s ease both; }
+  @keyframes ms-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  .ms-brand { font-family: 'Poppins','Inter',sans-serif; font-weight: 800; font-size: 44px; letter-spacing: 0.14em; color: #f2f5ff; }
+  .ms-brand-lexi { color: #8fb2ff; }
+  .ms-brand-go { color: #ffc37a; }
+  .ms-tagline { font-size: 13px; letter-spacing: 0.28em; text-transform: uppercase; color: #7f8db8; margin-top: 6px; }
+  .ms-title { font-family: 'Inter','Nunito',sans-serif; font-weight: 600; font-size: 17px; color: #c7d2ef; margin: 34px 0 18px; }
+  .ms-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; text-align: left; }
+  @media (max-width: 640px) { .ms-cards { grid-template-columns: 1fr; } }
+  .ms-card {
+    position: relative; display: flex; flex-direction: column; gap: 7px;
+    padding: 24px 22px 20px; border-radius: 20px; cursor: pointer; text-align: left;
+    border: 1px solid rgba(148,163,203,0.22); color: #eef2fb;
+    background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+    box-shadow: 0 18px 44px rgba(0,0,0,0.35);
+    transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    font-family: 'Inter','Nunito',sans-serif;
+  }
+  .ms-card:hover, .ms-card:focus-visible { transform: translateY(-4px); outline: none; }
+  .ms-card:active { transform: translateY(-1px) scale(0.99); }
+  .ms-card-kids:hover, .ms-card-kids:focus-visible { border-color: rgba(255,180,90,0.65); box-shadow: 0 22px 54px rgba(0,0,0,0.4), 0 0 0 1px rgba(255,180,90,0.35); }
+  .ms-card-adult:hover, .ms-card-adult:focus-visible { border-color: rgba(126,150,235,0.7); box-shadow: 0 22px 54px rgba(0,0,0,0.4), 0 0 0 1px rgba(126,150,235,0.4); }
+  .ms-card::after {
+    content: ''; position: absolute; left: 0; right: 0; top: 0; height: 4px;
+    border-radius: 20px 20px 0 0;
+  }
+  .ms-card-kids::after { background: linear-gradient(90deg, #ff9a3d, #ffc37a); }
+  .ms-card-adult::after { background: linear-gradient(90deg, #5a6fce, #8f7cc9); }
+  .ms-card-icon { font-size: 30px; line-height: 1; }
+  .ms-card-adult .ms-card-icon { filter: grayscale(0.35); }
+  .ms-card-name { font-weight: 800; font-size: 21px; letter-spacing: -0.01em; }
+  .ms-card-sub { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: #93a0c8; }
+  .ms-card-kids .ms-card-sub { color: #e8b98a; }
+  .ms-card-adult .ms-card-sub { color: #9aa9e6; }
+  .ms-card-desc { font-size: 13px; line-height: 1.55; color: #b9c3e0; margin-top: 2px; min-height: 42px; }
+  .ms-card-cta { margin-top: 10px; font-size: 13px; font-weight: 700; }
+  .ms-card-kids .ms-card-cta { color: #ffc37a; }
+  .ms-card-adult .ms-card-cta { color: #9db1ff; }
+  .ms-foot { margin-top: 22px; font-size: 12px; color: #6d7aa3; }
+
+  /* Elements only shown in Teens/Adult mode */
+  body:not(.adult-mode) .adult-only { display: none !important; }
+
+  /* ============================================================
+     TEENS / ADULT THEME
+     A complete visual re-skin, scoped to body.adult-mode.
+     Same markup, same functionality — different presentation.
+     Palette: dark navy · charcoal · white · muted blue · muted purple.
+     ============================================================ */
+  body.adult-mode {
+    /* GRAPHITE & GOLD — warm charcoal surfaces, champagne-gold primary,
+       teal for success. Tokens cascade to every descendant using var(). */
+    --surface: rgba(255,244,224,0.055);
+    --surface2: rgba(255,244,224,0.10);
+    --border: rgba(236,214,178,0.15);
+    --border2: rgba(236,214,178,0.20);
+    --text: #f3efe7;
+    --text2: #cfc6b6;
+    --text3: #9a9080;
+    --blue-bg: rgba(233,196,106,0.13);
+    --blue-text: #e9c46a;
+    --blue-border: rgba(233,196,106,0.5);
+    --green-bg: rgba(74,190,156,0.14);
+    --green-text: #6bdcba;
+    --green-border: rgba(74,190,156,0.45);
+    --red-bg: rgba(226,110,94,0.14);
+    --red-text: #f09488;
+    --red-border: rgba(226,110,94,0.45);
+    --amber-bg: rgba(233,196,106,0.14);
+    --amber-text: #e9c46a;
+    --amber-border: rgba(233,196,106,0.5);
+    --radius: 18px;
+    --radius-sm: 12px;
+    --shadow: 0 14px 44px rgba(0,0,0,0.5), 0 2px 10px rgba(0,0,0,0.4);
+    --glass: rgba(26,23,19,0.66);
+    --glass-border: rgba(236,214,178,0.14);
+    background:
+      radial-gradient(1100px 640px at 10% -6%, rgba(233,196,106,0.10), transparent 58%),
+      radial-gradient(950px 600px at 106% 110%, rgba(74,190,156,0.09), transparent 55%),
+      linear-gradient(168deg, #141210 0%, #1c1915 52%, #131110 100%);
+    color: var(--text);
+  }
+  /* The Kids painted wallpaper (#bg-img) and cartoon logo are fixed layers
+     that sit outside the page sections — hide them so the adult photo
+     backdrop (set on body.adult-mode) shows on every Teens/Adults page. */
+  body.adult-mode #bg-img, body.adult-mode #brand-logo { display: none; }
+
+  /* --- Typography: Inter for UI, a quiet serif for headwords --- */
+  body.adult-mode,
+  body.adult-mode input,
+  body.adult-mode textarea,
+  body.adult-mode button,
+  body.adult-mode .btn,
+  body.adult-mode .nav-tab,
+  body.adult-mode .import-toggle {
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  body.adult-mode select { font-family: 'Inter', ui-sans-serif, system-ui, sans-serif !important; }
+  body.adult-mode .app-title,
+  body.adult-mode .class-bar-name,
+  body.adult-mode .class-card-name,
+  body.adult-mode .timer-count,
+  body.adult-mode .word-back-meaning,
+  body.adult-mode .next-student-name,
+  body.adult-mode .qsend-head-title,
+  body.adult-mode .gp-summary-num,
+  body.adult-mode .gp-bar-name,
+  body.adult-mode .gp-bar-pct,
+  body.adult-mode .review-badge,
+  body.adult-mode .add-form-title,
+  body.adult-mode .stat-num,
+  body.adult-mode .section-title {
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: -0.01em;
+  }
+  /* Exported reports keep their own (light, print-oriented) design in both modes */
+  body.adult-mode .gp-report, body.adult-mode .gp-report * { font-family: 'Nunito', sans-serif; }
+
+  /* --- App frame --- */
+  body.adult-mode .app-wrap {
+    background: rgba(13,18,38,0.55);
+  }
+  @media (min-width: 760px) {
+    body.adult-mode .app-wrap {
+      background: rgba(13,18,38,0.66);
+      border: 1px solid rgba(148,163,203,0.16);
+      box-shadow: 0 26px 80px rgba(0,0,0,0.55), 0 4px 18px rgba(0,0,0,0.35);
+    }
+  }
+  body.adult-mode.menu-page .app-wrap { background: transparent; border: none; box-shadow: none; }
+
+  body.adult-mode .app-header {
+    background: rgba(9,13,29,0.85);
+    border: 1px solid rgba(148,163,203,0.14);
+    box-shadow: 0 6px 22px rgba(0,0,0,0.35);
+  }
+  body.adult-mode .app-title { font-weight: 700; letter-spacing: 0.01em; color: #dfe6f7; }
+  body.adult-mode .inline-brand-lexi { color: #8fa8ef; }
+  body.adult-mode .inline-brand-go { color: #b39ce8; }
+  body.adult-mode .nav-tab { background: rgba(148,163,203,0.10); border-color: rgba(148,163,203,0.20); color: #b6c1de; }
+  body.adult-mode .nav-tab:hover { background: rgba(148,163,203,0.18); color: #eef2fb; }
+  body.adult-mode .nav-tab.active { background: linear-gradient(135deg, #3c4c94, #56609e); color: #ffffff; border-color: transparent; }
+  body.adult-mode .header-quote { color: #b6c1de; font-style: normal; font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; letter-spacing: 0.01em; }
+  body.adult-mode .quick-tab { background: rgba(148,163,203,0.10); border-color: rgba(148,163,203,0.20); color: #b6c1de; }
+  body.adult-mode .quick-tab:hover { background: rgba(148,163,203,0.18); color: #eef2fb; }
+  body.adult-mode .quick-tab.active { background: linear-gradient(135deg, #3c4c94, #56609e); color: #ffffff; border-color: transparent; }
+
+  body.adult-mode .home-menu-btn { background: rgba(20,27,52,0.92); border: 1px solid rgba(148,163,203,0.22); }
+  body.adult-mode .home-menu-btn:hover { background: rgba(32,41,76,0.95); }
+
+  /* --- Cards, panels, lists --- */
+  body.adult-mode .card,
+  body.adult-mode .add-form,
+  body.adult-mode .import-form,
+  body.adult-mode .class-bar,
+  body.adult-mode .select-toolbar,
+  body.adult-mode .empty-state,
+  body.adult-mode .stat-card,
+  body.adult-mode .gp-summary-card {
+    background: linear-gradient(180deg, rgba(148,163,203,0.075), rgba(148,163,203,0.035));
+    border-color: rgba(148,163,203,0.18);
+    box-shadow: 0 10px 30px rgba(2,6,18,0.35);
+  }
+  body.adult-mode .class-card {
+    background: linear-gradient(180deg, rgba(148,163,203,0.09), rgba(148,163,203,0.04));
+    border-color: rgba(148,163,203,0.20);
+  }
+  body.adult-mode .class-card:hover { box-shadow: 0 16px 40px rgba(0,0,0,0.45); border-color: rgba(126,150,235,0.45); }
+  body.adult-mode .class-card-actions .btn-icon { background: rgba(20,27,52,0.85); border-color: rgba(148,163,203,0.25); color: var(--text2); }
+  body.adult-mode .class-card-actions .btn-icon:hover { background: rgba(32,41,76,0.95); }
+  body.adult-mode .class-add-card { background: rgba(148,163,203,0.05); border-color: rgba(148,163,203,0.30); }
+  body.adult-mode .class-add-card:hover { background: rgba(148,163,203,0.10); border-color: #6f8dd8; }
+  body.adult-mode .wli { background: rgba(148,163,203,0.07); border-color: rgba(148,163,203,0.16); }
+  body.adult-mode .wli:hover { box-shadow: 0 6px 18px rgba(0,0,0,0.35); border-color: rgba(126,150,235,0.4); }
+  body.adult-mode .wli.selected { background: rgba(111,141,216,0.14); }
+  body.adult-mode .edit-row { background: rgba(148,163,203,0.07); border-color: rgba(148,163,203,0.2); }
+  body.adult-mode .history-row { background: rgba(148,163,203,0.06); }
+  body.adult-mode .next-student-box { background: rgba(148,163,203,0.09); }
+  /* Student names were low-contrast (near-white text on a translucent white
+     chip) — give them a proper dark, high-contrast, elegant treatment. */
+  body.adult-mode .roster-chip {
+    background: rgba(111,141,216,0.14);
+    border: 1px solid rgba(148,163,203,0.35);
+    color: #f3f6ff;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+  body.adult-mode .roster-chip.used { opacity: 0.5; }
+  body.adult-mode .roster-chip .roster-x {
+    background: rgba(148,163,203,0.22); color: #dfe6f7;
+  }
+  body.adult-mode .roster-chip .roster-x:hover { background: var(--red-bg); color: var(--red-text); }
+  body.adult-mode .next-student-name { color: #ffffff; text-shadow: 0 1px 8px rgba(111,141,216,0.35); }
+  body.adult-mode .roster-empty { color: var(--text3); }
+  body.adult-mode .import-preview-item { background: rgba(148,163,203,0.08); color: var(--text2); }
+  body.adult-mode .example-bubble { background: rgba(148,163,203,0.08); font-size: 18px; }
+  body.adult-mode .ai-tool-menu { background: #141b34; border: 1px solid rgba(148,163,203,0.25); box-shadow: 0 14px 34px rgba(0,0,0,0.5); }
+  body.adult-mode .ai-tool-menu button { color: var(--text2); }
+  body.adult-mode .ai-tool-menu button:hover { background: rgba(111,141,216,0.16); color: #dfe6f7; }
+  body.adult-mode .gp-chip { background: rgba(148,163,203,0.09); border-color: rgba(148,163,203,0.22); color: var(--text2); }
+  body.adult-mode .gp-chip:hover { background: rgba(148,163,203,0.16); }
+  body.adult-mode .gp-chip.active { background: linear-gradient(135deg, #3c4c94, #5867b8); }
+  body.adult-mode .gp-bar-track { background: rgba(148,163,203,0.14); }
+  body.adult-mode .gp-tier-none { background: repeating-linear-gradient(45deg, rgba(148,163,203,0.18), rgba(148,163,203,0.18) 6px, rgba(148,163,203,0.10) 6px, rgba(148,163,203,0.10) 12px); }
+  body.adult-mode .gp-pct-high { color: #7ed0a5; }
+  body.adult-mode .gp-pct-med { color: #dcb27a; }
+  body.adult-mode .gp-pct-low { color: #e59a94; }
+
+  /* --- Inputs --- */
+  body.adult-mode input[type="text"],
+  body.adult-mode input[type="number"],
+  body.adult-mode input[type="password"],
+  body.adult-mode .import-paste-area,
+  body.adult-mode select,
+  body.adult-mode textarea {
+    background: rgba(8,12,26,0.55);
+    color: var(--text);
+    border: 1px solid rgba(148,163,203,0.24);
+    border-radius: 10px;
+  }
+  body.adult-mode input::placeholder, body.adult-mode textarea::placeholder { color: #64719a; }
+  body.adult-mode input[type="text"]:focus,
+  body.adult-mode .import-paste-area:focus,
+  body.adult-mode textarea:focus {
+    border-color: #6f8dd8; background: rgba(8,12,26,0.75);
+    box-shadow: 0 0 0 3px rgba(111,141,216,0.18);
+  }
+  body.adult-mode input[type="checkbox"] { accent-color: #6f8dd8; }
+  body.adult-mode .api-banner input[type="password"], body.adult-mode .api-banner input[type="text"] { background: rgba(8,12,26,0.55); color: var(--text); }
+  body.adult-mode .import-drop-zone { background: rgba(148,163,203,0.05); border-color: rgba(148,163,203,0.3); color: var(--text2); }
+  body.adult-mode .import-drop-zone:hover, body.adult-mode .import-drop-zone.drag-over { border-color: #6f8dd8; background: rgba(111,141,216,0.10); }
+
+  /* --- Buttons --- */
+  body.adult-mode .btn { background: rgba(148,163,203,0.10); border-color: rgba(148,163,203,0.24); color: var(--text); font-weight: 500; }
+  body.adult-mode .btn:hover { background: rgba(148,163,203,0.18); }
+  body.adult-mode .btn-primary { background: linear-gradient(135deg, #3c4c94, #5966b4); border-color: transparent; box-shadow: 0 4px 14px rgba(60,76,148,0.4); color: #fff; }
+  body.adult-mode .btn-primary:hover { background: linear-gradient(135deg, #46579f, #6673c4); box-shadow: 0 6px 18px rgba(60,76,148,0.5); }
+  body.adult-mode .btn-del { color: #e59a94; border-color: rgba(201,106,99,0.45); }
+  body.adult-mode .btn-del:hover { background: rgba(201,106,99,0.14); }
+  body.adult-mode .btn-success:hover { background: rgba(79,174,125,0.26); box-shadow: 0 4px 14px rgba(79,174,125,0.25); }
+  body.adult-mode .btn-danger:hover { background: rgba(201,106,99,0.26); box-shadow: 0 4px 14px rgba(201,106,99,0.25); }
+  body.adult-mode .btn-call { background: linear-gradient(135deg, #6b5cae, #4b57a8); }
+  body.adult-mode .mode-toggle .btn.active { background: linear-gradient(135deg, #3c4c94, #5867b8); box-shadow: 0 3px 12px rgba(60,76,148,0.4); }
+  body.adult-mode .import-toggle { color: #9db1ff; }
+  body.adult-mode .import-toggle:hover { color: #c0cdff; }
+  body.adult-mode .btn-speak { background: rgba(111,141,216,0.16); color: #a9bdf0; }
+  body.adult-mode .btn-speak:hover { background: rgba(111,141,216,0.28); }
+
+  /* --- Main menu (control panel) --- */
+  body.adult-mode .cp-primary-btn {
+    background: linear-gradient(135deg, #3d4d96, #6a5cb0);
+    box-shadow: 0 14px 34px rgba(38,48,106,0.55);
+    font-family: 'Inter', sans-serif; font-weight: 700; letter-spacing: -0.01em;
+    border: 1px solid rgba(160,175,235,0.25); border-radius: 16px;
+  }
+  body.adult-mode.menu-page .cp-primary-btn { box-shadow: 0 16px 40px rgba(30,38,90,0.6); }
+  body.adult-mode .cp-btn,
+  body.adult-mode.menu-page .cp-btn {
+    /* Brighter, clearer controls for the Adult dashboard */
+    background: linear-gradient(180deg, rgba(255,255,255,0.16), rgba(206,218,255,0.08));
+    border: 1px solid rgba(226,233,255,0.34);
+    color: #f3f6ff;
+    font-family: 'Inter', sans-serif; font-weight: 650;
+    box-shadow: 0 12px 30px rgba(2,6,18,0.30), inset 0 1px 0 rgba(255,255,255,0.10);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: transform .18s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+  body.adult-mode .cp-btn:hover,
+  body.adult-mode.menu-page .cp-btn:hover {
+    background: linear-gradient(180deg, rgba(255,255,255,0.25), rgba(178,195,255,0.15));
+    color: #ffffff;
+    border-color: rgba(225,233,255,0.62);
+    box-shadow: 0 16px 34px rgba(19,30,74,0.42), 0 0 0 1px rgba(165,185,255,0.10);
+    transform: translateY(-2px);
+  }
+  body.adult-mode .cp-btn:active,
+  body.adult-mode.menu-page .cp-btn:active { transform: translateY(0); }
+
+  /* Give the most important Adult controls a stronger visual hierarchy. */
+  body.adult-mode.menu-page .cp-secondary-grid .cp-btn:nth-child(1) {
+    background: linear-gradient(135deg, rgba(104,142,255,0.28), rgba(143,115,231,0.22));
+    border-color: rgba(158,181,255,0.52);
+  }
+  body.adult-mode.menu-page .cp-secondary-grid .cp-btn:nth-child(2) {
+    background: linear-gradient(135deg, rgba(79,174,125,0.22), rgba(77,130,202,0.18));
+    border-color: rgba(130,213,177,0.42);
+  }
+  body.adult-mode.menu-page .cp-secondary-grid .cp-btn:nth-child(3) {
+    background: linear-gradient(135deg, rgba(154,126,255,0.25), rgba(92,115,216,0.20));
+    border-color: rgba(186,169,255,0.46);
+  }
+  body.adult-mode.menu-page .cp-secondary-grid .cp-btn:nth-child(4) {
+    background: linear-gradient(135deg, rgba(255,255,255,0.20), rgba(133,157,220,0.13));
+    border-color: rgba(225,233,255,0.46);
+  }
+  body.adult-mode.menu-page .cp-secondary-grid .cp-btn:nth-child(5),
+  body.adult-mode.menu-page .cp-secondary-grid .cp-btn:nth-child(6),
+  body.adult-mode.menu-page .cp-secondary-grid .cp-btn:nth-child(7) {
+    background: linear-gradient(180deg, rgba(255,255,255,0.13), rgba(206,218,255,0.07));
+  }
+
+  body.adult-mode .cp-icon, body.adult-mode.menu-page .cp-icon {
+    filter: none;
+    opacity: 1;
+    font-size: 24px;
+    text-shadow: 0 2px 12px rgba(145,169,255,0.32);
+  }
+  body.adult-mode.menu-page .cp-icon { font-size: 30px; }
+  body.adult-mode .cp-primary-icon { filter: none; text-shadow: 0 2px 12px rgba(255,255,255,0.25); }
+  body.adult-mode .cp-btn:focus-visible {
+    outline: 2px solid rgba(190,205,255,0.95);
+    outline-offset: 3px;
+  }
+
+  /* --- Quiet, monochrome treatment for decorative emoji --- */
+  body.adult-mode .wli-emoji,
+  body.adult-mode .pi-emoji,
+  body.adult-mode .drop-icon,
+  body.adult-mode .empty-icon,
+  body.adult-mode .class-card-icon,
+  body.adult-mode .qsend-head-icon,
+  body.adult-mode .gp-bar-medal { filter: grayscale(1) opacity(0.75); }
+
+  /* --- Quiz surfaces --- */
+  body.adult-mode .word-card {
+    background: linear-gradient(180deg, rgba(20,27,52,0.85), rgba(14,19,38,0.85));
+    border: 1px solid rgba(148,163,203,0.2);
+    box-shadow: 0 20px 56px rgba(0,0,0,0.5);
+  }
+  body.adult-mode .word-front { color: #f2f5ff; font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif; font-weight: 600; letter-spacing: 0; }
+  body.adult-mode .word-back-emoji { font-size: 34px; filter: grayscale(1) opacity(0.7); }
+  body.adult-mode .word-back-meaning { color: #f2f5ff; font-weight: 700; }
+  body.adult-mode .word-back.hidden { color: #9db1ff; text-decoration: none; border: 1px dashed rgba(148,163,203,0.4); border-radius: 12px; padding: 14px 12px; }
+  body.adult-mode .word-back.hidden:hover { background: rgba(111,141,216,0.08); }
+  body.adult-mode .timer-bar-track { background: rgba(148,163,203,0.16); }
+  body.adult-mode .timer-bar-fill { background: linear-gradient(90deg, #5aa887, #3d8f6d); }
+  body.adult-mode .timer-bar-fill.expired { background: linear-gradient(90deg, #c96a63, #a8544e); }
+  body.adult-mode .timer-count.low { color: #dcb27a; }
+  body.adult-mode .timer-count.expired { color: #e59a94; }
+  body.adult-mode .review-new { background: rgba(111,141,216,0.18); color: #a9bdf0; }
+  body.adult-mode .qsend-head { background: linear-gradient(135deg, #34437f, #4d5aa4); box-shadow: 0 10px 26px rgba(30,38,90,0.5); }
+  body.adult-mode .qsend-body { background: rgba(148,163,203,0.06); border-color: rgba(148,163,203,0.16); }
+
+  /* ============================================================
+     ADULT "WORD ASKED" BLOCK — the teacher's rich support card
+     ============================================================ */
+  .awa-card { text-align: left; align-items: stretch; padding: 26px 26px 22px; }
+  .awa-top { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 6px; }
+  .awa-label { font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #8f9dc6; }
+  .awa-num { position: static; margin: 0; text-align: right; }
+  .awa-head-row { justify-content: flex-start; gap: 12px; margin-top: 4px; }
+  .awa-word { text-align: left; font-size: 40px; }
+  .awa-phon { font-size: 16px; color: #9aa8d2; margin-top: 2px; font-family: 'Inter', 'Segoe UI', sans-serif; }
+  .awa-chip-row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .awa-chip {
+    font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+    padding: 3px 10px; border-radius: 999px;
+    background: rgba(148,163,203,0.12); border: 1px solid rgba(148,163,203,0.28); color: #b6c1de;
+  }
+  .awa-chip-level { background: rgba(143,124,201,0.16); border-color: rgba(143,124,201,0.45); color: #c9baef; }
+  .awa-reveal {
+    margin-top: 16px; padding: 18px 14px; border: 1px dashed rgba(148,163,203,0.4);
+    border-radius: 12px; text-align: center; cursor: pointer;
+    font-size: 14px; font-weight: 600; color: #9db1ff;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  .awa-reveal:hover { background: rgba(111,141,216,0.08); border-color: rgba(126,150,235,0.6); }
+  .awa-block { margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(148,163,203,0.14); }
+  .awa-block:first-of-type { border-top: none; padding-top: 4px; }
+  .awa-block-label { font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #7e8bb0; margin-bottom: 9px; }
+  /* Revealed quiz help sits on a light card, so it must stay readable. */
+  .awa-meaning { font-size: 24px; font-weight: 700; color: #111827; }
+  .awa-collocations { display: flex; flex-direction: column; gap: 9px; }
+  .awa-col { font-size: 18px; line-height: 1.5; color: #dfe6f7; }
+  .awa-col::before { content: '•'; color: #6f8dd8; margin-right: 8px; }
+  .awa-synonyms { font-size: 20px; font-weight: 600; color: #e9edf8; font-style: italic; }
+  .awa-ex { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 13px; }
+  .awa-ex:last-child { margin-bottom: 0; }
+  .awa-ex .example-level-tag { flex: none; margin: 2px 0 0; min-width: 56px; text-align: center; }
+  .awa-ex-text { font-size: 18px; line-height: 1.65; color: #111827; font-style: italic; flex: 1; }
+  body.adult-mode .example-level-tag { font-family: 'Inter', sans-serif; }
+
+  /* --- Word-list enrichment chips + expandable details (adult mode) --- */
+  .wli-meta {
+    display: inline-block; font-size: 10.5px; font-weight: 600; color: #8f9dc6;
+    background: rgba(148,163,203,0.10); border: 1px solid rgba(148,163,203,0.22);
+    border-radius: 999px; padding: 1px 8px; margin-left: 7px; vertical-align: middle;
+  }
+  .wli-meta-level { color: #c9baef; border-color: rgba(143,124,201,0.45); background: rgba(143,124,201,0.12); }
+  .wli-details-btn { min-width: 30px; }
+  .wli-details {
+    margin: -6px 0 8px; padding: 12px 16px 12px 52px;
+    background: rgba(148,163,203,0.05);
+    border: 1px solid rgba(148,163,203,0.14); border-top: none;
+    border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+    font-size: 13px; color: #ccd5ee;
+  }
+  .wli-d-row { display: flex; gap: 12px; margin-bottom: 6px; line-height: 1.5; }
+  .wli-d-row:last-child { margin-bottom: 0; }
+  .wli-d-label { flex: none; width: 92px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #7e8bb0; padding-top: 3px; }
+
+  /* --- Adult prompt helper box (Create Package / Unit editor) --- */
+  .awa-prompt-box {
+    border: 1px solid rgba(143,124,201,0.35); border-radius: 12px; padding: 14px 16px;
+    background: linear-gradient(180deg, rgba(143,124,201,0.10), rgba(111,141,216,0.06));
+  }
+  .awa-prompt-head { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #c9baef; }
+
+  /* ============================================================
+     ADULT REDESIGN 2.0 — "Graphite & Gold" component polish.
+     Loaded after every other adult rule so it wins the cascade.
+     ============================================================ */
+  body.adult-mode ::selection { background: rgba(233,196,106,0.35); }
+  body.adult-mode ::-webkit-scrollbar { width: 10px; height: 10px; }
+  body.adult-mode ::-webkit-scrollbar-thumb { background: rgba(236,214,178,0.18); border-radius: 8px; }
+  body.adult-mode ::-webkit-scrollbar-track { background: transparent; }
+
+  body.adult-mode .app-wrap { background: rgba(22,19,16,0.55); }
+  @media (min-width: 760px) {
+    body.adult-mode .app-wrap {
+      background: rgba(22,19,16,0.68);
+      border: 1px solid rgba(236,214,178,0.13);
+      box-shadow: 0 30px 90px rgba(0,0,0,0.6), 0 4px 18px rgba(0,0,0,0.4);
+    }
+  }
+  body.adult-mode .app-header {
+    background: rgba(16,14,12,0.88);
+    border: 1px solid rgba(236,214,178,0.12);
+    box-shadow: 0 6px 22px rgba(0,0,0,0.4);
+  }
+  body.adult-mode .app-title { color: #efe8da; }
+  body.adult-mode .inline-brand-lexi { color: #e9c46a; }
+  body.adult-mode .inline-brand-go { color: #6bdcba; }
+
+  /* Buttons — the primary is now gold with dark ink. */
+  body.adult-mode .btn {
+    background: rgba(255,244,224,0.05);
+    border-color: rgba(236,214,178,0.22);
+    color: #e8e1d4;
+  }
+  body.adult-mode .btn:hover { border-color: rgba(233,196,106,0.6); background: rgba(233,196,106,0.10); }
+  body.adult-mode .btn-primary {
+    background: linear-gradient(135deg, #e9c46a, #d9a53f);
+    border-color: transparent;
+    color: #241b09;
+    box-shadow: 0 5px 18px rgba(233,196,106,0.28);
+  }
+  body.adult-mode .btn-primary:hover {
+    background: linear-gradient(135deg, #f2d488, #e0b354);
+    color: #241b09;
+    box-shadow: 0 7px 22px rgba(233,196,106,0.36);
+  }
+  body.adult-mode .btn-del { color: var(--red-text); border-color: var(--red-border); }
+  body.adult-mode .mg-step-num { color: #241b09; }
+
+  /* Inputs get a calm gold focus ring. */
+  body.adult-mode input:focus,
+  body.adult-mode textarea:focus,
+  body.adult-mode select:focus {
+    outline: none;
+    border-color: rgba(233,196,106,0.6) !important;
+    box-shadow: 0 0 0 3px rgba(233,196,106,0.16);
+  }
+
+  /* Hub cards: lift on hover with a gold hairline across the top. */
+  body.adult-mode .hub-card { position: relative; overflow: hidden; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+  body.adult-mode .hub-card::before {
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, transparent, rgba(233,196,106,0.85), transparent);
+    opacity: 0; transition: opacity .18s ease;
+  }
+  body.adult-mode .hub-card:hover { transform: translateY(-3px); border-color: rgba(233,196,106,0.4); box-shadow: 0 16px 40px rgba(0,0,0,0.5); }
+  body.adult-mode .hub-card:hover::before { opacity: 1; }
+  body.adult-mode .hub-cta { color: #e9c46a; }
+
+  /* Unit-picker chips: selected = gold ink on gold wash. */
+  body.adult-mode .up-chip.selected {
+    background: rgba(233,196,106,0.18);
+    border-color: rgba(233,196,106,0.65);
+    color: #f2d488;
+  }
+
+  /* Pick One: the chosen name glows like a stage light. */
+  body.adult-mode .pick-chosen-name {
+    color: #f6ead0;
+    text-shadow: 0 0 26px rgba(233,196,106,0.35);
+    letter-spacing: -0.01em;
+  }
+  body.adult-mode .pick-ready-title { color: #efe8da; }
+  body.adult-mode .pick-big-btn { font-weight: 800; letter-spacing: 0.02em; }
+
+  /* Battle card: warm ember, not neon. */
+  body.adult-mode .battle-cta {
+    background: linear-gradient(135deg, rgba(226,110,94,0.16), rgba(233,196,106,0.08));
+    border: 1px solid rgba(233,150,94,0.4);
+  }
+  body.adult-mode .battle-cta-title { color: #f6b98d; letter-spacing: 0.12em; }
+  body.adult-mode .battle-cta-btn {
+    background: linear-gradient(135deg, #e2705d, #d95840);
+    color: #fff7ef; border-color: transparent;
+    box-shadow: 0 6px 20px rgba(226,110,94,0.35);
+  }
+  body.adult-mode .battle-cta-btn:hover { background: linear-gradient(135deg, #ef8266, #e2634a); }
+
+  /* Reporter: connected = teal beacon. */
+  body.adult-mode .rep-status.on {
+    background: rgba(74,190,156,0.16);
+    border: 1px solid rgba(74,190,156,0.5);
+    color: #6bdcba;
+    box-shadow: 0 0 14px rgba(74,190,156,0.25);
+  }
+  body.adult-mode .rep-status.off { background: rgba(255,244,224,0.06); border: 1px solid var(--border2); color: var(--text3); }
+  body.adult-mode .rep-title { color: #efe8da; letter-spacing: 0.1em; }
+
+  /* Quiz card: gold keel under the headword, bigger presence. */
+  body.adult-mode .word-card { border-top: 3px solid rgba(233,196,106,0.5); }
+  body.adult-mode .awa-word { font-size: 34px; font-weight: 800; letter-spacing: -0.015em; color: #f6ead0; }
+  body.adult-mode .awa-label { color: #b9ac91; letter-spacing: 0.14em; }
+  body.adult-mode .awa-phon { color: #a89a83; }
+  body.adult-mode .awa-facet-btn.on { border-color: rgba(233,196,106,0.6); color: #f2d488; background: rgba(233,196,106,0.12); }
+  body.adult-mode .review-badge { border-color: rgba(236,214,178,0.25); }
+
+  /* Attendance rows breathe a little. */
+  body.adult-mode .att-row { border-radius: 10px; transition: background .12s ease; }
+  body.adult-mode .att-row:hover { background: rgba(255,244,224,0.05); }
+
+  /* Asked-words panels: quiet parchment on graphite. */
+  body.adult-mode .asked-panel { background: rgba(255,244,224,0.05); border-color: rgba(236,214,178,0.16); }
+  body.adult-mode .asked-panel-title { color: #b9ac91; border-color: rgba(236,214,178,0.2); }
+  body.adult-mode .asked-item.current .a-word { color: #e9c46a; }
+
+  body.adult-mode .section-title { color: #efe8da; }
+  body.adult-mode .stat-num { color: #e9c46a; }

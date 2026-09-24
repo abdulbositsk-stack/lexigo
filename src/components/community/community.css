@@ -1,0 +1,42 @@
+/* Community pages (Explore, Publish, Account…): small additions on top of the legacy look. */
+.community-form input[type="password"],
+.community-form input[type="email"],
+.community-form textarea,
+.community-form select {
+  padding: 9px 12px; border: 1px solid var(--border2);
+  border-radius: var(--radius-sm); font-family: 'Nunito', sans-serif;
+  font-size: 14px; color: var(--text); background: var(--surface);
+  outline: none; transition: border-color 0.15s; width: 100%;
+}
+.community-form textarea { resize: vertical; min-height: 70px; }
+.community-form input[type="password"]:focus,
+.community-form textarea:focus,
+.community-form select:focus { border-color: #2651c8; background: rgba(255,255,255,0.95); box-shadow: 0 0 0 3px rgba(38,81,200,0.12); }
+body.adult-mode .community-form input[type="password"],
+body.adult-mode .community-form select { background: rgba(8,12,26,0.55); color: var(--text); border-color: rgba(148,163,203,0.24); }
+
+.community-field { display: block; margin-bottom: 12px; }
+.community-field > span { display: block; font-size: 12px; font-weight: 600; color: var(--text2); margin-bottom: 5px; }
+.community-error { color: #c0392b; font-size: 13px; font-weight: 600; margin: 4px 0 10px; }
+body.adult-mode .community-error { color: #f0a29c; }
+
+.community-toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.community-toolbar .quick-tabs { margin-left: 0; flex-wrap: wrap; }
+.community-toolbar select { width: auto; }
+
+.community-badge {
+  display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: 0.03em;
+  padding: 2px 8px; border-radius: 999px; background: var(--blue-bg); color: var(--blue-text);
+  border: 1px solid var(--blue-border); vertical-align: middle;
+}
+.community-badge.official { background: linear-gradient(135deg, #ffe7a3, #ffc94d); color: #7a4b00; border-color: #f2c14e; }
+
+.community-sample { font-size: 12px; color: var(--text3); line-height: 1.4; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.community-stats { display: flex; gap: 10px; flex-wrap: wrap; font-size: 12px; color: var(--text2); }
+
+.community-word-info { font-size: 12.5px; color: var(--text2); margin-top: 5px; }
+.community-word-actions { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 6px; }
+.community-word .wli-word { flex: 1 1 auto; }
+
+.community-unit-pick { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+.community-unit-pick input { width: 17px; height: 17px; accent-color: #2651c8; flex-shrink: 0; }

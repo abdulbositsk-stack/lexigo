@@ -1,0 +1,5 @@
+/* The legacy LexiGo stylesheets, ported verbatim so the look is unchanged. */
+@import './base.css';
+@import './adult.css';
+@import './designed-pages.css';
+@import './app.css';

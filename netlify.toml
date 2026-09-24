@@ -2,3 +2,12 @@
   command = "npm run build"
   publish = "dist"
   functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+  # Official public lists (the ready-made Word Bank packs) are read by lists.mjs.
+  included_files = ["public/word-bank/*.json"]
+
+# Environment variables (Site settings → Environment variables):
+#   LEXIGO_SESSION_SECRET           - long random string that signs login cookies (required for accounts)
+#   LEXIGO_TELEGRAM_ENCRYPTION_KEY  - encrypts saved Telegram bot tokens (auto-telegram)

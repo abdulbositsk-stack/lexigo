@@ -1,0 +1,134 @@
+/* ============================================================
+     DESIGNED MODE-SELECTION PAGE
+     The teacher's artwork, with invisible hotspot buttons layered
+     exactly over the painted "Kids Mode" / "Adult Mode" cards.
+     ============================================================ */
+  #sec-mode-select { --ms-art: url("../assets/art/mode-select.webp"); }
+  .mode-select-screen.msv2 { padding: 0; overflow: hidden; }
+  .ms-blurbg {
+    position: absolute; inset: -44px;
+    background: var(--ms-art) center / cover no-repeat;
+    filter: blur(36px) brightness(0.55) saturate(1.05);
+  }
+  .ms-stage {
+    position: relative; z-index: 1;
+    width: min(100vw, calc(100vh * 1.5));
+    aspect-ratio: 1536 / 1024;
+    background: var(--ms-art) center / contain no-repeat;
+    filter: drop-shadow(0 30px 60px rgba(0,0,0,0.45));
+  }
+  .ms-hotspot, .aw-hotspot {
+    position: absolute; border: 0; padding: 0; margin: 0;
+    background: transparent; cursor: pointer; border-radius: 16px;
+    transition: box-shadow 0.16s ease, background 0.16s ease, transform 0.16s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .ms-hotspot:focus-visible, .aw-hotspot:focus-visible { outline: 3px solid rgba(255,255,255,0.8); outline-offset: 2px; }
+  .ms-hot-kids  { left: 18.5%; top: 31.8%; width: 30.2%; height: 58.8%; border-radius: 26px; }
+  .ms-hot-adult { left: 50.9%; top: 31.8%; width: 30.4%; height: 58.8%; border-radius: 26px; }
+  .ms-hot-kids:hover, .ms-hot-kids:focus-visible {
+    box-shadow: 0 0 0 3px rgba(255,176,66,0.95), 0 26px 60px rgba(0,0,0,0.45);
+    background: rgba(255,196,110,0.08); transform: translateY(-3px);
+  }
+  .ms-hot-adult:hover, .ms-hot-adult:focus-visible {
+    box-shadow: 0 0 0 3px rgba(96,142,255,0.95), 0 26px 60px rgba(0,0,0,0.45);
+    background: rgba(96,142,255,0.08); transform: translateY(-3px);
+  }
+
+  /* ============================================================
+     TEENS/ADULT LANDING PAGE (first page of Adult mode)
+     ============================================================ */
+  #sec-adult-welcome { --aw-art: url("../assets/art/adult-welcome.webp"); }
+  .aw-screen {
+    position: fixed; inset: 0; z-index: 400;
+    display: none; align-items: center; justify-content: center;
+    overflow: hidden; background: #0a1220;
+  }
+  #sec-adult-welcome.active .aw-screen { display: flex; }
+  .aw-blurbg {
+    position: absolute; inset: -44px;
+    background: var(--aw-art) center / cover no-repeat;
+    filter: blur(36px) brightness(0.5);
+  }
+  .aw-stage {
+    position: relative; z-index: 1;
+    width: min(100vw, calc(100vh * 1.657));
+    aspect-ratio: 1614 / 974;
+    background: var(--aw-art) center / contain no-repeat;
+    filter: drop-shadow(0 30px 60px rgba(0,0,0,0.5));
+  }
+  .aw-hotspot:hover, .aw-hotspot:focus-visible {
+    box-shadow: 0 0 0 2.5px rgba(96,142,255,0.95), 0 20px 46px rgba(0,0,0,0.45);
+    background: rgba(96,142,255,0.09);
+  }
+  .aw-hot-mode     { left: 86.2%; top: 1.9%;  width: 13.0%; height: 6.6%;  border-radius: 999px; }
+  .aw-hot-start    { left: 3.6%;  top: 51.5%; width: 17.5%; height: 8.8%;  border-radius: 12px; }
+  .aw-hot-vocab    { left: 3.7%;  top: 69.0%; width: 22.4%; height: 17.6%; }
+  .aw-hot-practice { left: 27.0%; top: 69.0%; width: 22.4%; height: 17.6%; }
+  .aw-hot-track    { left: 50.3%; top: 69.0%; width: 22.4%; height: 17.6%; }
+  .aw-hot-classes  { left: 73.6%; top: 69.0%; width: 22.4%; height: 17.6%; }
+
+  /* ============================================================
+     TEENS/ADULT MODE — photographic backdrop for all other pages
+     (a dark scrim keeps every card and table readable on top)
+     ============================================================ */
+  body.adult-mode,
+  body.adult-mode.menu-page {
+    background:
+      linear-gradient(rgba(8,13,28,0.52), rgba(8,13,28,0.68)),
+      url("../assets/art/adult-bg.webp") center / cover no-repeat fixed,
+      #0b1020;
+  }
+  @media (max-width: 759px) {
+    /* background-attachment:fixed is unreliable on mobile Safari */
+    body.adult-mode,
+    body.adult-mode.menu-page {
+      background:
+        linear-gradient(rgba(8,13,28,0.52), rgba(8,13,28,0.68)),
+        url("../assets/art/adult-bg.webp") center / cover no-repeat scroll,
+        #0b1020;
+    }
+  }
+
+  /* ============================================================
+     ADULT QUIZ — tap-to-reveal facet buttons on the Word Asked card
+     ============================================================ */
+  .awa-facets { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .awa-facet-btn {
+    padding: 8px 15px; border-radius: 999px; cursor: pointer;
+    border: 1px solid rgba(148,163,203,0.32);
+    background: rgba(148,163,203,0.08); color: #c7d2ef;
+    font-family: 'Inter', ui-sans-serif, sans-serif; font-size: 12.5px; font-weight: 600; letter-spacing: 0.02em;
+    transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease, transform 0.1s ease;
+  }
+  .awa-facet-btn:hover { background: rgba(148,163,203,0.16); color: #eef2fb; }
+  .awa-facet-btn:active { transform: scale(0.97); }
+  .awa-facet-btn.on {
+    background: linear-gradient(135deg, #3c4c94, #5966b4);
+    border-color: transparent; color: #fff;
+    box-shadow: 0 4px 14px rgba(60,76,148,0.4);
+  }
+  .awa-facet-btn.fb-easy.on   { background: linear-gradient(135deg, #2e6b4d, #3d8f6d); box-shadow: 0 4px 14px rgba(61,143,109,0.35); }
+  .awa-facet-btn.fb-hard.on   { background: linear-gradient(135deg, #8f4640, #b25a52); box-shadow: 0 4px 14px rgba(178,90,82,0.35); }
+  .awa-panels { margin-top: 4px; }
+  .awa-meaning-emoji { font-size: 34px; margin-right: 12px; vertical-align: -5px; }
+  .awa-syn-word { font-size: 18px; font-weight: 700; color: #dfe6f7; font-style: normal; }
+
+  /* Adult quiz — the asked word is the hero of the card */
+  body.adult-mode .awa-head-row { justify-content: center; gap: 16px; margin-top: 10px; }
+  body.adult-mode .awa-word { text-align: center; font-size: clamp(46px, 7.5vw, 72px); line-height: 1.06; }
+  body.adult-mode .awa-phon { text-align: center; font-size: 17px; margin-top: 6px; }
+  body.adult-mode .awa-chip-row { justify-content: center; margin-top: 12px; }
+  body.adult-mode .awa-facets { margin-top: 16px; }
+
+  /* Music toggle pill on the mode-selection page */
+  .ms-music-btn {
+    position: absolute; right: 18px; bottom: 16px; z-index: 5;
+    padding: 9px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.35);
+    background: rgba(10,18,36,0.55); color: #eef2fb; cursor: pointer;
+    font-family: 'Inter', ui-sans-serif, sans-serif; font-size: 12.5px; font-weight: 600; letter-spacing: 0.02em;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+  }
+  .ms-music-btn:hover { background: rgba(24,38,70,0.75); border-color: rgba(255,255,255,0.55); transform: translateY(-1px); }
+  .ms-music-btn.muted { color: #9aa7c7; border-color: rgba(255,255,255,0.2); }

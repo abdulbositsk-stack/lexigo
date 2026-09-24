@@ -1,7 +1,48 @@
 <script setup>
-import { computed } from 'vue'
-import { RouterLink, useRoute } from 'vue-router'
-import { state } from '../stores/lexigo'
-const visible = computed(() => !useRoute().meta.hideHeader)
+import { computed, ref, watch } from 'vue'
+import { RouterLink } from 'vue-router'
+import { useSession } from '../stores/session'
+import { useSync } from '../stores/sync'
+
+const props = defineProps({ showQuote: Boolean })
+const session = useSession()
+const sync = useSync()
+
+const HEADER_QUOTES = [
+  '"Every word learned is a door opened."',
+  '"Small steps, spoken daily, become fluency."',
+  '"Mistakes are proof you are trying."',
+  '"A new word today, a new idea tomorrow."',
+  '"Practice makes progress, not perfection."',
+  '"Great learners ask questions, not for permission."',
+  '"Consistency beats intensity."',
+  '"Language is the roadmap of a culture."',
+]
+const quote = ref('')
+watch(() => props.showQuote, (on) => {
+  if (on) quote.value = HEADER_QUOTES[Math.floor(Math.random() * HEADER_QUOTES.length)]
+}, { immediate: true })
+
+const syncTitle = computed(() => ({
+  synced: 'All changes saved to your account',
+  syncing: 'Saving…',
+  error: 'Not saved yet: ' + sync.lastError,
+  offline: 'Saved in this browser only',
+}[sync.status]))
 </script>
-<template><header v-if="visible" class="mx-auto flex h-19 max-w-6xl items-center gap-8 px-5"><RouterLink to="/dashboard" class="font-display text-3xl font-bold tracking-tight">Lexi<span class="text-lexi">Go</span></RouterLink><nav class="hidden gap-6 text-sm font-bold text-slate-500 sm:flex"><RouterLink to="/library" class="hover:text-lexi">Vocabulary</RouterLink><RouterLink to="/groups" class="hover:text-lexi">Groups</RouterLink><RouterLink to="/progress" class="hover:text-lexi">Progress</RouterLink></nav><RouterLink to="/welcome" class="ml-auto rounded-full bg-violet-100 px-3 py-2 text-xs font-bold text-lexi">{{ state.mode === 'kids' ? '🌟 Kids mode' : '✦ Adult mode' }}</RouterLink></header></template>
+
+<template>
+  <div class="app-header">
+    <span class="app-title"><span class="inline-brand-lexi">Lexi</span><span class="inline-brand-go">Go</span> Where Words Come Alive</span>
+    <div v-show="showQuote" id="classNavTabs" class="nav-tabs" style="display:flex;">
+      <span id="headerQuote" class="header-quote">{{ quote }}</span>
+    </div>
+    <RouterLink v-if="session.user" to="/account" class="account-chip" :class="{ compact: showQuote }" :title="syncTitle">
+      <span class="sync-dot" :class="sync.status"></span>
+      <span class="account-name">{{ session.user.displayName || session.user.username }}</span>
+    </RouterLink>
+    <RouterLink v-else-if="session.checked" to="/login" class="account-chip" :class="{ compact: showQuote }" title="Sign in to sync and publish word lists">
+      &#128100; <span class="account-name">Sign in</span>
+    </RouterLink>
+  </div>
+</template>

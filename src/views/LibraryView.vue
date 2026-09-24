@@ -1,5 +1,85 @@
 <script setup>
-import { RouterLink } from 'vue-router'
-import { groupById, state } from '../stores/lexigo'
+import { onBeforeUnmount, onMounted, ref } from 'vue'
+import { useRouter } from 'vue-router'
+import { useWorkspace } from '../stores/workspace'
+import { useCardSortable } from '../components/library/useCardSortable'
+
+// Vocabulary Library: the group-type grid (legacy 5236-5310).
+const router = useRouter()
+const workspace = useWorkspace()
+
+const unitCount = (g) => workspace.doc.units.filter((u) => u.groupTypeId === g.id && workspace.unitUsableInMode(u)).length
+
+function openGroupType(g) {
+  router.push({ name: 'library-units', params: { groupTypeId: g.id } })
+}
+
+function addGroupType() {
+  const name = prompt('Name for the new group type (e.g. "Kids 1"):')
+  if (!name || !name.trim()) return
+  workspace.addGroupType(name)
+}
+
+function renameGroupType(g) {
+  const name = prompt('Rename group type:', g.name)
+  if (!name || !name.trim()) return
+  g.name = name.trim()
+}
+
+function deleteGroupType(g) {
+  const count = workspace.doc.units.filter((u) => u.groupTypeId === g.id).length
+  if (!confirm('Delete "' + g.name + '"? This also deletes its ' + count + ' unit(s) and all their words.')) return
+  workspace.removeGroupType(g.id)
+}
+
+// Drag reorder: move the dragged group type inside the visible list, then put
+// the visible ones back into their slots of doc.groupTypes (other mode untouched).
+function moveGroupType(from, to) {
+  const visible = [...workspace.visibleGroupTypes]
+  const [moved] = visible.splice(from, 1)
+  visible.splice(to, 0, moved)
+  const slots = []
+  workspace.doc.groupTypes.forEach((g, idx) => { if (workspace.visibleInMode(g)) slots.push(idx) })
+  const next = [...workspace.doc.groupTypes]
+  slots.forEach((slot, i) => { next[slot] = visible[i] })
+  workspace.doc.groupTypes = next
+}
+
+const grid = ref(null)
+const sortable = useCardSortable(grid, moveGroupType)
+onMounted(sortable.mount)
+onBeforeUnmount(sortable.destroy)
 </script>
-<template><section class="mx-auto max-w-6xl px-5 py-14"><div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end"><div><p class="text-[11px] font-bold tracking-[.15em] text-lexi">VOCABULARY LIBRARY</p><h1 class="mt-2 font-display text-5xl font-bold">Your packages</h1><p class="mt-2 text-slate-500">Reusable, classroom-ready word collections.</p></div><RouterLink to="/packages/new" class="rounded-xl bg-lexi px-4 py-3 text-sm font-bold text-white">＋ New package</RouterLink></div><div v-if="state.packages.length" class="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"><article v-for="pkg in state.packages" :key="pkg.id" class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><div class="grid h-32 place-items-center rounded-xl bg-gradient-to-br from-violet-100 to-emerald-100 text-5xl">📚</div><span class="mt-4 inline-block rounded-full bg-violet-100 px-2 py-1 text-[11px] font-bold text-lexi">{{ groupById(pkg.groupId)?.name || 'Unassigned' }}</span><h2 class="mt-2 font-display text-2xl font-bold">{{ pkg.name }}</h2><p class="mt-1 text-sm text-slate-500">{{ pkg.words.length }} words ready to learn</p><div class="mt-4 flex justify-between border-t border-slate-100 pt-3 text-sm font-bold text-lexi"><RouterLink :to="`/packages/${pkg.id}`">Open</RouterLink><RouterLink :to="`/practice/${pkg.id}`" class="text-emerald-600">Practise →</RouterLink></div></article></div><div v-else class="mt-9 rounded-2xl border border-dashed border-slate-300 bg-white p-14 text-center"><p class="text-4xl">📦</p><h2 class="mt-3 font-display text-2xl font-bold">Your library is waiting</h2><RouterLink to="/packages/new" class="mt-5 inline-block rounded-xl bg-lexi px-4 py-3 text-sm font-bold text-white">Create package</RouterLink></div></section></template>
+
+<template>
+  <div id="sec-library" class="section active">
+    <div class="class-bar">
+      <button class="btn btn-sm" @click="router.push({ name: 'menu' })">&#8592; Home page</button>
+      <span class="class-bar-name">Vocabulary Library</span>
+    </div>
+    <div class="card">
+      <p class="hint" style="margin-bottom:0;">&#128218; Group Types are curriculum levels (e.g. "Kids 1"). Each one holds Units, and each Unit holds its vocab words.</p>
+    </div>
+    <div id="groupTypeGrid" ref="grid" class="class-grid">
+      <div v-for="g in workspace.visibleGroupTypes" :key="g.id" class="class-card" :data-id="g.id" @click="openGroupType(g)">
+        <div class="class-card-actions">
+          <button class="btn-icon drag-handle" title="Drag to reorder" @click.stop>&#8942;&#8942;</button>
+          <button class="btn-icon" title="Rename" @click.stop="renameGroupType(g)">&#9999;&#65039;</button>
+          <button class="btn-icon btn-del" title="Delete" @click.stop="deleteGroupType(g)">&#128465;&#65047;</button>
+        </div>
+        <div class="class-card-icon">&#128193;</div>
+        <div class="class-card-body">
+          <div class="class-card-name">{{ g.name }}</div>
+          <div class="class-card-meta">{{ unitCount(g) }} unit{{ unitCount(g) !== 1 ? 's' : '' }}</div>
+        </div>
+      </div>
+      <div class="class-card class-add-card" @click="addGroupType">
+        <div class="class-card-icon">&#43;</div>
+        <div class="class-card-body">
+          <div class="class-card-name">New group type</div>
+          <div class="class-card-meta">e.g. Kids 1, Kids 2</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

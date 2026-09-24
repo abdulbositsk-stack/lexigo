@@ -1,22 +1,28 @@
 {
-  "name": "vite-bootstrap",
+  "name": "lexigo",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "vitest run"
   },
   "dependencies": {
     "@netlify/blobs": "^11.1.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "mammoth": "^1.12.3",
+    "pdfjs-dist": "^6.3.289",
+    "pinia": "^4.0.3",
+    "sortablejs": "^1.15.7",
     "vue": "^3.5.41",
     "vue-router": "^5.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
     "@vitejs/plugin-vue": "^6.0.8",
-    "tailwindcss": "^4.3.3",
-    "vite": "^8.2.2"
+    "vite": "^8.2.2",
+    "vitest": "^5.0.1"
   }
 }

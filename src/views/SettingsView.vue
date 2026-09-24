@@ -1,6 +1,210 @@
 <script setup>
-import { ref } from 'vue'
-import { save, state } from '../stores/lexigo'
-const file = ref(); const status = ref(''); const backup = () => { const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' }); const link = document.createElement('a'); link.href = URL.createObjectURL(blob); link.download = `lexigo-backup-${new Date().toISOString().slice(0, 10)}.json`; link.click(); URL.revokeObjectURL(link.href); status.value = 'Backup downloaded.' }; const restore = () => { const selected = file.value?.files?.[0]; if (!selected) return; const reader = new FileReader(); reader.onload = () => { try { Object.assign(state, JSON.parse(reader.result)); save(); status.value = 'Backup restored successfully.' } catch { status.value = 'That file is not a valid LexiGo backup.' } }; reader.readAsText(selected) }
+// Settings (legacy #sec-settings 2409-2483; Telegram card from IIFE 2).
+import { computed, ref, watch } from 'vue'
+import { useRouter } from 'vue-router'
+import { usePrefs } from '../stores/prefs'
+import { useSession } from '../stores/session'
+import { useSync } from '../stores/sync'
+import { useWorkspace } from '../stores/workspace'
+import { autoBotRequest } from '../lib/telegram'
+import { downloadJsonFile, readFileAsText, todayStr } from '../lib/util'
+
+const router = useRouter()
+const prefs = usePrefs()
+const session = useSession()
+const sync = useSync()
+const workspace = useWorkspace()
+
+/* ---------- Teaching mode ---------- */
+const modeName = computed(() => (session.isAdult ? 'Teens / Adults' : 'Kids'))
+
+/* ---------- AI key ---------- */
+const apiKeyInput = ref(prefs.apiKey || '')
+const apiSaved = ref(false)
+const apiKeyReady = computed(() => apiKeyInput.value.trim().length > 10)
+const apiStatus = computed(() => {
+  const typed = apiKeyInput.value.trim()
+  if (prefs.apiKey && typed === prefs.apiKey) return { text: '✓ Saved', cls: 'saved' }
+  return apiKeyReady.value ? { text: 'Ready', cls: 'saved' } : { text: 'Not set', cls: 'missing' }
+})
+
+function saveApiKey() {
+  const val = apiKeyInput.value.trim()
+  prefs.apiKey = val
+  apiKeyInput.value = val
+  if (!val) return
+  apiSaved.value = true
+  setTimeout(() => { apiSaved.value = false }, 1500)
+}
+
+/* ---------- Backup & restore ---------- */
+const backupStatus = ref('')
+const restoreInput = ref(null)
+
+function downloadBackup() {
+  downloadJsonFile('lexigo-backup-' + todayStr() + '.json', workspace.exportBackup())
+  backupStatus.value = '✅ Backup downloaded just now.'
+}
+
+async function restoreBackup(event) {
+  const file = event.target.files && event.target.files[0]
+  event.target.value = '' // allow re-selecting the same file later
+  if (!file) return
+  let data
+  try { data = JSON.parse(await readFileAsText(file)) } catch {
+    backupStatus.value = '⚠️ That file is not a valid backup.'
+    return
+  }
+  if (!data || data.app !== 'LexiGo' || !Array.isArray(data.classes)) {
+    backupStatus.value = '⚠️ That file is not a valid LexiGo backup.'
+    return
+  }
+  if (!confirm('This will replace all current classes, word lists, rosters and results in this browser with the ones from the backup file. Continue?')) return
+  try {
+    workspace.restoreBackup(data)
+    backupStatus.value = '✅ Backup restored.'
+  } catch (error) {
+    backupStatus.value = '⚠️ ' + error.message
+  }
+}
+
+/* ---------- Account & sync ---------- */
+const SYNC_TEXT = {
+  offline: 'Not signed in — data is saved in this browser only.',
+  syncing: '⏳ Syncing…',
+  synced: '✅ Synced with your account.',
+  error: '⚠️ Sync problem',
+}
+const syncText = computed(() => {
+  const base = SYNC_TEXT[sync.status] || ''
+  return sync.status === 'error' && sync.lastError ? base + ': ' + sync.lastError : base
+})
+
+/* ---------- Telegram: optional auto send with the teacher's own bot ---------- */
+const botToken = ref('')
+const botClassId = ref('')
+const foundGroups = ref([])
+const botStatus = ref({ text: '', good: null })
+const setBotStatus = (text, good = null) => { botStatus.value = { text: text || '', good } }
+const botStatusColor = computed(() => (botStatus.value.good === false ? 'var(--red-text)' : botStatus.value.good === true ? 'var(--green-text)' : ''))
+
+watch(() => workspace.visibleClasses.map((c) => c.id), (ids) => {
+  if (!ids.includes(botClassId.value)) botClassId.value = ids[0] || ''
+}, { immediate: true })
+
+async function configureBot() {
+  const token = botToken.value.trim()
+  if (!token) { setBotStatus('Paste the token from BotFather first.', false); return }
+  setBotStatus('⏳ Checking and securely saving your bot…')
+  try {
+    const data = await autoBotRequest('configure', { token })
+    botToken.value = ''
+    setBotStatus('✅ ' + (data.bot?.name || 'Your bot') + ' is connected securely. Add it to a group, send /connect there, then choose Find my groups.', true)
+  } catch (error) { setBotStatus('⚠️ ' + error.message, false) }
+}
+
+async function findGroups() {
+  if (!botClassId.value) { setBotStatus('Choose the LexiGo class first.', false); return }
+  setBotStatus('⏳ Looking for groups where you sent /connect…')
+  try {
+    const data = await autoBotRequest('groups')
+    foundGroups.value = Array.isArray(data.groups) ? data.groups : []
+    setBotStatus(foundGroups.value.length
+      ? 'Choose the Telegram group below. Same-named groups remain separate.'
+      : 'No group found. Add the bot to your Telegram group, send /connect in that group, then try again.', !!foundGroups.value.length)
+  } catch (error) { setBotStatus('⚠️ ' + error.message, false) }
+}
+
+async function saveGroup(group) {
+  const classId = botClassId.value
+  if (!group || !classId) return
+  setBotStatus('⏳ Saving the group for this class…')
+  try {
+    await autoBotRequest('save-group', { classId, chatId: group.id, title: group.title })
+    setBotStatus('✅ ' + group.title + ' is saved. Future Auto send reports will go there.', true)
+  } catch (error) { setBotStatus('⚠️ ' + error.message, false) }
+}
+
+async function loadBotStatus() {
+  const classId = botClassId.value
+  if (!classId) return
+  try {
+    const data = await autoBotRequest('status', { classId })
+    if (data.group) setBotStatus('✅ Saved group: ' + data.group.title, true)
+    else setBotStatus('No Telegram group saved for this class yet.')
+  } catch { setBotStatus('') }
+}
+
 </script>
-<template><section class="mx-auto max-w-2xl px-5 py-14"><p class="text-[11px] font-bold tracking-[.15em] text-lexi">SETTINGS</p><h1 class="mt-2 font-display text-5xl font-bold">Your learning space</h1><article class="mt-7 rounded-2xl border border-slate-200 bg-white p-6"><h2 class="font-display text-2xl font-bold">Teaching mode</h2><p class="mt-2 text-sm text-slate-500">Choose the tone for your LexiGo experience.</p><div class="mt-4 inline-flex rounded-xl bg-violet-100 p-1"><button class="rounded-lg px-4 py-2 text-sm font-bold" :class="state.mode === 'kids' ? 'bg-white text-lexi shadow-sm' : 'text-slate-500'" @click="state.mode = 'kids'; save()">🌈 Kids</button><button class="rounded-lg px-4 py-2 text-sm font-bold" :class="state.mode === 'adult' ? 'bg-white text-lexi shadow-sm' : 'text-slate-500'" @click="state.mode = 'adult'; save()">✦ Adult</button></div></article><article class="mt-4 rounded-2xl border border-slate-200 bg-white p-6"><h2 class="font-display text-2xl font-bold">Sound</h2><label class="mt-4 flex items-center gap-3 text-sm font-bold"><input v-model="state.sound" class="h-5 w-5 accent-lexi" type="checkbox" @change="save"> Pronunciation playback</label></article><article class="mt-4 rounded-2xl border border-slate-200 bg-white p-6"><h2 class="font-display text-2xl font-bold">Backup & restore</h2><p class="mt-2 text-sm leading-6 text-slate-500">Your data is stored in this browser. Keep a backup when you need it.</p><div class="mt-4 flex flex-wrap gap-3"><button class="rounded-xl bg-lexi px-4 py-3 text-sm font-bold text-white" @click="backup">Download backup</button><input ref="file" class="max-w-60 text-sm" type="file" accept="application/json" @change="restore"></div><p v-if="status" class="mt-3 text-sm font-bold text-emerald-600">{{ status }}</p></article></section></template>
+
+<template>
+  <div id="sec-settings" class="section active">
+    <div class="class-bar">
+      <button class="btn btn-sm" @click="router.push({ name: 'menu' })">&#8592; Home menu</button>
+      <span class="class-bar-name">Settings</span>
+    </div>
+
+    <div class="card">
+      <p class="add-form-title">&#128256; Teaching mode</p>
+      <p class="hint" style="margin-bottom:10px;">LexiGo is currently in <strong id="settingsModeName">{{ modeName }}</strong> mode. You can switch modes anytime.</p>
+      <button class="btn btn-primary btn-sm" @click="router.push({ name: 'mode-select' })">Switch mode</button>
+    </div>
+
+    <div class="card">
+      <p class="add-form-title">&#128273; AI import key</p>
+      <p class="hint" style="margin-bottom:10px;">Powers the "Clean with AI" button when importing vocabulary lists. Get a key from console.anthropic.com.</p>
+      <div class="api-banner" style="display:flex;">
+        <span class="api-banner-icon">&#128272;</span>
+        <input id="apiKeyInput" v-model="apiKeyInput" type="password" placeholder="sk-ant-..." autocomplete="off" style="flex:1;" />
+        <button class="btn btn-primary btn-sm" @click="saveApiKey">{{ apiSaved ? '✓ Saved!' : 'Save' }}</button>
+        <span id="apiKeyStatus" class="api-key-status" :class="apiStatus.cls">{{ apiStatus.text }}</span>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:12px;">
+      <p class="add-form-title">&#128100; Account &amp; sync</p>
+      <p class="hint" style="margin-bottom:10px;">
+        <template v-if="session.user">Signed in as <strong>{{ session.user.displayName || session.user.username }}</strong>. </template>{{ syncText }}
+      </p>
+      <button class="btn btn-primary btn-sm" @click="router.push({ name: session.user ? 'account' : 'login' })">{{ session.user ? 'Open account' : 'Sign in' }}</button>
+    </div>
+
+    <div id="backupRestoreCard" class="card" style="margin-top:12px;">
+      <p class="add-form-title">&#128190; Backup &amp; restore</p>
+      <p class="hint">Your data lives in this browser only. If the cache gets cleared, it's gone &mdash; so download a backup file now and then, and keep it somewhere safe (Google Drive, email to yourself, etc).</p>
+      <div class="row">
+        <button class="btn btn-primary" @click="downloadBackup">&#11015;&#65039; Download backup</button>
+        <button class="btn" @click="restoreInput.click()">&#11014;&#65039; Restore from backup</button>
+      </div>
+      <input id="restoreFileInput" ref="restoreInput" type="file" accept="application/json" style="display:none;" @change="restoreBackup" />
+      <p id="backupStatus" class="hint" style="margin:8px 0 0;">{{ backupStatus }}</p>
+    </div>
+
+    <div id="telegramSyncCard" class="card" style="margin-top:12px;">
+      <p class="add-form-title">📤 Telegram sharing</p>
+      <p class="hint" style="margin:0;">Default: no bot, token, server, group ID, or connection is needed. Finish a quiz, open the group page, then use <strong>Telegramga yuborish</strong>. Telegram Desktop lets you choose the exact group and send the prepared report.</p>
+      <div id="autoBotDetails" class="card" style="margin:14px 0 0;padding:14px;">
+        <p class="add-form-title" style="margin:0 0 6px;">🤖 Auto Send with My Bot</p>
+        <p class="hint" style="margin:0 0 10px;">Optional. Your token is encrypted on LexiGo’s secure server and is never put in GitHub. Create a bot in BotFather, save it here, add it to a Telegram group, and send <code>/connect</code> in that group.</p>
+        <div class="row" style="gap:8px;align-items:center;">
+          <input id="autoBotTokenInput" v-model="botToken" type="password" autocomplete="off" placeholder="BotFather token" style="flex:1;" />
+          <button class="btn btn-primary btn-sm" @click="configureBot">Save my bot</button>
+        </div>
+        <div class="row" style="margin-top:10px;gap:8px;align-items:center;">
+          <select id="autoBotClassSelect" v-model="botClassId" style="flex:1;min-width:160px;" @change="loadBotStatus">
+            <option v-if="!workspace.visibleClasses.length" value="">Create a class first</option>
+            <option v-for="c in workspace.visibleClasses" :key="c.id" :value="c.id">{{ c.name }}</option>
+          </select>
+          <button class="btn btn-sm" @click="findGroups">🔎 Find my groups</button>
+        </div>
+        <div id="autoBotGroupChoices">
+          <template v-if="foundGroups.length">
+            <p class="hint" style="margin:10px 0 6px;">Choose the group for this class:</p>
+            <button v-for="g in foundGroups" :key="g.id" class="btn btn-sm" style="margin:0 6px 6px 0;" @click="saveGroup(g)">📌 {{ g.title }}</button>
+          </template>
+        </div>
+        <p id="autoBotStatus" class="hint" style="margin:10px 0 0;" :style="{ color: botStatusColor }">{{ botStatus.text }}</p>
+      </div>
+    </div>
+  </div>
+</template>
