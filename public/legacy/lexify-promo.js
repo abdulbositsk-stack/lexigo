@@ -171,7 +171,7 @@
     const lang = document.getElementById('languageCard');
     if (!lang) return;
     let c = document.getElementById('lexifyPromoCard');
-    if (!c) { c = document.createElement('div'); c.className = 'card lxp-set'; c.id = 'lexifyPromoCard'; c.style.marginTop = '12px'; c.setAttribute('data-no-i18n', ''); lang.after(c); }
+    if (!c) { c = document.createElement('div'); c.className = 'card lxp-set'; c.id = 'lexifyPromoCard'; c.style.marginTop = '12px'; c.setAttribute('data-no-i18n', ''); (document.getElementById('sec-settings') || lang.parentNode).appendChild(c); }
     c.innerHTML = '<p class="add-form-title">' + tt('setT') + '</p><p class="hint">' + tt('setP') + '</p>'
       + '<label><input type="checkbox" data-lxp="toggle"' + (on() ? ' checked' : '') + '> ' + tt('setOn') + '</label>'
       + '<div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn btn-primary" data-lxp="big">' + tt('show') + '</button><button class="btn" data-lxp="poster">' + tt('poster') + '</button></div>';
