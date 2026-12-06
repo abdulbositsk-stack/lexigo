@@ -25,7 +25,17 @@ function cleanWords(list) {
   return out;
 }
 
+// Lexify (a different site) reads homework words with action "get", so the
+// answers allow any origin. Results need the teacher key, so this is safe.
+const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'POST, OPTIONS', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400' };
 export async function handleHomework(request, env, store) {
+  if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
+  const res = await handle(request, env, store);
+  for (const [k, v] of Object.entries(CORS)) res.headers.set(k, v);
+  return res;
+}
+
+async function handle(request, env, store) {
   if (request.method !== 'POST') return reply(405, { ok: false, error: 'Use POST.' });
   let body;
   try { body = await request.json(); } catch { return reply(400, { ok: false, error: 'Invalid request.' }); }

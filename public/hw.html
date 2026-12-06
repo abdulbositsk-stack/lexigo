@@ -23,6 +23,9 @@
   .btn { display: block; width: 100%; font: inherit; font-size: 18px; font-weight: 800; padding: 15px; border-radius: 16px; border: 0; cursor: pointer; color: #fff; background: linear-gradient(100deg, #4456d8, #7656d6); margin-top: 16px; box-shadow: 0 10px 24px rgba(68,86,216,.28); }
   .btn.ghost { background: #eef0fb; color: #3443b8; box-shadow: none; }
   .btn:disabled { opacity: .55; }
+  a.btn { text-align: center; text-decoration: none; }
+  .btn.lexify { background: linear-gradient(100deg, #1f8a5b, #2fb37a); box-shadow: 0 10px 24px rgba(31,138,91,.25); }
+  .lx-note { font-size: 13px; color: #6a7190; text-align: center; margin: 8px 6px 0; }
   .meta { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
   .pill { font-size: 13px; font-weight: 700; padding: 6px 11px; border-radius: 999px; background: #eef0fb; color: #3443b8; }
   .bar { height: 8px; border-radius: 4px; background: #e6e9f7; overflow: hidden; margin-bottom: 18px; }
@@ -61,6 +64,7 @@
   const id = (new URLSearchParams(location.search).get('h') || location.hash.slice(1) || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const DONE = 'lexigo_hw_done_' + id;
+  const LEXIFY = 'https://lexify.abdulbosit-sk.workers.dev';
   let hw = null, name = '', order = [], i = 0, answers = [], startedAt = 0, practice = false;
 
   async function api(action, payload) {
@@ -121,6 +125,8 @@
       + '<p class="sent" id="st">' + (practice ? 'Bu mashq edi, natija yuborilmadi.' : 'Natija o\'qituvchiga yuborilmoqda…') + '</p></div>'
       + (missed.length ? '<div class="miss"><h3>Xato qilingan so\'zlar</h3><ul>' + missed.map(w => '<li>' + esc(w.word) + '<span>' + esc(w.uzb) + '</span></li>').join('') + '</ul></div>' : '')
       + (missed.length ? '<button class="btn ghost" id="again">Xatolarni qayta mashq qilish</button>' : '')
+      + '<a class="btn lexify" href="' + LEXIFY + '/#/lexigo/' + id + '/' + location.host + '" target="_blank" rel="noopener">📲 Bu so\'zlarni Lexify\'da yodlash</a>'
+      + '<p class="lx-note">Lexify: o\'yinlar va kartochkalar bilan so\'z yodlash ilovasi. So\'zlar u yerda ro\'yxat bo\'lib saqlanadi.</p>'
       + '<div id="retry"></div>';
     const again = document.getElementById('again');
     if (again) again.onclick = () => { practice = true; order = shuffle(missed); i = 0; answers = []; question(); };
