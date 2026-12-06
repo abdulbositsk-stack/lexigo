@@ -3010,6 +3010,136 @@
     .app-wrap { zoom: 1.2; max-width: 1100px !important; }
     .og-home .og-panel { zoom: 1.2; }
   }
+  .lgv3-review { padding: 18px 20px; }
+  .lgv3-rv-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+  .lgv3-rv-count { margin-left: auto; font-size: 13px; font-weight: 700; padding: 5px 11px; border-radius: 999px; background: rgba(230,90,70,.12); color: #b4402e; }
+  .lgv3-rv-row { display: flex; gap: 14px; align-items: flex-start; margin: 8px 0; }
+  .lgv3-rv-lbl { flex: 0 0 200px; font-size: 13px; font-weight: 600; opacity: .75; padding-top: 7px; }
+  .lgv3-rv-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .lgv3-rv-w { display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border-radius: 999px; font-weight: 600; font-size: 15px; background: rgba(230,90,70,.10); border: 1px solid rgba(230,90,70,.25); }
+  .lgv3-rv-w b { font-size: 11px; min-width: 18px; height: 18px; display: inline-grid; place-items: center; border-radius: 9px; background: #e2553f; color: #fff; padding: 0 5px; }
+  .lgv3-rv-muted .lgv3-rv-w { background: rgba(100,110,130,.10); border-color: rgba(100,110,130,.22); font-weight: 500; }
+  .lgv3-rv-n, .lgv3-rv-more { align-self: center; font-size: 13px; font-weight: 700; opacity: .7; background: none; border: 0; color: inherit; cursor: pointer; font-family: inherit; }
+  .lgv3-rv-rest { display: none; } .lgv3-rv-all .lgv3-rv-rest { display: contents; } .lgv3-rv-all .lgv3-rv-more { display: none; }
+  .lgv3-rv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(20,40,100,.08); }
+  body.adult-mode .lgv3-rv-actions { border-top-color: rgba(255,255,255,.08); }
+  .lgv3-rv-toggle { display: inline-flex; align-items: center; gap: 9px; }
+  .lgv3-rv-sw { width: 30px; height: 17px; border-radius: 9px; background: rgba(100,110,130,.35); position: relative; flex: none; }
+  .lgv3-rv-sw::after { content: ''; position: absolute; top: 2px; left: 2px; width: 13px; height: 13px; border-radius: 50%; background: #fff; transition: left .15s; }
+  .lgv3-rv-sw.on { background: rgba(255,255,255,.45); } .lgv3-rv-sw.on::after { left: 15px; }
+  .lgv3-rv-hint { margin: 0; font-size: 13px; }
+  .lgv3-rv-empty { margin: 0; }
+  body.adult-mode .lgv3-rv-count { background: rgba(255,120,100,.16); color: #ffb3a6; }
+  body.adult-mode .lgv3-rv-w { background: rgba(255,120,100,.12); border-color: rgba(255,120,100,.28); color: #fff; }
+  body.adult-mode .lgv3-rv-muted .lgv3-rv-w { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.14); color: #d6dbe6; }
+  .lgv3-rv-modal { position: fixed; inset: 0; z-index: 9999; background: rgba(8,12,30,.72); backdrop-filter: blur(6px); display: grid; place-items: center; padding: 30px; }
+  .lgv3-rv-sheet { width: min(1200px, 100%); max-height: 100%; overflow: auto; background: #fff; color: #1b2240; border-radius: 24px; padding: 26px 30px; box-shadow: 0 30px 80px rgba(0,0,0,.4); }
+  body.adult-mode .lgv3-rv-sheet { background: #141a33; color: #fff; }
+  .lgv3-rv-mhead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+  .lgv3-rv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  .lgv3-rv-big { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 22px 14px; border-radius: 18px; background: rgba(68,86,216,.07); border: 1px solid rgba(68,86,216,.15); text-align: center; }
+  body.adult-mode .lgv3-rv-big { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.1); }
+  .lgv3-rv-big .e { font-size: 34px; min-height: 34px; } .lgv3-rv-big b { font-size: 30px; } .lgv3-rv-big i { font-style: normal; font-size: 18px; opacity: .75; visibility: hidden; }
+  .lgv3-rv-meanings .lgv3-rv-big i { visibility: visible; }
+  .lgv3-hw-new { margin-left: auto; }
+  .lgv3-hw-list { display: flex; flex-direction: column; gap: 8px; }
+  .lgv3-hw-row { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 14px; background: rgba(68,86,216,.05); border: 1px solid rgba(68,86,216,.10); }
+  body.adult-mode .lgv3-hw-row { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.08); }
+  .lgv3-hw-row .t { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .lgv3-hw-row .t small { opacity: .65; font-size: 12.5px; }
+  .lgv3-hw-row .n { font-size: 13px; font-weight: 700; opacity: .8; }
+  .lgv3-hw-sheet { width: min(860px, 100%); }
+  .lgv3-hw-l { display: block; font-weight: 700; font-size: 14px; margin: 14px 0 6px; opacity: .8; }
+  .lgv3-hw-sheet input[type=text] { width: 100%; }
+  .lgv3-hw-opts { display: flex; flex-direction: column; gap: 6px; }
+  .lgv3-hw-o { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 12px; border: 1px solid rgba(68,86,216,.15); cursor: pointer; }
+  .lgv3-hw-o b { margin-left: auto; opacity: .7; }
+  body.adult-mode .lgv3-hw-o { border-color: rgba(255,255,255,.12); }
+  .lgv3-hw-act { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+  .lgv3-hw-err { color: #d2462f !important; margin: 8px 0 0; }
+  .lgv3-hw-link { display: flex; gap: 26px; align-items: center; }
+  .lgv3-hw-link .qr { flex: 0 0 260px; height: 260px; background: #fff; border-radius: 16px; padding: 10px; display: grid; place-items: center; }
+  .lgv3-hw-link .qr svg { width: 100%; height: 100%; }
+  .lgv3-hw-link .side { flex: 1; min-width: 0; }
+  .lgv3-hw-link .tt { font-size: 20px; display: block; margin-bottom: 6px; }
+  .lgv3-hw-link .url { font-family: ui-monospace, Menlo, monospace; font-size: 14px; padding: 10px 12px; border-radius: 10px; background: rgba(68,86,216,.08); word-break: break-all; margin-top: 10px; }
+  body.adult-mode .lgv3-hw-link .url { background: rgba(255,255,255,.07); }
+  .lgv3-hw-lx { margin-top: 18px; padding-top: 14px; border-top: 1px solid rgba(20,40,100,.08); }
+  body.adult-mode .lgv3-hw-lx { border-top-color: rgba(255,255,255,.08); }
+  .lgv3-hw-lx p { margin: 4px 0 8px; font-size: 13.5px; }
+  .lgv3-hw-lxrow { display: flex; gap: 8px; align-items: center; }
+  .lgv3-hw-lxrow .url { flex: 1; margin-top: 0 !important; font-size: 12.5px !important; }
+  .lgv3-hw-sum { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-bottom: 14px; font-size: 15px; }
+  .lgv3-hw-sum b { font-size: 20px; } .lgv3-hw-sum .mw { flex-basis: 100%; opacity: .85; } .lgv3-hw-sum i { font-style: normal; font-size: 11px; font-weight: 800; color: #fff; background: #e2553f; border-radius: 8px; padding: 1px 6px; }
+  .lgv3-hw-tbl { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  .lgv3-hw-tbl th { text-align: left; font-size: 12.5px; text-transform: uppercase; letter-spacing: .05em; opacity: .6; padding: 6px 10px; }
+  .lgv3-hw-tbl td { padding: 10px; border-top: 1px solid rgba(20,40,100,.08); vertical-align: top; }
+  body.adult-mode .lgv3-hw-tbl td { border-top-color: rgba(255,255,255,.08); }
+  .lgv3-hw-tbl small { opacity: .6; }
+  .lgv3-hw-tbl .sc { font-weight: 800; padding: 3px 9px; border-radius: 999px; }
+  .lgv3-hw-tbl .sc.g { background: rgba(34,160,90,.15); color: #1c8a4c; } .lgv3-hw-tbl .sc.y { background: rgba(240,170,40,.18); color: #a26200; } .lgv3-hw-tbl .sc.r { background: rgba(226,85,63,.15); color: #c0412d; }
+  body.adult-mode .lgv3-hw-tbl .sc.g { color: #8ff0bb; } body.adult-mode .lgv3-hw-tbl .sc.y { color: #ffd48a; } body.adult-mode .lgv3-hw-tbl .sc.r { color: #ffb3a6; }
+  .lgv3-hw-not { margin-top: 12px; }
+  .lgv3-live-card { padding: 18px 20px; }
+  .lgv3-live-cta { display: flex; align-items: center; gap: 16px; }
+  .lgv3-live-cta .ic { font-size: 34px; }
+  .lgv3-live-cta .tx { flex: 1; display: flex; flex-direction: column; gap: 3px; }
+  .lgv3-live-cta .tx b { font-size: 18px; } .lgv3-live-cta .tx small { opacity: .72; font-size: 14px; }
+  .lgv3-live { position: fixed; inset: 0; z-index: 9999; color: #fff; background: radial-gradient(120% 90% at 50% 0%, #4a4fc4 0%, #2b2f7a 55%, #15173f 100%); display: flex; flex-direction: column; padding: 22px 34px 26px; font-family: inherit; overflow: auto; }
+  .lgv3-live-setup { width: min(640px, 100%); margin: auto; background: #fff; color: #1b2240; border-radius: 24px; padding: 26px 30px; }
+  body.adult-mode .lgv3-live-setup { background: #141a33; color: #fff; }
+  .lv-top { display: flex; align-items: center; gap: 18px; }
+  .lv-brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 22px; } .lv-brand em { font-style: normal; color: #9fb4ff; } .lv-brand .lg-owl { width: 34px; height: 34px; }
+  .lv-code { margin-left: auto; background: rgba(255,255,255,.14); padding: 8px 16px; border-radius: 12px; font-size: 18px; } .lv-code b { letter-spacing: .08em; }
+  .lv-n { background: rgba(255,255,255,.14); padding: 8px 14px; border-radius: 12px; font-weight: 800; font-size: 18px; }
+  .lv-x { background: rgba(255,255,255,.14); color: #fff; border: 0; width: 40px; height: 40px; border-radius: 12px; font-size: 18px; cursor: pointer; }
+  .lv-lobby { display: flex; align-items: center; justify-content: center; gap: 56px; margin: 26px 0 18px; }
+  .lv-qr { width: 300px; height: 300px; background: #fff; border-radius: 22px; padding: 12px; } .lv-qr svg { width: 100%; height: 100%; }
+  .lv-join p { margin: 0; } .lv-step { font-size: 26px; font-weight: 800; max-width: 420px; } .lv-or { opacity: .7; font-size: 18px; margin: 10px 0 4px !important; }
+  .lv-url { font-size: 24px; font-weight: 700; color: #ffd166; } .lv-bigcode { font-size: 76px; font-weight: 900; letter-spacing: .08em; line-height: 1; }
+  .lv-players { background: rgba(255,255,255,.08); border-radius: 20px; padding: 16px 20px; min-height: 110px; }
+  .lv-ph { font-size: 18px; margin-bottom: 10px; } .lv-ph b { font-size: 24px; }
+  .lv-names { display: flex; flex-wrap: wrap; gap: 8px; } .lv-names span { background: #fff; color: #1b2240; font-weight: 800; padding: 8px 14px; border-radius: 999px; font-size: 17px; animation: lvpop .3s ease; }
+  @keyframes lvpop { from { transform: scale(.6); opacity: 0; } }
+  .lv-foot { display: flex; justify-content: flex-end; margin-top: auto; padding-top: 18px; }
+  .lv-btn { font: inherit; font-size: 22px; font-weight: 800; padding: 14px 34px; border-radius: 16px; border: 0; cursor: pointer; background: #ffd166; color: #2b2f7a; box-shadow: 0 6px 0 rgba(0,0,0,.25); }
+  .lv-btn:disabled { opacity: .45; cursor: default; } .lv-btn.ghost { background: rgba(255,255,255,.16); color: #fff; }
+  .lv-q { text-align: center; margin: 18px 0 8px; } .lv-e { font-size: 70px; min-height: 76px; } .lv-w { font-size: 78px; font-weight: 900; letter-spacing: -.02em; line-height: 1.05; }
+  .lv-q.small .lv-w { font-size: 46px; } .lv-q .ok { color: #7cf0a8; }
+  .lv-mid { display: flex; justify-content: space-between; align-items: center; margin: 10px 0 18px; }
+  .lv-timer, .lv-ansc { display: flex; flex-direction: column; align-items: center; background: rgba(255,255,255,.12); border-radius: 18px; padding: 10px 22px; min-width: 120px; }
+  .lv-timer b, .lv-ansc b { font-size: 44px; line-height: 1; } .lv-timer small, .lv-ansc small { opacity: .75; font-size: 15px; margin-top: 4px; }
+  .lv-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .lv-opt { border-radius: 20px; padding: 26px 24px; font-size: 32px; font-weight: 800; display: flex; align-items: center; gap: 16px; box-shadow: 0 7px 0 rgba(0,0,0,.25); }
+  .lv-opt .l { font-size: 20px; background: rgba(0,0,0,.2); border-radius: 10px; padding: 4px 12px; }
+  .lv-rev { display: flex; gap: 34px; align-items: stretch; margin-top: 14px; flex: 1; max-height: 380px; }
+  .lv-bars { flex: 1; display: flex; gap: 18px; align-items: flex-end; padding: 10px 0; }
+  .lv-bar { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 6px; }
+  .lv-bar .b { width: 100%; min-height: 6px; border-radius: 12px 12px 4px 4px; } .lv-bar.no .b { opacity: .35; }
+  .lv-bar b { font-size: 26px; } .lv-bar span { font-weight: 800; opacity: .85; }
+  .lv-board { list-style: none; margin: 0; padding: 0; width: 420px; display: flex; flex-direction: column; gap: 8px; }
+  .lv-board li { display: flex; justify-content: space-between; background: rgba(255,255,255,.12); border-radius: 14px; padding: 12px 18px; font-size: 21px; font-weight: 800; }
+  .lv-board i { font-style: normal; } .lv-board i.ok { color: #7cf0a8; } .lv-board i.no { color: #ffb3a6; }
+  .lv-end { text-align: center; } .lv-end h2 { font-size: 40px; margin: 10px 0 20px; }
+  .lv-podium { display: flex; justify-content: center; align-items: flex-end; gap: 18px; }
+  .lv-pd { width: 210px; display: flex; flex-direction: column; align-items: center; gap: 4px; } .lv-pd .m { font-size: 50px; } .lv-pd b { font-size: 24px; } .lv-pd small { font-size: 18px; opacity: .8; }
+  .lv-pd .col { width: 100%; border-radius: 16px 16px 0 0; background: rgba(255,255,255,.16); margin-top: 8px; }
+  .lv-pd.p1 .col { height: 170px; background: rgba(255,209,102,.5); } .lv-pd.p2 .col { height: 120px; } .lv-pd.p3 .col { height: 90px; }
+  .lv-board.rest { margin: 18px auto 0; }
+  .lgv3-sync { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; font-family: inherit; font-size: 13px; font-weight: 600; line-height: 1; cursor: pointer; border: 1px solid rgba(34,160,90,.28); background: rgba(34,160,90,.10); color: #1c7a46; white-space: nowrap; }
+  .lgv3-sync[data-state="busy"] { border-color: rgba(68,86,216,.28); background: rgba(68,86,216,.10); color: #3443b8; }
+  .lgv3-sync[data-state="off"] { border-color: rgba(100,110,130,.28); background: rgba(100,110,130,.10); color: #4d5566; }
+  .lgv3-sync[data-state="warn"] { border-color: rgba(214,140,20,.35); background: rgba(240,170,40,.14); color: #9a5b00; }
+  .lgv3-sync[data-state="busy"] svg { animation: lgv3pulse 1.2s ease-in-out infinite; }
+  @keyframes lgv3pulse { 50% { opacity: .35; } }
+  .class-bar .lgv3-sync + .bar-home { margin-left: 8px; }
+  #sec-main-menu .og-head .lgv3-sync { margin-left: auto; margin-right: 10px; }
+  body.adult-mode .lgv3-sync { background: rgba(90,220,150,.12); border-color: rgba(90,220,150,.3); color: #8ff0bb; }
+  body.adult-mode .lgv3-sync[data-state="busy"] { background: rgba(143,176,255,.14); border-color: rgba(143,176,255,.32); color: #b9ccff; }
+  body.adult-mode .lgv3-sync[data-state="off"] { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.18); color: #c9cfdc; }
+  body.adult-mode .lgv3-sync[data-state="warn"] { background: rgba(255,190,80,.14); border-color: rgba(255,190,80,.32); color: #ffd48a; }
+  .lgv3-install { background: linear-gradient(100deg, #4456d8, #7656d6) !important; color: #fff !important; border-color: transparent !important; }
+  .lgv3-install .lg-ti { background: rgba(255,255,255,.2) !important; color: #fff !important; }
   /* ---------- Word Bank header path ---------- */
   .lgv3-crumb { font-weight: 600; opacity: .75; }
 
@@ -16458,8 +16588,8 @@ function qwqRender() {
 (function () {
   const LANG_KEY = 'lexigo_lang_v1';
   const D = {"Where Words Come Alive": "So'zlar jonlanadigan joy", "Choose your teaching mode": "Dars rejimini tanlang", "Kids Mode": "Bolalar rejimi", "For children aged 7–12.": "7–12 yoshli bolalar uchun.", "Adult Mode": "Kattalar rejimi", "For teenage and adult learners.": "O'smirlar va kattalar uchun.", "Kids Mode: fun and engaging vocabulary learning for children aged 7 to 12": "Bolalar rejimi: 7–12 yoshli bolalar uchun qiziqarli lug'at o'rganish", "Adult Mode: advanced tools for teenage and adult learners": "Kattalar rejimi: o'smirlar va kattalar uchun kengaytirilgan vositalar", "Music": "Musiqa", "Music on or off": "Musiqani yoqish yoki o'chirish", "Change mode": "Rejimni almashtirish", "Switch mode": "Rejimni almashtirish", "Mode": "Rejim", "Home menu": "Bosh menyu", "Home": "Bosh sahifa", "Learn words. Practise smarter. Track your progress.": "So'z o'rgan. Aqlli mashq qil. O'sishingni kuzat.", "Get Started": "Boshlash", "For teachers & adult learners": "Ustozlar va katta yoshdagi o'quvchilar uchun", "Teach smarter. Track better.": "Aqlli o'qiting. Yaxshiroq kuzating.", "Kids": "Bolalar", "Adults": "Kattalar", "Kids dashboard": "Bolalar paneli", "Teens & adults dashboard": "O'smirlar va kattalar paneli", "Dashboard": "Boshqaruv paneli", "Welcome back": "Xush kelibsiz", "Good morning 👋": "Xayrli tong 👋", "Good afternoon 👋": "Xayrli kun 👋", "Good evening 👋": "Xayrli kech 👋", "Create Package": "Paket yaratish", "Make a new word set from a file, pasted text or AI.": "Word Bank'dan yangi so'zlar to'plamini tuzing yoki o'z ro'yxatingizni yuklang.", "Vocabulary Library": "Lug'atlar kutubxonasi", "Your units and packages, ready to teach.": "Darsga tayyor bo'limlaringiz va paketlaringiz.", "Word Bank": "Word Bank", "Every word by level, with meanings.": "Barcha so'zlar darajasi va ma'nosi bilan.", "My Groups": "Guruhlarim", "Classes, students and live quizzes.": "Sinflar, o'quvchilar va jonli so'rovlar.", "Students’ Progress": "O'quvchilar natijasi", "Students' Progress": "O'quvchilar natijasi", "Students' progress": "O'quvchilar natijasi", "Students Progress": "O'quvchilar natijasi", "Students progress": "O'quvchilar natijasi", "Results, graphs and reports.": "Natijalar, grafiklar va hisobotlar.", "Sound": "Ovoz", "Settings": "Sozlamalar", "Select a class to open its quiz and word list, or add a new class block below.": "Sinfni tanlang yoki pastda yangi sinf qo'shing.", "Select several": "Bir nechtasini tanlash", "Send Report": "Hisobot yuborish", "New class": "Yangi sinf", "Add a class block": "Sinf qo'shish", "Rename class": "Sinf nomini o'zgartirish", "Delete class": "Sinfni o'chirish", "No groups in this mode yet": "Bu rejimda hali guruh yo'q", "Groups, students and results from the other teaching mode are kept private and do not appear here.": "Boshqa rejimdagi guruhlar, o'quvchilar va natijalar bu yerda ko'rinmaydi.", "My Groups ": "Guruhlarim", "Vocabulary": "Lug'at", "Selection": "tanlash", "List of": "O'quvchilar", "Names": "ro'yxati", "Students'": "O'quvchilar", "Progress": "natijasi", "No group type set": "Guruh turi tanlanmagan", "Select units": "Bo'limlarni tanlash", "No students yet": "Hali o'quvchi yo'q", "Manage students": "O'quvchilarni boshqarish", "No results yet": "Hali natija yo'q", "View progress": "Natijalarni ko'rish", "Class List": "Sinf ro'yxati", "Add your class list first, then pick names at random.": "Avval sinf ro'yxatini kiriting, keyin ismlar tasodifiy tanlanadi.", "Add students": "O'quvchi qo'shish", "Prefer typing? Enter a name instead": "Ismni o'zingiz yozmoqchimisiz? Shu yerni bosing", "Back to random Pick One": "Tasodifiy tanlashga qaytish", "Quiz Settings": "So'rov sozlamalari", "Reset Today's Picks": "Bugungi tanlovni tozalash", "Mute name calling": "Ism aytishni o'chirish", "Unmute name calling": "Ism aytishni yoqish", "Cards A, B, C, D for the whole class · timer · partners check · stars": "Butun sinf uchun A, B, C, D kartalar · taymer · juftlikda tekshirish · yulduzlar", "Start Quick Word Quiz": "Quick Word Quiz'ni boshlash", "BATTLE ROUND": "BATTLE RAUNDI", "Ready for the classroom challenge?": "Sinf bellashuviga tayyormisiz?", "ENTER BATTLE ARENA": "BATTLE MAYDONIGA KIRISH", "Progress report": "Natija hisoboti", "Telegram not connected": "Telegram ulanmagan", "Connect this group’s Telegram chat once. After that, one tap sends the report poster and caption there.": "Bu guruhning Telegram chatini bir marta ulang. Keyin bitta tugma bilan poster va matn o'sha yerga yuboriladi.", "Connect Telegram group": "Telegram guruhini ulash", "More ways to share": "Boshqa ulashish usullari", "Open in Telegram": "Telegram'da ochish", "Share image": "Rasmni ulashish", "Download image": "Rasmni yuklab olish", "Copy text": "Matnni nusxalash", "No students yet. Enter a name above to begin.": "Hali o'quvchi yo'q. Boshlash uchun yuqoriga ism kiriting.", "Add": "Qo'shish", "Ready to Pick": "Tanlashga tayyor", "PICK ONE": "BITTASINI TANLASH", "PICK ONE AGAIN": "YANA TANLASH", "Mark as absent today": "Bugun yo'q deb belgilash", "Mark as present": "Bor deb belgilash", "Remove": "O'chirish", "Ask again": "Qayta so'rash", "Ask this student again": "Bu o'quvchidan qayta so'rash", "Picked today": "Bugun so'raldi", "absent": "yo'q", "Absent": "Yo'q", "Present": "Bor", "TODAY'S STUDENT": "BUGUNGI O'QUVCHI", "Call": "Chaqirish", "Call name": "Ismni aytish", "START QUIZ": "SO'ROVNI BOSHLASH", "Next up": "Navbatdagi", "Everyone has had a turn today!": "Bugun hamma so'raldi!", "Use Reset Today's Picks below to start another round.": "Yangi aylana uchun pastdagi \"Bugungi tanlovni tozalash\"ni bosing.", "Type the student's name to start their quiz.": "So'rovni boshlash uchun o'quvchi ismini yozing.", "Student name...": "O'quvchi ismi...", "Add names (Ali, Vali, Hasan...)": "Ismlarni qo'shing (Ali, Vali, Hasan...)", "Search students...": "O'quvchini qidirish...", "Search student name...": "O'quvchi ismini qidirish...", "Select Units": "Bo'limlarni tanlash", "Unit Selection": "Bo'limlarni tanlash", "Close": "Yopish", "Curriculum / group type": "Dastur / guruh turi", "No group types yet.": "Hali guruh turi yo'q.", "Create one in the Library": "Kutubxonada yaratish", "or add units from the Word Bank below.": "yoki pastdagi Word Bank'dan bo'lim qo'shing.", "Add units from the Word Bank": "Word Bank'dan bo'lim qo'shish", "Tap a lesson to add it to this group and select it.": "Darsni bossangiz, u shu guruhga qo'shiladi va tanlanadi.", "Tap a unit to add it to this group and select it.": "Bo'limni bossangiz, u shu guruhga qo'shiladi va tanlanadi.", "Choose the group for this class:": "Bu sinf uchun guruhni tanlang:", "Change Group": "Guruhni almashtirish", "Keep current group": "Hozirgi guruh qolsin", "Ready-made vocabulary": "Tayyor lug'atlar", "Choose the learner group first. Vocabulary packs stay separate, while": "Avval o'quvchilar guruhini tanlang. Lug'at paketlari alohida turadi,", "Add to My Library": "Kutubxonamga qo'shish", "makes an editable copy for you.": "esa siz uchun tahrirlanadigan nusxa yaratadi.", "Select a group to browse its ready-made vocabulary.": "Tayyor lug'atlarni ko'rish uchun guruhni tanlang.", "Main Lesson vocabulary": "Asosiy dars lug'ati", "Video Lesson vocabulary": "Video dars lug'ati", "Adult Word Bank": "Kattalar Word Bank'i", "Select a level": "Darajani tanlang", "Starter": "Starter", "Beginner": "Beginner", "Elementary": "Elementary", "Pre-Intermediate": "Pre-Intermediate", "Intermediate": "Intermediate", "Advanced": "Advanced", "Back": "Orqaga", "Loading Word Bank": "Word Bank yuklanmoqda", "Loading Word Bank…": "Word Bank yuklanmoqda…", "Word Bank could not load. Please refresh and try again.": "Word Bank yuklanmadi. Sahifani yangilab, qayta urinib ko'ring.", "No matching vocabulary pack found.": "Mos lug'at paketi topilmadi.", "Search a word, lesson, or topic...": "So'z, dars yoki mavzuni qidirish...", "Search words...": "So'zlarni qidirish...", "Group Types are curriculum levels (e.g. \"Kids 1\"). Each one holds Units, and each Unit holds its vocab words.": "Guruh turlari dastur darajalaridir (masalan, \"Kids 1\"). Har birida bo'limlar, har bo'limda esa so'zlar bor.", "New group type": "Yangi guruh turi", "e.g. Kids 1, Kids 2": "masalan, Kids 1, Kids 2", "Group types": "Guruh turlari", "Share vocabulary with other teachers: export a unit (or all units here) to a file, or import a file someone sent you.": "Lug'atni boshqa ustozlar bilan ulashing: bo'limni faylga eksport qiling yoki sizga yuborilgan faylni import qiling.", "Export all units": "Barcha bo'limlarni eksport qilish", "Import unit file": "Bo'lim faylini import qilish", "Export this unit": "Bu bo'limni eksport qilish", "New unit": "Yangi bo'lim", "e.g. Unit 1": "masalan, Unit 1", "Drag to reorder": "Tartibini o'zgartirish uchun suring", "Rename": "Nomini o'zgartirish", "Delete": "O'chirish", "Units": "Bo'limlar", "Words": "So'zlar", "Word list": "So'zlar ro'yxati", "English word": "Inglizcha so'z", "Translation": "Tarjima", "Example sentence (optional)": "Misol gap (ixtiyoriy)", "Add new word": "Yangi so'z qo'shish", "Add to list": "Ro'yxatga qo'shish", "Save to this unit": "Shu bo'limga saqlash", "No words yet. Add one above, or import a list.": "Hali so'z yo'q. Yuqorida qo'shing yoki ro'yxat import qiling.", "No words match your search.": "Qidiruvga mos so'z topilmadi.", "Import a list of words": "So'zlar ro'yxatini import qilish", "Select all": "Hammasini tanlash", "Deselect all": "Tanlovni bekor qilish", "Delete selected": "Tanlanganlarni o'chirish", "Select": "Tanlash", "Copy to other mode": "Boshqa rejimga nusxalash", "Copy": "Nusxalash", "Copy All Units": "Barcha bo'limlarni nusxalash", "Open Vocabulary Library": "Lug'atlar kutubxonasini ochish", "Add units in the Library": "Kutubxonada bo'lim qo'shish", "Add units from the Vocabulary Library": "Lug'atlar kutubxonasidan bo'lim qo'shish", "Add your vocabulary lists": "Lug'at ro'yxatlaringizni qo'shing", "Create units": "Bo'lim yaratish", "Create a vocabulary package": "Lug'at paketi yaratish", "Name it, pick (or create) a group, then paste or upload the word list. LexiGo will clean it up and save it as a ready-to-use unit.": "Nom bering, guruhni tanlang (yoki yarating), keyin so'zlar ro'yxatini joylang yoki yuklang. LexiGo uni tartibga solib, tayyor bo'lim sifatida saqlaydi.", "New group": "Yangi guruh", "Package name (e.g. Unit 5 - Animals)": "Paket nomi (masalan, Unit 5 - Animals)", "Click to upload one or several files": "Bir yoki bir nechta faylni yuklash uchun bosing", "or drag & drop them here": "yoki shu yerga sudrab tashlang", "or paste text directly —": "yoki matnni to'g'ridan-to'g'ri joylang —", "Paste your word list here... e.g. Beautiful - byutiful - chiroyli": "So'zlar ro'yxatini shu yerga joylang... masalan: Beautiful - byutiful - chiroyli", "Import words with Gemini AI": "Gemini AI bilan so'zlarni import qilish", "Choose file for AI": "AI uchun fayl tanlash", "Use pasted text": "Joylangan matndan foydalanish", "Remove file": "Faylni olib tashlash", "Generate with AI": "AI bilan yaratish", "Generate words with AI": "AI bilan so'z yaratish", "Copy prompt": "Promptni nusxalash", "Upload files": "Fayl yuklash", "Upload a folder": "Papka yuklash", "Backup & restore": "Zaxira nusxa va tiklash", "Your data lives in this browser only. If the cache gets cleared, it's gone — so download a backup file now and then, and keep it somewhere safe (Google Drive, email to yourself, etc).": "Ma'lumotlaringiz faqat shu brauzerda saqlanadi. Kesh tozalansa, ular yo'qoladi. Shuning uchun vaqti-vaqti bilan zaxira faylni yuklab olib, xavfsiz joyda saqlang (Google Drive, o'zingizga email va h.k.). Yoki Cloud sync'ni yoqing.", "Download backup": "Zaxira nusxani yuklab olish", "Restore from backup": "Zaxiradan tiklash", "Cloud sync": "Bulutga sinxronlash", "Keep your groups, names, words and results safe online, and open them on another computer or phone with one code.": "Guruhlar, ismlar, so'zlar va natijalarni internetda xavfsiz saqlang va bitta kod bilan boshqa kompyuter yoki telefonda oching.", "Turn on cloud sync": "Bulutga sinxronlashni yoqish", "Already use cloud sync on another device? Enter its code:": "Boshqa qurilmada sinxronlash yoqilganmi? O'sha kodni kiriting:", "Load my data": "Ma'lumotlarimni yuklash", "Your sync code": "Sinxronlash kodingiz", "Sync now": "Hozir sinxronlash", "Turn off on this device": "Bu qurilmada o'chirish", "Telegram reports": "Telegram hisobotlari", "Link each LexiGo group to its Telegram group once. Then one tap on Send Report posts the report poster and caption there.": "Har bir LexiGo guruhini Telegram guruhiga bir marta ulang. Keyin \"Hisobot yuborish\" tugmasi poster va matnni o'sha yerga joylaydi.", "No Telegram group linked yet. Press Connect Telegram group.": "Hali Telegram guruhi ulanmagan. \"Telegram guruhini ulash\"ni bosing.", "After connecting, press": "Ulangandan keyin guruh sahifasida yoki Guruhlarim kartasida", "on the group page or on the My Groups card. The poster and caption go straight to the Telegram group.": "tugmasini bosing. Poster va matn to'g'ridan-to'g'ri Telegram guruhiga boradi.", "Quiz background music": "So'rov fon musiqasi", "Plays quietly while a student answers. Tap a style to hear a short preview.": "O'quvchi javob berayotganda past ovozda chaladi. Qisqa namunani eshitish uchun uslubni bosing.", "Soft piano": "Yumshoq pianino", "Lo-fi beat": "Lo-fi ritm", "Warm ambient": "Iliq ambient", "Off": "O'chiq", "Waiting for the message. The group links by itself, keep this page open.": "Xabar kutilmoqda. Guruh o'zi ulanadi, bu sahifani yopmang.", "Disconnect": "Uzish", "Disconnect group": "Guruhni uzish", "Checking…": "Tekshirilmoqda…", "Create a group first": "Avval guruh yarating", "Create a group first, then come back here to connect it.": "Avval guruh yarating, keyin ulash uchun shu yerga qayting.", "Tap a group to open its full performance report.": "To'liq hisobotni ochish uchun guruhni bosing.", "Avg score": "O'rtacha ball", "Completed": "Topshirgan", "Today": "Bugun", "Daily": "Kunlik", "Weekly": "Haftalik", "Monthly": "Oylik", "Yearly": "Yillik", "All time": "Barcha vaqt", "Custom…": "Boshqa…", "Custom": "Boshqa", "days": "kun", "Show": "Ko'rsatish", "quiz": "so'rov", "student": "o'quvchi", "average": "o'rtacha", "perfect": "a'lo", "Class average": "Sinf o'rtachasi", "Download graph (PNG)": "Grafikni yuklab olish (PNG)", "Class results": "Sinf natijalari", "students tested": "o'quvchi so'raldi", "average score": "o'rtacha ball", "perfect scores": "a'lo natija", "Clear class results": "Sinf natijalarini tozalash", "Reset difficult-words memory": "Qiyin so'zlar xotirasini tozalash", "All groups": "Barcha guruhlar", "Total students": "Jami o'quvchilar", "Group average": "Guruh o'rtachasi", "Highest score": "Eng yuqori ball", "Lowest score": "Eng past ball", "Completion": "Topshirganlar", "Sort:": "Saralash:", "Score": "Ball", "Completion date": "Topshirgan sana", "Filter:": "Saralash:", "All": "Hammasi", "High (80%+)": "Yuqori (80%+)", "Medium (50–79%)": "O'rta (50–79%)", "Low (<50%)": "Past (<50%)", "High 80%+": "Yuqori 80%+", "Medium 50–79%": "O'rta 50–79%", "Low <50%": "Past <50%", "Not attempted": "Topshirmagan", "Not attempted yet": "Hali topshirmagan", "Class Insights": "Sinf tahlili", "Daily average": "Kunlik o'rtacha", "Weekly average": "Haftalik o'rtacha", "Monthly average": "Oylik o'rtacha", "Completion rate": "Topshirish darajasi", "Words practiced": "Mashq qilingan so'zlar", "Top students": "Eng yaxshi o'quvchilar", "Needs additional practice": "Qo'shimcha mashq kerak", "Most difficult words": "Eng qiyin so'zlar", "Most correctly answered words": "Eng ko'p to'g'ri topilgan so'zlar", "No data yet.": "Hali ma'lumot yo'q.", "Download Report (PDF)": "Hisobotni yuklab olish (PDF)", "Clear class history": "Sinf tarixini tozalash", "Clear class history saves a snapshot first (recoverable below in History & Rewind).": "Sinf tarixini tozalashdan oldin nusxa saqlanadi (pastdagi \"Tarix va qaytarish\"dan tiklash mumkin).", "Danger zone": "Xavfli hudud", "Reset All": "Hammasini o'chirish", "History & Rewind": "Tarix va qaytarish", "To share a daily report, open the group and use": "Kunlik hisobotni ulashish uchun guruhni oching va", "Share Report": "Hisobotni ulashish", "Telegram opens for the teacher to choose the correct group and send the prepared report.": "tugmasini bosing. Telegram ochiladi, ustoz kerakli guruhni tanlab hisobotni yuboradi.", "Tap for full progress": "To'liq natija uchun bosing", "Back to group": "Guruhga qaytish", "Clear this student's history": "Bu o'quvchi tarixini tozalash", "Quizzes completed": "Topshirilgan so'rovlar", "Vocabulary practiced": "Mashq qilingan lug'at", "Average score": "O'rtacha ball", "Current streak (days)": "Ketma-ket kunlar", "Smart Cards (80%+)": "Smart Card (80%+)", "Warning Cards (20% and below)": "Warning Card (20% va past)", "Time spent learning": "O'qishga sarflangan vaqt", "Progress over time": "Vaqt bo'yicha o'sish", "Recently learned vocabulary": "Yaqinda o'rganilgan so'zlar", "No vocabulary learned yet in this range.": "Bu davrda hali so'z o'rganilmagan.", "Most difficult vocabulary": "Eng qiyin so'zlar", "No quiz results yet for this range.": "Bu davrda hali natija yo'q.", "No quiz results for this range yet.": "Bu davrda hali natija yo'q.", "No missed words in this range. 🎉": "Bu davrda xato so'z yo'q. 🎉", "Nobody below 60% — nice work! 🎉": "60% dan pastda hech kim yo'q, zo'r! 🎉", "Leaderboard": "Reyting", "Score trend": "Ball o'zgarishi", "Scores so far": "Hozirgacha ballar", "Student": "O'quvchi", "Class leaderboard — ranked by average score for this range.": "Sinf reytingi: shu davrdagi o'rtacha ball bo'yicha.", "See how the whole class is trending over time.": "Butun sinf natijasi vaqt bo'yicha qanday o'zgarayotganini ko'ring.", "Tap a name below to show or hide their line on the chart.": "Grafikdagi chiziqni ko'rsatish yoki yashirish uchun ismni bosing.", "Reset progress history": "Natijalar tarixini tozalash", "Rewind here": "Shu yerga qaytarish", "No attempts in this snapshot.": "Bu nusxada urinish yo'q.", "Full analytics dashboard": "To'liq tahlil paneli", "Smart Card": "Smart Card", "Warning Card": "Warning Card", "Pause": "Pauza", "Resume": "Davom etish", "Meaning / emoji": "Ma'nosi / emoji", "Meaning": "Ma'nosi", "Wrong": "Xato", "Correct": "To'g'ri", "Cancel": "Bekor qilish", "Next": "Keyingi", "Undo": "Ortga qaytarish", "Pronounce": "Talaffuz", "Listen": "Tinglash", "New": "Yangi", "Review": "Takrorlash", "Mastered": "O'zlashtirilgan", "Word asked": "So'ralgan so'z", "Quiz Complete!": "So'rov tugadi!", "Save Results": "Natijani saqlash", "Save": "Saqlash", "Save the results to record this student's progress.": "O'quvchi natijasini yozib qo'yish uchun saqlang.", "Session complete": "Mashg'ulot tugadi", "Time's up!": "Vaqt tugadi!", "Easy": "Oson", "Normal": "O'rta", "Hard": "Qiyin", "Examples": "Misollar", "Synonyms": "Sinonimlar", "Synonym": "Sinonim", "Collocations": "Birikmalar", "Done": "Tayyor", "Clear": "Tozalash", "Clear all": "Hammasini tozalash", "Start": "Boshlash", "Direction": "Yo'nalish", "Time limit": "Vaqt chegarasi", "Leave": "Chiqish", "Add whole class": "Butun sinfni qo'shish", "Add by today's score": "Bugungi ball bo'yicha qo'shish", "Tap a score to add those students; tap again to remove them.": "Ballni bossangiz o'sha o'quvchilar qo'shiladi, yana bossangiz olib tashlanadi.", "No fighters yet — type a name above, or pull them in with the buttons.": "Hali ishtirokchi yo'q. Yuqoriga ism yozing yoki tugmalar bilan qo'shing.", "Words each": "Har biriga so'z", "Every fighter gets their own words — no word is asked twice in a battle.": "Har bir ishtirokchiga o'z so'zlari beriladi, bitta so'z ikki marta so'ralmaydi.", "Time per word": "Har so'zga vaqt", "No limit": "Cheklovsiz", "Any number of words": "Istalgancha so'z", "When the clock runs out the word counts as a miss and play moves on.": "Vaqt tugasa, so'z xato hisoblanadi va o'yin davom etadi.", "Add at least 2 fighters to begin.": "Boshlash uchun kamida 2 ta ishtirokchi qo'shing.", "Begin battle": "Battle'ni boshlash", "Type a student's name...": "O'quvchi ismini yozing...", "New battle": "Yangi battle", "Running order": "Navbat tartibi", "Ranking — highest to lowest": "Reyting: yuqoridan pastga", "Words each fighter faced": "Har bir ishtirokchiga tushgan so'zlar", "No quizzes recorded today yet — type names above or add the whole class.": "Bugun hali so'rov bo'lmagan. Yuqoriga ism yozing yoki butun sinfni qo'shing.", "Open": "Ochish", "Vocab Selection": "Lug'at tanlash", "Make the cards": "Kartalarni yaratish", "Group": "Guruh", "Students": "O'quvchilar", "Add students: Aliyev Ali, Karimova Malika...": "O'quvchi qo'shing: Aliyev Ali, Karimova Malika...", "None": "Hech biri", "No lessons in this group yet. Add some from the Word Bank.": "Bu guruhda hali dars yo'q. Word Bank'dan qo'shing.", "Cards": "Kartalar", "Words per card": "Har kartada so'z", "Time": "Vaqt", "Students write": "O'quvchilar yozadi", "English → Uzbek": "Inglizcha → O'zbekcha", "Uzbek → English": "O'zbekcha → Inglizcha", "New cards": "Yangi kartalar", "Reveal answers": "Javoblarni ochish", "Give stars": "Yulduz berish", "Card closed": "Karta yopiq", "Back to the group": "Guruhga qaytish", "15 seconds less": "15 soniya kam", "15 seconds more": "15 soniya ko'p", "Dark mode": "Tungi rejim", "Light mode": "Kunduzgi rejim", "Music on": "Musiqa yoniq", "Music off": "Musiqa o'chiq", "Read each name and tap their card letter. Then tap the words they got": "Har bir ismni o'qib, karta harfini bosing. Keyin topa olmagan", "wrong": "so'zlarini bosing", "(stars count themselves), or just tap the stars.": "(yulduzlar o'zi hisoblanadi) yoki faqat yulduzlarni bosing.", "Back to cards": "Kartalarga qaytish", "Add a student (Ali, Vali...)": "O'quvchi qo'shing (Ali, Vali...)", "No students in the class list yet. Add names below.": "Sinf ro'yxatida hali o'quvchi yo'q. Pastga ism qo'shing.", "Saved to Students' Progress. The poster and caption for this round go to the group's Telegram automatically.": "O'quvchilar natijasiga saqlandi. Bu raund posteri va matni guruhning Telegram'iga avtomatik yuboriladi.", "New round": "Yangi raund", "Send report again": "Hisobotni qayta yuborish", "This group is not connected to Telegram yet.": "Bu guruh hali Telegram'ga ulanmagan.", "No students yet. Add their names below.": "Hali o'quvchi yo'q. Pastga ismlarini qo'shing.", "Make paper cards for the whole class. Give each student a card letter, start the timer, and they write the translations on paper.": "Butun sinf uchun qog'oz kartalar yarating. Har bir o'quvchiga karta harfini bering, taymerni yoqing, ular tarjimani qog'ozga yozadi.", "Time is up! Collect the papers and swap them, then press": "Vaqt tugadi! Qog'ozlarni yig'ib almashtiring, keyin bosing:", "All correct:": "Hammasini topdi:", "Coming back next round:": "Keyingi raundda qaytadi:", "Close Telegram": "Telegram'ni yopish", "Add at least one student to the class list first.": "Avval sinf ro'yxatiga kamida bitta o'quvchi qo'shing.", "Give at least one student their stars first.": "Avval kamida bitta o'quvchiga yulduz bering.", "Select units with words for this group first (Vocabulary Selection).": "Avval bu guruh uchun so'zli bo'limlarni tanlang (Lug'at tanlash).", "No students in this group yet.": "Bu guruhda hali o'quvchi yo'q.", "Clear all student results?": "Barcha o'quvchi natijalari o'chirilsinmi?", "Paste some text first.": "Avval matn joylang.", "Paste or upload some vocabulary first.": "Avval lug'at joylang yoki yuklang.", "Give the package a name first.": "Avval paketga nom bering.", "Choose or create a group first.": "Avval guruhni tanlang yoki yarating.", "Both fields are required.": "Ikkala maydon ham to'ldirilishi kerak.", "Please fill in both fields.": "Iltimos, ikkala maydonni to'ldiring.", "You need at least 3 words for the quiz.": "So'rov uchun kamida 3 ta so'z kerak.", "You need at least one class.": "Kamida bitta sinf bo'lishi kerak.", "You need at least one class. Leave at least one unselected.": "Kamida bitta sinf qolishi kerak. Bittasini tanlamay qoldiring.", "This vocabulary unit is already in your Library.": "Bu bo'lim kutubxonangizda allaqachon bor.", "Backup restored! The app will now reload.": "Zaxira tiklandi! Ilova qayta yuklanadi.", "Could not create the PDF. Check your connection and try again.": "PDF yaratilmadi. Internetni tekshirib, qayta urinib ko'ring.", "Are you sure you want to reset all results for this group? This action cannot be undone.": "Bu guruhning barcha natijalari o'chirilsinmi? Buni ortga qaytarib bo'lmaydi.", "Permanently delete this saved snapshot? This cannot be undone.": "Saqlangan nusxa butunlay o'chirilsinmi? Buni ortga qaytarib bo'lmaydi.", "Reset all saved quiz results and progress history for this class? This cannot be undone.": "Bu sinfning barcha natijalari va tarixi o'chirilsinmi? Buni ortga qaytarib bo'lmaydi.", "Disconnect this group from its Telegram chat? Reports will stop until you connect again.": "Bu guruh Telegram chatidan uzilsinmi? Qayta ulamaguningizcha hisobotlar yuborilmaydi.", "Disconnect this class from its Telegram group? Reports will stop until you reconnect.": "Bu sinf Telegram guruhidan uzilsinmi? Qayta ulamaguningizcha hisobotlar yuborilmaydi.", "This will replace all current classes, word lists, rosters and results in this browser with the ones from the backup file. Continue?": "Bu brauzerdagi barcha sinflar, so'zlar, ro'yxatlar va natijalar zaxira fayldagilar bilan almashtiriladi. Davom etilsinmi?", "Load the LexiGo data saved with this code?": "Shu kod bilan saqlangan LexiGo ma'lumotlari yuklansinmi?", "It replaces the groups, names, words and results in this browser.": "Bu brauzerdagi guruhlar, ismlar, so'zlar va natijalar almashtiriladi.", "Turn off cloud sync on this device?": "Bu qurilmada bulutga sinxronlash o'chirilsinmi?", "Your data stays in this browser and in the cloud. You can turn it on again with the same code.": "Ma'lumotlar brauzerda ham, bulutda ham qoladi. Shu kod bilan qayta yoqishingiz mumkin.", "Ask them again now?": "Hozir qayta so'raysizmi?", "There is no progress to clear for this class yet.": "Bu sinfda hali tozalanadigan natija yo'q.", "Smart review history cleared for this class.": "Bu sinf uchun takrorlash tarixi tozalandi.", "No chart to download yet. Pick a range with at least one quiz result first.": "Hali yuklab olinadigan grafik yo'q. Avval kamida bitta natijasi bor davrni tanlang.", "Allow pop-ups to preview the report.": "Hisobotni ko'rish uchun qalqib chiquvchi oynalarga ruxsat bering.", "Could not export the chart image. Try again.": "Grafik rasmi yuklanmadi. Qayta urinib ko'ring.", "Reset smart review history for this class? Every word will count as \"never seen\" again for all students.": "Bu sinf uchun takrorlash tarixi tozalansinmi? Barcha so'zlar hamma o'quvchilar uchun \"hali ko'rilmagan\" bo'lib qoladi.", "The package text area already contains teacher content. Replace it with the generated content?": "Paket maydonida allaqachon matn bor. Yaratilgan matn bilan almashtirilsinmi?", "Something went wrong saving this result. Please try \"Save Results and Finish the Quiz\" again.": "Natijani saqlashda xato bo'ldi. Iltimos, \"Natijani saqlash va so'rovni tugatish\"ni qayta bosing.", "Save Results and Finish the Quiz": "Natijani saqlash va so'rovni tugatish", "No internet. The report is saved and will go to Telegram automatically when the connection is back.": "Internet yo'q. Hisobot saqlandi va internet qaytganda Telegram'ga o'zi yuboriladi.", "Preparing the report poster…": "Hisobot posteri tayyorlanmoqda…", "Sending to Telegram…": "Telegram'ga yuborilmoqda…", "Checking Telegram…": "Telegram tekshirilmoqda…", "Saved to the cloud just now.": "Hozirgina bulutga saqlandi.", "Creating your sync code…": "Sinxronlash kodi yaratilmoqda…", "Checking the code…": "Kod tekshirilmoqda…", "Changes waiting to be saved…": "O'zgarishlar saqlanishni kutmoqda…", "Code copied.": "Kod nusxalandi.", "Keep this code private. Enter it on another device (Settings → Cloud sync) to open the same data there.": "Bu kodni hech kimga bermang. Shu ma'lumotlarni boshqa qurilmada ochish uchun u yerda kiriting (Sozlamalar → Bulutga sinxronlash).", "Language": "Til"};
-  Object.assign(D, {".txt, .csv, .json, .pdf or .docx accepted · each file is processed independently": ".txt, .csv, .json, .pdf yoki .docx · har bir fayl alohida ishlanadi", ".txt, .csv, .pdf or .docx accepted": ".txt, .csv, .pdf yoki .docx qabul qilinadi", "Upload a PDF, a photo of a page, a Word or text file — or use the text pasted above. Gemini keeps only the English words and skips Uzbek, transcripts and everything else, then adds": "PDF, sahifa rasmi, Word yoki matn faylini yuklang yoki yuqoriga joylangan matndan foydalaning. Gemini faqat inglizcha so'zlarni oladi, o'zbekcha, transkripsiya va boshqa narsalarni tashlab ketadi, keyin qo'shadi:", "Paste text, or upload or drop any file — a PDF, a photo of a page, a Word or text file. The AI keeps only the English words and skips Uzbek, transcripts and everything else, then adds": "Matnni joylang yoki istalgan faylni yuklang: PDF, sahifa rasmi, Word yoki matn fayli. AI faqat inglizcha so'zlarni oladi, o'zbekcha, transkripsiya va boshqa narsalarni tashlab ketadi, keyin qo'shadi:", "a kid-friendly pronunciation": "bolalarga oson talaffuz", "an IPA transcript, examples and synonyms": "IPA transkripsiya, misollar va sinonimlar", ", the Uzbek meaning and an emoji. Check the list below, then press": ", o'zbekcha ma'no va emoji. Pastdagi ro'yxatni tekshiring, keyin bosing:", ", the Uzbek meaning and an emoji.": ", o'zbekcha ma'no va emoji.", "to save it to My Library.": "va u Kutubxonamga saqlanadi.", "...or paste the text here, e.g. 1. Beautiful - byutiful - chiroyli": "...yoki matnni shu yerga joylang, masalan: 1. Beautiful - byutiful - chiroyli", "No classes yet. Create a class first, then its results appear here.": "Hali sinf yo'q. Avval sinf yarating, keyin uning natijalari shu yerda chiqadi.", "+ Create a class": "+ Sinf yaratish", "Create a class": "Sinf yaratish", "No groups yet — click \"+ New group\"": "Hali guruh yo'q: \"+ Yangi guruh\" tugmasini bosing", "Click to choose a file": "Fayl tanlash uchun bosing", "Click to upload": "Yuklash uchun bosing", "or drag & drop a file here": "yoki faylni shu yerga sudrab tashlang", "or drag & drop it here": "yoki shu yerga sudrab tashlang", "PDF, image, .docx, .txt or .csv · up to 5 MB": "PDF, rasm, .docx, .txt yoki .csv · 5 MB gacha", "Connect a group to a class": "Guruhni sinfga ulash", "Generate with your AI tool": "AI vositangiz bilan yaratish", "One tap opens the tool with the ready prompt": "Bir bosishda vosita tayyor so'rov bilan ochiladi", "Bring the AI’s JSON reply back — everything is created here": "AI bergan JSON javobni shu yerga qaytaring, hammasi shu yerda yaratiladi", "Last 2 days": "Oxirgi 2 kun", "Last 3 days": "Oxirgi 3 kun", "Last 4 days": "Oxirgi 4 kun", "Or any custom range — last": "Yoki istalgan oraliq: oxirgi", "Quick preview also understands:": "Tezkor ko'rinish bularni ham tushunadi:", "Got a unit file exported by another teacher? Upload it to add its words to this unit.": "Boshqa o'qituvchi yuborgan bo'lim fayli bormi? Uni yuklang, so'zlari shu bo'limga qo'shiladi.", "Every time you clear history, a snapshot is saved here. View any snapshot, or rewind to bring it back as the live data (today's data gets snapshotted first, so it's never lost).": "Tarixni har safar tozalaganingizda shu yerda nusxa saqlanadi. Istalgan nusxani ko'ring yoki uni qaytaring (bugungi ma'lumot avval nusxalanadi, shuning uchun yo'qolmaydi).", "🎯 Smart review — prioritize words this student struggles with": "🎯 Aqlli takrorlash: o'quvchi qiynalgan so'zlar ko'proq so'raladi", "📋 Show asked words to class — a side list of the words already asked appears during the quiz": "📋 So'ralgan so'zlarni sinfga ko'rsatish: so'rov paytida yon tomonda ro'yxat chiqadi", "📚 This class's vocabulary comes from its Group Type's units. Add, edit or import words in the Library.": "📚 Bu sinf so'zlari guruh turidagi bo'limlardan olinadi. So'zlarni Kutubxonada qo'shing, tahrirlang yoki import qiling.", "⬆️ Upload .json file": "⬆️ .json fayl yuklash", "⬆️ Upload .json file(s)": "⬆️ .json fayl(lar) yuklash", "⬇ Image (PNG)": "⬇ Rasm (PNG)", "✨ Generate Multiple Units": "✨ Bir nechta bo'lim yaratish", "📡 Test connection": "📡 Ulanishni tekshirish", "📱 Telegram Bot Settings": "📱 Telegram bot sozlamalari", "⚠️ Advanced: no report server? Paste a bot token directly (not recommended)": "⚠️ Qo'shimcha: hisobot serveri yo'qmi? Bot tokenini to'g'ridan-to'g'ri joylang (tavsiya etilmaydi)", "Name for the new class (e.g. \"Wednesday 9:00\").": "Yangi sinf nomi (masalan, \"Chorshanba 9:00\").", "To add several at once, separate them with commas:": "Bir nechtasini birdan qo'shish uchun vergul bilan ajrating:", "Name for the new group (e.g. \"Kids 1\"):": "Yangi guruh nomi (masalan, \"Kids 1\"):", "Name for the new group type (e.g. \"Kids 1\").": "Yangi guruh turi nomi (masalan, \"Kids 1\").", "Name for the new unit (e.g. \"Unit 1\").": "Yangi bo'lim nomi (masalan, \"Unit 1\").", "To add several at once, separate them with commas (Kids 1, Kids 2) or use a range (Kids 1-4):": "Bir nechtasini birdan qo'shish uchun vergul bilan ajrating (Kids 1, Kids 2) yoki oraliq yozing (Kids 1-4):", "To add several at once, separate them with commas (Unit 1, Unit 2) or use a range (Unit 1-10):": "Bir nechtasini birdan qo'shish uchun vergul bilan ajrating (Unit 1, Unit 2) yoki oraliq yozing (Unit 1-10):", "Rename group type:": "Guruh turi nomini o'zgartirish:", "Rename unit:": "Bo'lim nomini o'zgartirish:", "Rename class:": "Sinf nomini o'zgartirish:", "Uzbek meaning:": "O'zbekcha ma'nosi:", "Emoji:": "Emoji:", "Could not find that group — nothing was reset.": "Bu guruh topilmadi, hech narsa tozalanmadi.", "Everyone has had a turn today. Press \"Reset today's picks\" to go again.": "Bugun hamma navbatini oldi. Qaytadan boshlash uchun \"Bugungi tanlovni tozalash\"ni bosing.", "Not enough words for a battle where nobody repeats.": "Takrorlanmaydigan bellashuv uchun so'z yetarli emas.", "Another device": "Boshqa qurilma", "1. Package name": "1. Paket nomi", "2. Group": "2. Guruh", "3. Add the words": "3. So'zlarni qo'shing", "e.g. Unit 5 - Animals": "masalan, Unit 5 - Animals", "+ New group": "+ Yangi guruh", "Vocabulary Selection": "Lug'at tanlash", "List of Names": "O'quvchilar ro'yxati", "No groups yet": "Hali guruh yo'q", "🎲 Pick a student": "🎲 O'quvchini tanlash", "Pick a student": "O'quvchini tanlash", "🎲 Pick another student": "🎲 Yana bir o'quvchini tanlash", "Pick another student": "Yana bir o'quvchini tanlash", "Start a battle": "Battle'ni boshlash", "Type a name instead": "Ismni qo'lda kiritish", "Open with code": "Kod bilan ochish", "Sound: on": "Ovoz: yoqiq", "Sound: off": "Ovoz: o'chiq", "Make a new word set from a file, pasted text or AI.": "Fayl, matn yoki AI orqali yangi so'zlar to'plamini yarating.", "Create a group first, then connect it to its Telegram group here.": "Avval guruh yarating, keyin uni shu yerda Telegram guruhiga ulang.", "+ Create a group": "+ Guruh yaratish", "Create a group": "Guruh yaratish", "Switch mode": "Rejimni almashtirish", "Lesson": "Dars", "Games": "O'yinlar", "Students": "O'quvchilar", "Report": "Hisobot", "Results": "Natijalar", "Clean the list with AI": "Ro'yxatni AI bilan tozalash", "AI keeps only the English words and adds the Uzbek meaning, pronunciation and an emoji. Works with PDF, photos, Word and text files.": "AI faqat inglizcha so'zlarni oladi va o'zbekcha ma'no, talaffuz va emoji qo'shadi. PDF, rasm, Word va matn fayllari bilan ishlaydi.", "✨ Clean the pasted text with AI": "✨ Joylangan matnni AI bilan tozalash", "Back": "Orqaga", "Word Bank": "Word Bank", "No answers yet today. Pick a student to start the quiz.": "Bugun hali javob yo'q. So'rovni boshlash uchun o'quvchini tanlang.", "Create a class first, then connect it to its Telegram group here.": "Avval sinf yarating, keyin uni shu yerda Telegram guruhiga ulang.", "Battle": "Battle", "Quick Word Quiz": "Quick Word Quiz", "New battle": "Yangi Battle", "Begin battle": "Battle'ni boshlash", "Today's lessons": "Bugungi darslar", "Open →": "Ochish →", "Open": "Ochish"});
-  const P = [[/^(\d+) students?$/,"$1 ta o'quvchi"],[/^(\d+) words?$/,"$1 ta so'z"],[/^(\d+) cards?$/,"$1 ta karta"],[/^(\d+) results? saved$/,"$1 ta natija saqlandi"],[/^Save (\d+) results?$/,"$1 ta natijani saqlash"],[/^(\d+) stars?$/,"$1 ta yulduz"],[/^Card ([A-H])$/,"$1 karta"],[/^Word (\d+) of (\d+)$/,"$1-so'z ($2 tadan)"],[/^answer (\d+) words$/,"$1 ta so'zga javob"],[/^(\d+) students? waiting for a turn today\.$/,"$1 ta o'quvchi navbat kutmoqda."],[/^(\d+) not picked today$/,"bugun $1 tasi so'ralmagan"],[/^(\d+) absent( today)?$/,"$1 tasi yo'q"],[/^Avg (\d+)%$/,"O'rtacha $1%"],[/^(\d+) quiz(zes)?$/,"$1 ta so'rov"],[/^latest (\d+)%$/,"oxirgisi $1%"],[/^last (.+)$/,"oxirgisi $1"],[/^Fighters \((\d+) \/ (\d+)\)$/,"Ishtirokchilar ($1 / $2)"],[/^(\d+) of (\d+) lessons?$/,"$2 tadan $1 ta dars"],[/^(\d+) of (\d+) selected$/,"$2 tadan $1 tasi tanlangan"],[/^every card gets the same share of each lesson$/,"har kartaga har darsdan teng ulush tushadi"],[/^(\d+) selected words$/,"$1 ta tanlangan so'z"],[/^(\d+) needed — some words will repeat on different cards\.$/,"$1 ta kerak, ba'zi so'zlar turli kartalarda takrorlanadi."],[/^(\d+) needed — open Vocab Selection and tick a lesson\.$/,"$1 ta kerak, Lug'at tanlashni ochib dars belgilang."],[/^(\d+) needed$/,"$1 ta kerak"],[/^(\d+) coming back$/,"$1 tasi qaytadi"],[/^(\d+) min$/,"$1 daq"],[/^Lessons (\d+)–(\d+)$/,"$1–$2-darslar"],[/^(\d+)\/(\d+)$/,"$1/$2"],[/^score per quiz, %$/,"har so'rov bali, %"],[/^Showing: (.+)$/,"Ko'rsatilmoqda: $1"],[/^Remove (.+)$/,"O'chirish: $1"],[/^Last (\d+) days$/,"Oxirgi $1 kun"],[/^Sent to (.+)\.$/,"$1 guruhiga yuborildi."],[/^Last saved (.+)$/,"Oxirgi saqlash: $1"],[/^(.+) was already asked today\.$/,"$1 bugun so'ralgan."],[/^Their earlier result from today \((.+)\) will be replaced by the new one\.$/,"Bugungi avvalgi natijasi ($1) yangisi bilan almashtiriladi."],[/^Remove (.+) from this group\?$/,"$1 bu guruhdan o'chirilsinmi?"],[/^This class needs at least (\d+) words\. Open Vocabulary Selection and tick some units first\.$/,"Bu sinf uchun kamida $1 ta so'z kerak. Avval Lug'at tanlashni ochib bo'limlarni belgilang."]];
+  Object.assign(D, {".txt, .csv, .json, .pdf or .docx accepted · each file is processed independently": ".txt, .csv, .json, .pdf yoki .docx · har bir fayl alohida ishlanadi", ".txt, .csv, .pdf or .docx accepted": ".txt, .csv, .pdf yoki .docx qabul qilinadi", "Upload a PDF, a photo of a page, a Word or text file — or use the text pasted above. Gemini keeps only the English words and skips Uzbek, transcripts and everything else, then adds": "PDF, sahifa rasmi, Word yoki matn faylini yuklang yoki yuqoriga joylangan matndan foydalaning. Gemini faqat inglizcha so'zlarni oladi, o'zbekcha, transkripsiya va boshqa narsalarni tashlab ketadi, keyin qo'shadi:", "Paste text, or upload or drop any file — a PDF, a photo of a page, a Word or text file. The AI keeps only the English words and skips Uzbek, transcripts and everything else, then adds": "Matnni joylang yoki istalgan faylni yuklang: PDF, sahifa rasmi, Word yoki matn fayli. AI faqat inglizcha so'zlarni oladi, o'zbekcha, transkripsiya va boshqa narsalarni tashlab ketadi, keyin qo'shadi:", "a kid-friendly pronunciation": "bolalarga oson talaffuz", "an IPA transcript, examples and synonyms": "IPA transkripsiya, misollar va sinonimlar", ", the Uzbek meaning and an emoji. Check the list below, then press": ", o'zbekcha ma'no va emoji. Pastdagi ro'yxatni tekshiring, keyin bosing:", ", the Uzbek meaning and an emoji.": ", o'zbekcha ma'no va emoji.", "to save it to My Library.": "va u Kutubxonamga saqlanadi.", "...or paste the text here, e.g. 1. Beautiful - byutiful - chiroyli": "...yoki matnni shu yerga joylang, masalan: 1. Beautiful - byutiful - chiroyli", "No classes yet. Create a class first, then its results appear here.": "Hali sinf yo'q. Avval sinf yarating, keyin uning natijalari shu yerda chiqadi.", "+ Create a class": "+ Sinf yaratish", "Create a class": "Sinf yaratish", "No groups yet — click \"+ New group\"": "Hali guruh yo'q: \"+ Yangi guruh\" tugmasini bosing", "Click to choose a file": "Fayl tanlash uchun bosing", "Click to upload": "Yuklash uchun bosing", "or drag & drop a file here": "yoki faylni shu yerga sudrab tashlang", "or drag & drop it here": "yoki shu yerga sudrab tashlang", "PDF, image, .docx, .txt or .csv · up to 5 MB": "PDF, rasm, .docx, .txt yoki .csv · 5 MB gacha", "Connect a group to a class": "Guruhni sinfga ulash", "Generate with your AI tool": "AI vositangiz bilan yaratish", "One tap opens the tool with the ready prompt": "Bir bosishda vosita tayyor so'rov bilan ochiladi", "Bring the AI’s JSON reply back — everything is created here": "AI bergan JSON javobni shu yerga qaytaring, hammasi shu yerda yaratiladi", "Last 2 days": "Oxirgi 2 kun", "Last 3 days": "Oxirgi 3 kun", "Last 4 days": "Oxirgi 4 kun", "Or any custom range — last": "Yoki istalgan oraliq: oxirgi", "Quick preview also understands:": "Tezkor ko'rinish bularni ham tushunadi:", "Got a unit file exported by another teacher? Upload it to add its words to this unit.": "Boshqa o'qituvchi yuborgan bo'lim fayli bormi? Uni yuklang, so'zlari shu bo'limga qo'shiladi.", "Every time you clear history, a snapshot is saved here. View any snapshot, or rewind to bring it back as the live data (today's data gets snapshotted first, so it's never lost).": "Tarixni har safar tozalaganingizda shu yerda nusxa saqlanadi. Istalgan nusxani ko'ring yoki uni qaytaring (bugungi ma'lumot avval nusxalanadi, shuning uchun yo'qolmaydi).", "🎯 Smart review — prioritize words this student struggles with": "🎯 Aqlli takrorlash: o'quvchi qiynalgan so'zlar ko'proq so'raladi", "📋 Show asked words to class — a side list of the words already asked appears during the quiz": "📋 So'ralgan so'zlarni sinfga ko'rsatish: so'rov paytida yon tomonda ro'yxat chiqadi", "📚 This class's vocabulary comes from its Group Type's units. Add, edit or import words in the Library.": "📚 Bu sinf so'zlari guruh turidagi bo'limlardan olinadi. So'zlarni Kutubxonada qo'shing, tahrirlang yoki import qiling.", "⬆️ Upload .json file": "⬆️ .json fayl yuklash", "⬆️ Upload .json file(s)": "⬆️ .json fayl(lar) yuklash", "⬇ Image (PNG)": "⬇ Rasm (PNG)", "✨ Generate Multiple Units": "✨ Bir nechta bo'lim yaratish", "📡 Test connection": "📡 Ulanishni tekshirish", "📱 Telegram Bot Settings": "📱 Telegram bot sozlamalari", "⚠️ Advanced: no report server? Paste a bot token directly (not recommended)": "⚠️ Qo'shimcha: hisobot serveri yo'qmi? Bot tokenini to'g'ridan-to'g'ri joylang (tavsiya etilmaydi)", "Name for the new class (e.g. \"Wednesday 9:00\").": "Yangi sinf nomi (masalan, \"Chorshanba 9:00\").", "To add several at once, separate them with commas:": "Bir nechtasini birdan qo'shish uchun vergul bilan ajrating:", "Name for the new group (e.g. \"Kids 1\"):": "Yangi guruh nomi (masalan, \"Kids 1\"):", "Name for the new group type (e.g. \"Kids 1\").": "Yangi guruh turi nomi (masalan, \"Kids 1\").", "Name for the new unit (e.g. \"Unit 1\").": "Yangi bo'lim nomi (masalan, \"Unit 1\").", "To add several at once, separate them with commas (Kids 1, Kids 2) or use a range (Kids 1-4):": "Bir nechtasini birdan qo'shish uchun vergul bilan ajrating (Kids 1, Kids 2) yoki oraliq yozing (Kids 1-4):", "To add several at once, separate them with commas (Unit 1, Unit 2) or use a range (Unit 1-10):": "Bir nechtasini birdan qo'shish uchun vergul bilan ajrating (Unit 1, Unit 2) yoki oraliq yozing (Unit 1-10):", "Rename group type:": "Guruh turi nomini o'zgartirish:", "Rename unit:": "Bo'lim nomini o'zgartirish:", "Rename class:": "Sinf nomini o'zgartirish:", "Uzbek meaning:": "O'zbekcha ma'nosi:", "Emoji:": "Emoji:", "Could not find that group — nothing was reset.": "Bu guruh topilmadi, hech narsa tozalanmadi.", "Everyone has had a turn today. Press \"Reset today's picks\" to go again.": "Bugun hamma navbatini oldi. Qaytadan boshlash uchun \"Bugungi tanlovni tozalash\"ni bosing.", "Not enough words for a battle where nobody repeats.": "Takrorlanmaydigan bellashuv uchun so'z yetarli emas.", "Another device": "Boshqa qurilma", "1. Package name": "1. Paket nomi", "2. Group": "2. Guruh", "3. Add the words": "3. So'zlarni qo'shing", "e.g. Unit 5 - Animals": "masalan, Unit 5 - Animals", "+ New group": "+ Yangi guruh", "Vocabulary Selection": "Lug'at tanlash", "List of Names": "O'quvchilar ro'yxati", "No groups yet": "Hali guruh yo'q", "🎲 Pick a student": "🎲 O'quvchini tanlash", "Pick a student": "O'quvchini tanlash", "🎲 Pick another student": "🎲 Yana bir o'quvchini tanlash", "Pick another student": "Yana bir o'quvchini tanlash", "Start a battle": "Battle'ni boshlash", "Type a name instead": "Ismni qo'lda kiritish", "Open with code": "Kod bilan ochish", "Sound: on": "Ovoz: yoqiq", "Sound: off": "Ovoz: o'chiq", "Make a new word set from a file, pasted text or AI.": "Fayl, matn yoki AI orqali yangi so'zlar to'plamini yarating.", "Create a group first, then connect it to its Telegram group here.": "Avval guruh yarating, keyin uni shu yerda Telegram guruhiga ulang.", "+ Create a group": "+ Guruh yaratish", "Create a group": "Guruh yaratish", "Switch mode": "Rejimni almashtirish", "Lesson": "Dars", "Games": "O'yinlar", "Students": "O'quvchilar", "Report": "Hisobot", "Results": "Natijalar", "Clean the list with AI": "Ro'yxatni AI bilan tozalash", "AI keeps only the English words and adds the Uzbek meaning, pronunciation and an emoji. Works with PDF, photos, Word and text files.": "AI faqat inglizcha so'zlarni oladi va o'zbekcha ma'no, talaffuz va emoji qo'shadi. PDF, rasm, Word va matn fayllari bilan ishlaydi.", "✨ Clean the pasted text with AI": "✨ Joylangan matnni AI bilan tozalash", "Back": "Orqaga", "Word Bank": "Word Bank", "No answers yet today. Pick a student to start the quiz.": "Bugun hali javob yo'q. So'rovni boshlash uchun o'quvchini tanlang.", "Create a class first, then connect it to its Telegram group here.": "Avval sinf yarating, keyin uni shu yerda Telegram guruhiga ulang.", "Battle": "Battle", "Quick Word Quiz": "Quick Word Quiz", "New battle": "Yangi Battle", "Begin battle": "Battle'ni boshlash", "Today's lessons": "Bugungi darslar", "Open →": "Ochish →", "Open": "Ochish", "Install app": "Ilovani o'rnatish", "Saved": "Saqlandi", "Saving…": "Saqlanmoqda…", "Offline": "Internetsiz", "Not saved yet": "Hali saqlanmadi", "Cloud saving off": "Bulutga saqlash o'chiq", "Turn it on in Settings": "Sozlamalarda yoqing", "Saving to the cloud": "Bulutga saqlanmoqda", "Saved to the cloud": "Bulutga saqlandi", "Saved on this computer. It goes to the cloud when the internet is back.": "Shu kompyuterda saqlandi. Internet qaytganda bulutga yuboriladi.", "Review today": "Bugungi takrorlash", "Got wrong last time": "Oxirgi safar xato qilingan", "Not asked for 2 weeks": "2 haftadan beri so'ralmagan", "Ask these first: on": "Avval shularni so'rash: yoqiq", "Ask these first: off": "Avval shularni so'rash: o'chiq", "Show on screen": "Ekranda ko'rsatish", "Each quiz starts with the student's own missed words, then these.": "Har bir so'rov o'quvchining o'zi xato qilgan so'zlardan, keyin shulardan boshlanadi.", "Turn on to ask these words before new ones.": "Yoqsangiz, bu so'zlar yangi so'zlardan oldin so'raladi.", "After the first quizzes, the words students get wrong appear here.": "Birinchi so'rovlardan keyin o'quvchilar xato qilgan so'zlar shu yerda chiqadi.", "Nothing to review. Every word asked so far was answered right last time.": "Takrorlash kerak emas. Hozirgacha so'ralgan har bir so'zga oxirgi safar to'g'ri javob berilgan.", "Show meanings": "Ma'nolarini ko'rsatish", "Hide meanings": "Ma'nolarini yashirish", "Homework link": "Uyga vazifa havolasi", "+ New homework": "+ Yangi vazifa", "New homework": "Yangi vazifa", "Make a short quiz from this class's words. Students open the link or scan the QR code on their phones at home, and their results come back here.": "Shu sinf so'zlaridan qisqa test tuzing. O'quvchilar uyda telefonda havolani ochadi yoki QR kodni skanerlaydi, natijalari shu yerga qaytadi.", "Link": "Havola", "Title": "Nomi", "Words": "So'zlar", "All selected words": "Barcha tanlangan so'zlar", "Review today words": "Bugungi takrorlash so'zlari", "How many": "Nechta", "All": "Hammasi", "Students pick the Uzbek meaning of each word. The link works for 60 days.": "O'quvchilar har bir so'zning o'zbekcha ma'nosini tanlaydi. Havola 60 kun ishlaydi.", "Cancel": "Bekor qilish", "Make the link": "Havola yaratish", "Making…": "Yaratilmoqda…", "Students scan the QR code with their phone camera, or open the link. Send the link to the class Telegram group.": "O'quvchilar QR kodni telefon kamerasi bilan skanerlaydi yoki havolani ochadi. Havolani sinf Telegram guruhiga yuboring.", "Copy link": "Havolani nusxalash", "Copied": "Nusxalandi", "Done": "Tayyor", "Loading…": "Yuklanmoqda…", "students answered": "o'quvchi javob berdi", "average": "o'rtacha", "Most missed": "Eng ko'p xato", "Student": "O'quvchi", "Score": "Ball", "Time": "Vaqt", "Missed words": "Xato so'zlar", "No answers yet. Results appear here as students finish.": "Hali javob yo'q. O'quvchilar tugatgani sari natijalar shu yerda chiqadi.", "Not answered yet": "Hali javob bermagan", "Stop taking answers": "Javob qabul qilishni to'xtatish", "Open the homework again": "Vazifani qayta ochish", "Refresh": "Yangilash", "answer": "javob", "answers": "javob", "words": "so'z", "min": "daq", "This class needs at least 4 words with Uzbek meanings. Open Vocabulary Selection and tick some units first.": "Bu sinfda o'zbekcha ma'nosi bor kamida 4 ta so'z kerak. Avval Lug'at tanlashni ochib bo'limlarni belgilang.", "The homework service is not reachable.": "Uyga vazifa xizmatiga ulanib bo'lmadi.", "No internet connection.": "Internet yo'q.", "This device cannot read the results of that homework.": "Bu qurilma shu vazifa natijalarini o'qiy olmaydi.", "After the homework, each student can save these words in Lexify with one tap and keep learning them with games. To send the words straight to Lexify, use this link:": "Vazifadan keyin har bir o'quvchi bu so'zlarni bir bosishda Lexify'ga saqlab, o'yinlar bilan yodlashi mumkin. So'zlarni to'g'ridan-to'g'ri Lexify'ga yuborish uchun shu havoladan foydalaning:", "Live game on phones": "Telefonda jonli o'yin", "Students join with a QR code and answer each word on their phone. The board shows the answers and the leaderboard.": "O'quvchilar QR kod orqali kiradi va har bir so'zga telefonda javob beradi. Doskada javoblar va reyting ko'rinadi.", "Start a live game": "Jonli o'yinni boshlash", "How many words": "Nechta so'z", "Seconds for each word": "Har so'zga soniya", "Students see the English word and pick its Uzbek meaning. Faster right answers get more points.": "O'quvchilar inglizcha so'zni ko'radi va o'zbekcha ma'nosini tanlaydi. Tezroq to'g'ri javob ko'proq ball oladi.", "Open the game": "O'yinni ochish", "Opening…": "Ochilmoqda…", "Code": "Kod", "Scan the QR code with your phone camera": "Telefon kamerasi bilan QR kodni skanerlang", "or open": "yoki oching", "and type the code": "va kodni yozing", "students joined": "o'quvchi kirdi", "sec": "soniya", "answered": "javob berdi", "Show the answer": "Javobni ko'rsatish", "Final results": "Yakuniy natijalar", "Next word": "Keyingi so'z", "Stop the live game?": "Jonli o'yin to'xtatilsinmi?", "The live game server is not reachable.": "Jonli o'yin serveriga ulanib bo'lmadi.", "A live game needs at least 3 words with Uzbek meanings.": "Jonli o'yin uchun o'zbekcha ma'nosi bor kamida 3 ta so'z kerak."});
+  const P = [[/^(\d+) students?$/,"$1 ta o'quvchi"],[/^(\d+) words?$/,"$1 ta so'z"],[/^(\d+) cards?$/,"$1 ta karta"],[/^(\d+) results? saved$/,"$1 ta natija saqlandi"],[/^Save (\d+) results?$/,"$1 ta natijani saqlash"],[/^(\d+) stars?$/,"$1 ta yulduz"],[/^Card ([A-H])$/,"$1 karta"],[/^Word (\d+) of (\d+)$/,"$1-so'z ($2 tadan)"],[/^answer (\d+) words$/,"$1 ta so'zga javob"],[/^(\d+) students? waiting for a turn today\.$/,"$1 ta o'quvchi navbat kutmoqda."],[/^(\d+) not picked today$/,"bugun $1 tasi so'ralmagan"],[/^(\d+) absent( today)?$/,"$1 tasi yo'q"],[/^Avg (\d+)%$/,"O'rtacha $1%"],[/^(\d+) quiz(zes)?$/,"$1 ta so'rov"],[/^latest (\d+)%$/,"oxirgisi $1%"],[/^last (.+)$/,"oxirgisi $1"],[/^Fighters \((\d+) \/ (\d+)\)$/,"Ishtirokchilar ($1 / $2)"],[/^(\d+) of (\d+) lessons?$/,"$2 tadan $1 ta dars"],[/^(\d+) of (\d+) selected$/,"$2 tadan $1 tasi tanlangan"],[/^every card gets the same share of each lesson$/,"har kartaga har darsdan teng ulush tushadi"],[/^(\d+) selected words$/,"$1 ta tanlangan so'z"],[/^(\d+) needed — some words will repeat on different cards\.$/,"$1 ta kerak, ba'zi so'zlar turli kartalarda takrorlanadi."],[/^(\d+) needed — open Vocab Selection and tick a lesson\.$/,"$1 ta kerak, Lug'at tanlashni ochib dars belgilang."],[/^(\d+) needed$/,"$1 ta kerak"],[/^(\d+) coming back$/,"$1 tasi qaytadi"],[/^(\d+) words to review$/,"$1 ta so'z takrorlanadi"],[/^(\d+) min$/,"$1 daq"],[/^Lessons (\d+)–(\d+)$/,"$1–$2-darslar"],[/^(\d+)\/(\d+)$/,"$1/$2"],[/^score per quiz, %$/,"har so'rov bali, %"],[/^Showing: (.+)$/,"Ko'rsatilmoqda: $1"],[/^Remove (.+)$/,"O'chirish: $1"],[/^Last (\d+) days$/,"Oxirgi $1 kun"],[/^Sent to (.+)\.$/,"$1 guruhiga yuborildi."],[/^Last saved (.+)$/,"Oxirgi saqlash: $1"],[/^(.+) was already asked today\.$/,"$1 bugun so'ralgan."],[/^Their earlier result from today \((.+)\) will be replaced by the new one\.$/,"Bugungi avvalgi natijasi ($1) yangisi bilan almashtiriladi."],[/^Remove (.+) from this group\?$/,"$1 bu guruhdan o'chirilsinmi?"],[/^This class needs at least (\d+) words\. Open Vocabulary Selection and tick some units first\.$/,"Bu sinf uchun kamida $1 ta so'z kerak. Avval Lug'at tanlashni ochib bo'limlarni belgilang."]];
   const SKIP = 'script,style,textarea,code,pre,.word-front,.word-back,.qwq-ask,.qwq-ans,.qwq-sw,.tgv2,.awa-word,[data-no-i18n]';
   const ATTRS = ['placeholder', 'title', 'aria-label'];
   let L = 'uz';
@@ -16639,21 +16769,28 @@ function qwqRender() {
   function touched(storage, key) {
     if (applying || storage !== window.localStorage || EXCLUDE.test(String(key))) return;
     const st = state();
-    if (!st.code) return;
+    if (!st.code) { scheduleAuto(); return; }
     if (!st.dirty) setState({ dirty: true });
+    if (typeof window.lgSyncChipRender === 'function') setTimeout(window.lgSyncChipRender, 0);
     clearTimeout(timer);
     timer = setTimeout(() => window.cloudSyncPush(), 4000);
   }
   Storage.prototype.setItem = function (k, v) { const r = origSet.call(this, k, v); touched(this, k); return r; };
   Storage.prototype.removeItem = function (k) { const r = origRemove.call(this, k); touched(this, k); return r; };
 
-  function status(msg) { const el = document.getElementById('cloudSyncStatus'); if (el) el.textContent = msg; }
+  let lastError = '';
+  function status(msg) {
+    lastError = /^\u26a0/.test(msg || '') ? msg : (msg && /^\u2705/.test(msg) ? '' : lastError);
+    const el = document.getElementById('cloudSyncStatus'); if (el) el.textContent = msg;
+    if (typeof window.lgSyncChipRender === 'function') window.lgSyncChipRender();
+  }
 
   window.cloudSyncPush = async function (force) {
     const st = state();
     if (!st.code || pushing) return;
     if (!navigator.onLine) { status('📴 Offline. Changes will be saved to the cloud when the internet is back.'); return; }
     pushing = true;
+    if (typeof window.lgSyncChipRender === 'function') window.lgSyncChipRender();
     try {
       const body = await encode(snapshot());
       const res = await api('push', { code: st.code, baseRev: st.rev || 0, data: body.data, enc: body.enc, device: device(), force: !!force });
@@ -16670,7 +16807,7 @@ function qwqRender() {
         pushing = false; await window.cloudSyncPush(true); return;
       }
       status('⚠️ ' + e.message);
-    } finally { pushing = false; }
+    } finally { pushing = false; if (typeof window.lgSyncChipRender === 'function') window.lgSyncChipRender(); }
   };
 
   window.cloudSyncPull = async function (reload) {
@@ -16689,6 +16826,7 @@ function qwqRender() {
     status('⏳ Creating your sync code…');
     try {
       const res = await api('create');
+      try { localStorage.removeItem('lexigo_cloud_off_v1'); } catch (e) {}
       setState({ code: res.code, rev: 0, dirty: true, syncedAt: 0 });
       await window.cloudSyncPush();
       renderCloudSync();
@@ -16709,7 +16847,7 @@ function qwqRender() {
   };
   window.cloudSyncDisable = function () {
     if (!confirm('Turn off cloud sync on this device?\n\nYour data stays in this browser and in the cloud. You can turn it on again with the same code.')) return;
-    applying = true; try { localStorage.removeItem(STATE_KEY); } finally { applying = false; }
+    applying = true; try { localStorage.removeItem(STATE_KEY); localStorage.setItem('lexigo_cloud_off_v1', '1'); } finally { applying = false; }
     renderCloudSync();
   };
   window.cloudSyncCopy = function () {
@@ -16742,8 +16880,29 @@ function qwqRender() {
   window.renderCloudSync = renderCloudSync;
 
   // On start: load a newer cloud copy, or save local changes made offline.
+  // Cloud saving is on by default: a teacher who has made a class or a word
+  // list gets a private sync code automatically (unless they turned it off).
+  function hasTeacherData() {
+    try { return (typeof classes !== 'undefined' && classes.length > 0) || !!localStorage.getItem('vqt_units_v1'); } catch (e) { return false; }
+  }
+  async function autoEnable() {
+    let off = false; try { off = localStorage.getItem('lexigo_cloud_off_v1') === '1'; } catch (e) {}
+    if (state().code || off || !navigator.onLine || !hasTeacherData()) return;
+    try { await window.cloudSyncEnable(); } catch (e) {}
+  }
+  // A teacher who makes their first class after the page opened gets cloud
+  // saving switched on a few seconds later (one try per page load).
+  let autoTimer = 0, autoTried = false;
+  function scheduleAuto() {
+    if (autoTried || autoTimer) return;
+    autoTimer = setTimeout(async () => { autoTimer = 0; if (!hasTeacherData()) return; autoTried = true; await autoEnable(); }, 5000);
+  }
+  window.lgCloudState = state;
+  window.lgCloudInfo = function () { const st = state(); let off = false; try { off = localStorage.getItem('lexigo_cloud_off_v1') === '1'; } catch (e) {} return { code: !!st.code, dirty: !!st.dirty, syncedAt: st.syncedAt || 0, pushing: pushing, error: lastError, off: off, online: navigator.onLine }; };
+  window.lgCloudAutoEnable = autoEnable;
   async function startup() {
     renderCloudSync();
+    await autoEnable();
     const st = state();
     if (!st.code || !navigator.onLine) return;
     let justLoaded = false;
@@ -16758,7 +16917,7 @@ function qwqRender() {
       if (st.dirty) window.cloudSyncPush();
     } catch (e) {}
   }
-  window.addEventListener('online', () => { if (state().dirty) window.cloudSyncPush(); });
+  window.addEventListener('online', () => { if (state().dirty) window.cloudSyncPush(); else if (!state().code) { autoTried = false; scheduleAuto(); } });
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden' && state().dirty) { clearTimeout(timer); window.cloudSyncPush(); }
   });
@@ -16975,6 +17134,630 @@ function qwqRender() {
   var oc = window.openClass;
   if (typeof oc === 'function') window.openClass = function (id) { pushRecent(id); return oc.apply(this, arguments); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', renderRecent); else renderRecent();
+})();
+</script>
+<script>
+/* 9A: "Install app" button on Home. The browser's install offer is caught by
+   the page around this one (index.html); this button shows it. Hidden when
+   LexiGo already runs as an installed app or the browser can't install. */
+(function () {
+  function host() { try { return window.parent && window.parent !== window ? window.parent : window; } catch (e) { return window; } }
+  function installed() {
+    try { return host().matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: standalone)').matches; } catch (e) { return false; }
+  }
+  function render() {
+    const utils = document.querySelector('#sec-main-menu .og-utils');
+    if (!utils) return;
+    let b = document.getElementById('lgInstallBtn');
+    const ev = (function () { try { return host().lgInstallEvent; } catch (e) { return null; } })();
+    if (!ev || installed()) { if (b) b.remove(); return; }
+    if (!b) {
+      b = document.createElement('button');
+      b.id = 'lgInstallBtn'; b.type = 'button'; b.className = 'og-util lgv3-install';
+      b.innerHTML = '<span class="lg-ti"><svg class="lg-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span><span class="lg-tl">Install app</span>';
+      b.addEventListener('click', async function () {
+        const e = (function () { try { return host().lgInstallEvent; } catch (er) { return null; } })();
+        if (!e) return;
+        e.prompt();
+        try { await e.userChoice; } catch (er) {}
+        try { host().lgInstallEvent = null; } catch (er) {}
+        render();
+      });
+      utils.insertBefore(b, utils.firstChild);
+    }
+  }
+  try { host().addEventListener('lg-install-ready', render); } catch (e) {}
+  window.lgv3RenderInstall = render;
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', render); else render();
+  // Opened on its own (not inside the app frame): register the offline helper here too.
+  if (host() === window && 'serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(function () {});
+})();
+</script>
+<script>
+/* 8: "Review today" card on the class Lesson tab. Uses the per-student word
+   history the quiz already keeps (wordHistory) to list the words this class
+   gets wrong most, and the words nobody has been asked for two weeks. With
+   "Ask these first" on, each student's quiz starts with their own missed
+   words, then the class's hard words, then the usual new words. */
+(function () {
+  const T = s => (typeof window.lgT === 'function' ? window.lgT(s) : s);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const DAY = 86400000, STALE_DAYS = 14;
+  const focusKey = () => 'lexigo_review_focus_v1__' + (typeof currentClassId !== 'undefined' ? currentClassId : '');
+  function focusOn() { try { return localStorage.getItem(focusKey()) === '1'; } catch (e) { return false; } }
+  function setFocus(on) { try { if (on) localStorage.setItem(focusKey(), '1'); else localStorage.removeItem(focusKey()); } catch (e) {} }
+
+  function data() {
+    let pool = [];
+    try { pool = uniqueQuizWords(allWords || []); } catch (e) { return null; }
+    const ids = {}; pool.forEach(w => { if (w && w.id != null) ids[w.id] = w; });
+    const st = {};
+    const hist = (typeof wordHistory !== 'undefined' && wordHistory) || {};
+    Object.keys(hist).forEach(sk => {
+      const h = hist[sk] || {};
+      Object.keys(h).forEach(id => {
+        if (!ids[id]) return;
+        const r = h[id] || {};
+        const s = st[id] || (st[id] = { wrong: 0, seen: 0, last: 0 });
+        s.seen++; if (r.lastResult === false) s.wrong++;
+        s.last = Math.max(s.last, r.lastSeen || 0);
+      });
+    });
+    const now = Date.now();
+    const hard = pool.filter(w => st[w.id] && st[w.id].wrong > 0)
+      .sort((a, b) => (st[b.id].wrong - st[a.id].wrong) || (st[a.id].last - st[b.id].last));
+    const stale = pool.filter(w => st[w.id] && !st[w.id].wrong && now - st[w.id].last > STALE_DAYS * DAY)
+      .sort((a, b) => st[a.id].last - st[b.id].last);
+    const never = pool.filter(w => !st[w.id]).length;
+    return { pool, st, hard, stale, never };
+  }
+
+  function render() {
+    const hub = document.getElementById('groupHub');
+    const pick = document.getElementById('pickOneCard');
+    if (!hub || !pick) return;
+    let card = document.getElementById('lgReviewCard');
+    const d = data();
+    if (!d || !d.pool.length) { if (card) card.remove(); return; }
+    if (!card) {
+      card = document.createElement('div');
+      card.id = 'lgReviewCard'; card.className = 'card lgv3-review';
+      card.setAttribute('data-lgv3-tab', 'lesson');
+      pick.parentNode.insertBefore(card, pick.nextSibling);
+      card.addEventListener('click', e => {
+        const b = e.target.closest('[data-rv]'); if (!b) return;
+        const a = b.getAttribute('data-rv');
+        if (a === 'focus') { setFocus(!focusOn()); render(); }
+        else if (a === 'show') showOnScreen();
+        else if (a === 'more') { card.classList.toggle('lgv3-rv-all'); }
+      });
+    }
+    const on = focusOn();
+    const todo = d.hard.length + d.stale.length;
+    const chip = (w, n) => '<span class="lgv3-rv-w" data-no-i18n title="' + esc(w.uzb || '') + '">' + esc(w.word) + (n ? '<b>' + n + '</b>' : '') + '</span>';
+    let body;
+    if (!todo) {
+      body = '<p class="hint lgv3-rv-empty">' + (d.never === d.pool.length
+        ? 'After the first quizzes, the words students get wrong appear here.'
+        : 'Nothing to review. Every word asked so far was answered right last time.') + '</p>';
+    } else {
+      const HARD_MAX = 14;
+      body = '';
+      if (d.hard.length) {
+        body += '<div class="lgv3-rv-row"><span class="lgv3-rv-lbl">Got wrong last time</span><div class="lgv3-rv-chips">'
+          + d.hard.map((w, i) => (i === HARD_MAX ? '<span class="lgv3-rv-rest">' : '') + chip(w, d.st[w.id].wrong)).join('')
+          + (d.hard.length > HARD_MAX ? '</span><button type="button" class="lgv3-rv-more" data-rv="more" data-no-i18n>+' + (d.hard.length - HARD_MAX) + '</button>' : '')
+          + '</div></div>';
+      }
+      if (d.stale.length) {
+        body += '<div class="lgv3-rv-row"><span class="lgv3-rv-lbl">Not asked for 2 weeks</span><div class="lgv3-rv-chips lgv3-rv-muted">'
+          + d.stale.slice(0, 10).map(w => chip(w, 0)).join('')
+          + (d.stale.length > 10 ? '<span class="lgv3-rv-n" data-no-i18n>+' + (d.stale.length - 10) + '</span>' : '')
+          + '</div></div>';
+      }
+      body += '<div class="lgv3-rv-actions">'
+        + '<button type="button" class="btn ' + (on ? 'btn-primary' : '') + ' lgv3-rv-toggle" data-rv="focus"><span class="lgv3-rv-sw' + (on ? ' on' : '') + '"></span>' + (on ? 'Ask these first: on' : 'Ask these first: off') + '</button>'
+        + (d.hard.length ? '<button type="button" class="btn" data-rv="show">&#128250; Show on screen</button>' : '')
+        + '<span class="hint lgv3-rv-hint">' + (on ? 'Each quiz starts with the student\'s own missed words, then these.' : 'Turn on to ask these words before new ones.') + '</span>'
+        + '</div>';
+    }
+    card.innerHTML = '<div class="lgv3-rv-head"><span class="add-form-title" style="margin:0;">&#127919; Review today</span>'
+      + (todo ? '<span class="lgv3-rv-count">' + todo + ' words to review</span>' : '') + '</div>' + body;
+  }
+
+  function showOnScreen() {
+    const d = data(); if (!d || !d.hard.length) return;
+    let m = document.getElementById('lgReviewShow');
+    if (m) m.remove();
+    m = document.createElement('div');
+    m.id = 'lgReviewShow'; m.className = 'lgv3-rv-modal';
+    const words = d.hard.slice(0, 12);
+    m.innerHTML = '<div class="lgv3-rv-sheet"><div class="lgv3-rv-mhead"><span class="add-form-title" style="margin:0;">&#127919; Review today</span>'
+      + '<span><button type="button" class="btn btn-sm" data-m="mean">Show meanings</button> <button type="button" class="btn btn-sm" data-m="close">&#10005; Close</button></span></div>'
+      + '<div class="lgv3-rv-grid">' + words.map(w => '<div class="lgv3-rv-big" data-no-i18n><span class="e">' + esc(w.emoji || '') + '</span><b>' + esc(w.word) + '</b><i>' + esc(w.uzb || '') + '</i></div>').join('') + '</div></div>';
+    m.addEventListener('click', e => {
+      const b = e.target.closest('[data-m]');
+      if (e.target === m || (b && b.getAttribute('data-m') === 'close')) { m.remove(); return; }
+      if (b && b.getAttribute('data-m') === 'mean') {
+        const sh = m.classList.toggle('lgv3-rv-meanings');
+        b.textContent = T(sh ? 'Hide meanings' : 'Show meanings');
+      }
+    });
+    document.body.appendChild(m);
+  }
+
+  // Put review words first in each student's quiz while "Ask these first" is on.
+  const origPick = window.pickWordsForStudent;
+  if (typeof origPick === 'function') {
+    window.pickWordsForStudent = function (name) {
+      const res = origPick.apply(this, arguments);
+      try {
+        if (!focusOn() || !res || !res.length) return res;
+        const d = data(); if (!d) return res;
+        const mine = (wordHistory[studentKey(name)] || {});
+        const own = d.pool.filter(w => mine[w.id] && mine[w.id].lastResult === false);
+        const seen = {}; const prio = [];
+        own.concat(d.hard, d.stale).forEach(w => { const k = quizWordKey(w); if (!seen[k]) { seen[k] = 1; prio.push(w); } });
+        const inRes = {}; res.forEach(w => { inRes[quizWordKey(w)] = 1; });
+        const add = prio.filter(w => !inRes[quizWordKey(w)]);
+        const slots = Math.max(0, Math.ceil(res.length * 0.6) - res.filter(w => seen[quizWordKey(w)]).length);
+        const take = add.slice(0, slots);
+        if (!take.length) return res;
+        // Replace words that are not review words, from the end.
+        const out = res.slice();
+        let ti = 0;
+        for (let i = out.length - 1; i >= 0 && ti < take.length; i--) {
+          if (!seen[quizWordKey(out[i])]) out[i] = take[ti++];
+        }
+        try { markWordsUsedInCycle(take.slice(0, ti)); } catch (e) {}
+        return shuffleArray(out);
+      } catch (e) { return res; }
+    };
+  }
+
+  function wrap(name, after) {
+    const f = window[name]; if (typeof f !== 'function') return;
+    window[name] = function () { const r = f.apply(this, arguments); try { after.apply(this, arguments); } catch (e) {} return r; };
+  }
+  wrap('openClass', render);
+  wrap('showSection', id => { if (id === 'sec-home') render(); });
+  wrap('closeUnitPicker', render);
+  wrap('saveSelectedUnitIds', () => setTimeout(render, 0));
+  wrap('resetSmartReviewHistory', render);
+  window.lgRenderReview = render;
+  window.lgReviewData = data;
+})();
+</script>
+<script>
+/* 5: Homework link. The teacher makes a short word quiz from the class's
+   words, students open the link (or scan the QR) on their phones, and the
+   answers come back here. Server: /api/homework. Links are kept per class in
+   lexigo_hw_v1__<classId> (part of cloud saving, so the results open on the
+   teacher's other computers too). */
+(function () {
+  const T = s => (typeof window.lgT === 'function' ? window.lgT(s) : s);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const cid = () => (typeof currentClassId !== 'undefined' ? currentClassId : '');
+  const listKey = () => 'lexigo_hw_v1__' + cid();
+  const load = () => { try { const v = JSON.parse(localStorage.getItem(listKey()) || '[]'); return Array.isArray(v) ? v : []; } catch (e) { return []; } };
+  const save = l => { try { localStorage.setItem(listKey(), JSON.stringify(l.slice(0, 30))); } catch (e) {} };
+  const linkOf = id => location.origin + '/hw.html?h=' + id;
+  const lexifyLinkOf = id => 'https://lexify.abdulbosit-sk.workers.dev/#/lexigo/' + id + '/' + location.host;
+  const counts = {};
+
+  async function api(action, payload) {
+    const res = await fetch('/api/homework', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(Object.assign({ action }, payload || {})) });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || !data.ok) throw new Error(data.error || (navigator.onLine ? 'The homework service is not reachable.' : 'No internet connection.'));
+    return data;
+  }
+  let qrLoading = null;
+  function qrLib() {
+    if (window.qrcode) return Promise.resolve();
+    if (!qrLoading) qrLoading = new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'qrcode.js'; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+    return qrLoading;
+  }
+  window.lgQrLib = qrLib;
+  async function qrSvg(text) {
+    try { await qrLib(); const q = window.qrcode(0, 'M'); q.addData(text); q.make(); return q.createSvgTag({ cellSize: 8, margin: 2, scalable: true }); }
+    catch (e) { return ''; }
+  }
+  function modal(html) {
+    const old = document.getElementById('lgHwModal'); if (old) old.remove();
+    const m = document.createElement('div');
+    m.id = 'lgHwModal'; m.className = 'lgv3-rv-modal';
+    m.innerHTML = '<div class="lgv3-rv-sheet lgv3-hw-sheet">' + html + '</div>';
+    m.addEventListener('click', e => { if (e.target === m || e.target.closest('[data-hw="close"]')) m.remove(); });
+    document.body.appendChild(m);
+    return m;
+  }
+  const head = t => '<div class="lgv3-rv-mhead"><span class="add-form-title" style="margin:0;">' + t + '</span><button type="button" class="btn btn-sm" data-hw="close">&#10005; Close</button></div>';
+  const p2 = n => String(n).padStart(2, '0');
+  const dm = d => p2(d.getDate()) + '.' + p2(d.getMonth() + 1);
+  const fmtDate = t => { const d = new Date(t); return dm(d) + ', ' + p2(d.getHours()) + ':' + p2(d.getMinutes()); };
+
+  function render() {
+    const anchor = document.getElementById('lgReviewCard') || document.getElementById('pickOneCard');
+    if (!anchor || !cid()) return;
+    let card = document.getElementById('lgHwCard');
+    if (!card) {
+      card = document.createElement('div');
+      card.id = 'lgHwCard'; card.className = 'card lgv3-hw';
+      card.setAttribute('data-lgv3-tab', 'lesson');
+      card.addEventListener('click', e => {
+        const b = e.target.closest('[data-hw]'); if (!b) return;
+        const a = b.getAttribute('data-hw'), id = b.getAttribute('data-id');
+        if (a === 'new') openNew();
+        else if (a === 'res') openResults(id);
+        else if (a === 'link') { const h = load().find(x => x.id === id); if (h) showLink(h); }
+      });
+    }
+    if (card.previousElementSibling !== anchor) anchor.parentNode.insertBefore(card, anchor.nextSibling);
+    const list = load();
+    card.innerHTML = '<div class="lgv3-rv-head"><span class="add-form-title" style="margin:0;">&#128221; Homework link</span>'
+      + '<button type="button" class="btn btn-primary btn-sm lgv3-hw-new" data-hw="new">+ New homework</button></div>'
+      + (list.length
+        ? '<div class="lgv3-hw-list">' + list.slice(0, 4).map(h => '<div class="lgv3-hw-row"><span class="t"><b data-no-i18n>' + esc(h.title) + '</b><small data-no-i18n>' + esc(fmtDate(h.createdAt)) + ' · ' + h.count + ' ' + T('words') + '</small></span>'
+          + '<span class="n" id="lgHwN-' + h.id + '" data-no-i18n>' + (counts[h.id] != null ? counts[h.id] + ' ' + T(counts[h.id] === 1 ? 'answer' : 'answers') : '') + '</span>'
+          + '<button type="button" class="btn btn-sm" data-hw="link" data-id="' + h.id + '">&#128279; Link</button>'
+          + '<button type="button" class="btn btn-sm" data-hw="res" data-id="' + h.id + '">&#128202; Results</button></div>').join('') + '</div>'
+        : '<p class="hint" style="margin:0;">Make a short quiz from this class\'s words. Students open the link or scan the QR code on their phones at home, and their results come back here.</p>');
+    list.slice(0, 4).forEach(h => {
+      if (counts[h.id] != null || !navigator.onLine) return;
+      counts[h.id] = '';
+      api('results', { id: h.id, key: h.key }).then(d => {
+        counts[h.id] = new Set(d.results.map(r => r.name.trim().toLowerCase())).size;
+        const el = document.getElementById('lgHwN-' + h.id);
+        if (el) el.textContent = counts[h.id] + ' ' + T(counts[h.id] === 1 ? 'answer' : 'answers');
+      }).catch(() => { delete counts[h.id]; });
+    });
+  }
+
+  function sources() {
+    let all = [];
+    try { all = uniqueQuizWords(allWords || []).filter(w => w && w.word && w.uzb); } catch (e) {}
+    let rev = [];
+    try { const d = window.lgReviewData && window.lgReviewData(); if (d) rev = d.hard.concat(d.stale).filter(w => w.uzb); } catch (e) {}
+    return { all, rev };
+  }
+
+  function openNew() {
+    const s = sources();
+    if (s.all.length < 4) { alert(T('This class needs at least 4 words with Uzbek meanings. Open Vocabulary Selection and tick some units first.')); return; }
+    const cls = (classes || []).find(c => c.id === cid()) || {};
+    let unitNames = '';
+    try { unitNames = units.filter(u => selectedUnitIds.indexOf(u.id) !== -1).map(u => u.name).slice(0, 3).join(', '); } catch (e) {}
+    const title = (unitNames || 'Homework') + ' · ' + dm(new Date());
+    const m = modal(head('&#128221; New homework')
+      + '<label class="lgv3-hw-l">Title</label><input type="text" id="lgHwTitle" maxlength="80" value="' + esc(title) + '" />'
+      + '<label class="lgv3-hw-l">Words</label><div class="lgv3-hw-opts">'
+      + '<label class="lgv3-hw-o"><input type="radio" name="lgHwSrc" value="all" checked /> <span>All selected words</span> <b data-no-i18n>' + s.all.length + '</b></label>'
+      + (s.rev.length >= 4 ? '<label class="lgv3-hw-o"><input type="radio" name="lgHwSrc" value="rev" /> <span>Review today words</span> <b data-no-i18n>' + s.rev.length + '</b></label>' : '')
+      + '</div>'
+      + '<label class="lgv3-hw-l">How many</label><div class="qs-chips lgv3-hw-n" data-no-i18n>' + [10, 15, 20, 0].map((n, k) => '<button type="button" class="qs-chip' + (k === 0 ? ' active' : '') + '" data-n="' + n + '">' + (n || T('All')) + '</button>').join('') + '</div>'
+      + '<p class="hint" style="margin:14px 0 0;">Students pick the Uzbek meaning of each word. The link works for 60 days.</p>'
+      + '<p class="hint lgv3-hw-err" id="lgHwErr"></p>'
+      + '<div class="lgv3-hw-act"><button type="button" class="btn" data-hw="close">Cancel</button><button type="button" class="btn btn-primary" id="lgHwCreate">Make the link</button></div>');
+    let n = 10;
+    m.querySelectorAll('.lgv3-hw-n [data-n]').forEach(b => b.onclick = () => { n = +b.getAttribute('data-n'); m.querySelectorAll('.lgv3-hw-n [data-n]').forEach(x => x.classList.toggle('active', x === b)); });
+    m.querySelector('#lgHwCreate').onclick = async ev => {
+      const btn = ev.currentTarget, err = m.querySelector('#lgHwErr');
+      const src = (m.querySelector('input[name="lgHwSrc"]:checked') || {}).value === 'rev' ? s.rev : s.all;
+      let pick = src.slice();
+      if (src === s.all) pick = shuffleArray(pick);
+      if (n) pick = pick.slice(0, n);
+      const words = pick.map(w => ({ word: w.word, uzb: w.uzb, emoji: w.emoji || '' }));
+      btn.disabled = true; btn.textContent = T('Making…'); err.textContent = '';
+      try {
+        const t = m.querySelector('#lgHwTitle').value.trim() || title;
+        const d = await api('create', { title: t, className: cls.name || '', words });
+        const h = { id: d.id, key: d.key, title: t, createdAt: d.createdAt, count: words.length };
+        const l = load(); l.unshift(h); save(l); counts[h.id] = 0;
+        render(); showLink(h);
+      } catch (e) { err.textContent = '⚠️ ' + T(e.message); btn.disabled = false; btn.textContent = T('Make the link'); }
+    };
+  }
+
+  async function showLink(h) {
+    const url = linkOf(h.id);
+    const m = modal(head('&#128279; ' + T('Homework link'))
+      + '<div class="lgv3-hw-link"><div class="qr" id="lgHwQr"></div><div class="side"><b class="tt" data-no-i18n>' + esc(h.title) + '</b>'
+      + '<p class="hint">Students scan the QR code with their phone camera, or open the link. Send the link to the class Telegram group.</p>'
+      + '<div class="url" data-no-i18n>' + esc(url) + '</div>'
+      + '<div class="lgv3-hw-act" style="justify-content:flex-start;"><button type="button" class="btn btn-primary" id="lgHwCopy">&#128203; Copy link</button><button type="button" class="btn" data-hw="close">Done</button></div>'
+      + '<div class="lgv3-hw-lx"><b>&#128242; Lexify</b><p class="hint">After the homework, each student can save these words in Lexify with one tap and keep learning them with games. To send the words straight to Lexify, use this link:</p>'
+      + '<div class="lgv3-hw-lxrow"><span class="url" data-no-i18n>' + esc(lexifyLinkOf(h.id)) + '</span><button type="button" class="btn btn-sm" id="lgHwCopyLx">&#128203; Copy</button></div></div>'
+      + '</div></div>');
+    m.querySelector('#lgHwCopyLx').onclick = ev => {
+      const b = ev.currentTarget, u = lexifyLinkOf(h.id);
+      (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => { b.textContent = '✓ ' + T('Copied'); }, () => { window.prompt(T('Copy link'), u); });
+    };
+    m.querySelector('#lgHwCopy').onclick = ev => {
+      const b = ev.currentTarget;
+      (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(() => { b.textContent = '✓ ' + T('Copied'); }, () => { window.prompt(T('Copy link'), url); });
+    };
+    const svg = await qrSvg(url);
+    const q = m.querySelector('#lgHwQr'); if (q) q.innerHTML = svg || '';
+  }
+
+  async function openResults(id) {
+    const h = load().find(x => x.id === id); if (!h) return;
+    const m = modal(head('&#128202; ' + esc(h.title)) + '<div id="lgHwRes"><p class="hint">' + T('Loading…') + '</p></div>');
+    const box = m.querySelector('#lgHwRes');
+    let d;
+    try { d = await api('results', { id: h.id, key: h.key }); }
+    catch (e) { box.innerHTML = '<p class="hint lgv3-hw-err">⚠️ ' + esc(T(e.message)) + '</p>'; return; }
+    // First try of each student counts; later tries are shown as a number.
+    const by = new Map();
+    d.results.forEach(r => { const k = r.name.trim().toLowerCase(); if (!by.has(k)) by.set(k, Object.assign({ tries: 1 }, r)); else by.get(k).tries++; });
+    const rows = Array.from(by.values()).sort((a, b) => a.name.localeCompare(b.name));
+    counts[h.id] = rows.length; render();
+    const miss = {};
+    rows.forEach(r => r.answers.forEach(a => { if (!a.pass) miss[a.word] = (miss[a.word] || 0) + 1; }));
+    const top = Object.keys(miss).sort((a, b) => miss[b] - miss[a]).slice(0, 8);
+    const avg = rows.length ? Math.round(rows.reduce((s, r) => s + r.score / r.total, 0) / rows.length * 100) : 0;
+    let names = [];
+    try { names = (loadRoster(cid()) || []).filter(n => !by.has(String(n).trim().toLowerCase())); } catch (e) {}
+    const mins = ms => ms ? Math.max(1, Math.round(ms / 60000)) + ' ' + T('min') : '';
+    box.innerHTML = (rows.length
+      ? '<div class="lgv3-hw-sum"><span><b>' + rows.length + '</b> ' + T('students answered') + '</span><span><b>' + avg + '%</b> ' + T('average') + '</span>'
+        + (top.length ? '<span class="mw">' + T('Most missed') + ': <span data-no-i18n>' + top.map(w => esc(w) + ' <i>' + miss[w] + '</i>').join(', ') + '</span></span>' : '') + '</div>'
+        + '<table class="lgv3-hw-tbl"><thead><tr><th>Student</th><th>Score</th><th>Time</th><th>Missed words</th></tr></thead><tbody>'
+        + rows.map(r => { const p = Math.round(r.score / r.total * 100); return '<tr><td data-no-i18n><b>' + esc(r.name) + '</b>' + (r.tries > 1 ? ' <small>×' + r.tries + '</small>' : '') + '<br><small>' + esc(fmtDate(r.at)) + '</small></td>'
+          + '<td data-no-i18n><span class="sc ' + (p >= 80 ? 'g' : p >= 50 ? 'y' : 'r') + '">' + r.score + '/' + r.total + '</span></td><td data-no-i18n>' + mins(r.durationMs) + '</td>'
+          + '<td data-no-i18n>' + r.answers.filter(a => !a.pass).map(a => esc(a.word)).join(', ') + '</td></tr>'; }).join('')
+        + '</tbody></table>'
+      : '<p class="hint">No answers yet. Results appear here as students finish.</p>')
+      + (names.length ? '<p class="hint lgv3-hw-not">' + T('Not answered yet') + ': <span data-no-i18n>' + names.map(esc).join(', ') + '</span></p>' : '')
+      + '<div class="lgv3-hw-act"><button type="button" class="btn" id="lgHwClose">' + (d.closed ? T('Open the homework again') : T('Stop taking answers')) + '</button>'
+      + '<button type="button" class="btn" id="lgHwShow">&#128279; Link</button><button type="button" class="btn btn-primary" id="lgHwRef">&#8635; Refresh</button></div>';
+    box.querySelector('#lgHwRef').onclick = () => openResults(id);
+    box.querySelector('#lgHwShow').onclick = () => showLink(h);
+    box.querySelector('#lgHwClose').onclick = async () => { try { await api(d.closed ? 'reopen' : 'close', { id: h.id, key: h.key }); } catch (e) {} openResults(id); };
+  }
+
+  function wrap(name, after) {
+    const f = window[name]; if (typeof f !== 'function') return;
+    window[name] = function () { const r = f.apply(this, arguments); try { after.apply(this, arguments); } catch (e) {} return r; };
+  }
+  wrap('openClass', render);
+  wrap('showSection', id => { if (id === 'sec-home') render(); });
+  if (typeof window.lgRenderReview === 'function') wrap('lgRenderReview', render);
+  window.lgRenderHomework = render;
+})();
+</script>
+<script>
+/* 1: Live class game. Students join on their phones (QR code or a 6-digit
+   code at /live.html) and answer each word; the board shows the word, the
+   answers coming in, the right answer and the leaderboard. The game server
+   runs on Lexify's Worker (/api/live, database D1). */
+(function () {
+  const T = s => (typeof window.lgT === 'function' ? window.lgT(s) : s);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const API = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? location.origin + '/api/live' : 'https://lexify.abdulbosit-sk.workers.dev/api/live';
+  const COLORS = ['#e2553f', '#3b7be6', '#e0a21b', '#22a05a'];
+  let G = null, poll = 0;
+
+  async function api(action, payload) {
+    const res = await fetch(API, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(Object.assign({ action }, payload || {})) });
+    const d = await res.json().catch(() => ({}));
+    if (!res.ok || !d.ok) throw new Error(d.error || (navigator.onLine ? 'The live game server is not reachable.' : 'No internet connection.'));
+    return d;
+  }
+  function pool() {
+    let all = [];
+    try { all = uniqueQuizWords(allWords || []).filter(w => w && w.word && w.uzb); } catch (e) {}
+    const seen = {}; return all.filter(w => { const k = String(w.uzb).trim().toLowerCase(); if (seen[k]) return false; seen[k] = 1; return true; });
+  }
+  function buildQuestions(n) {
+    const p = pool(), pick = shuffleArray(p).slice(0, n || p.length);
+    return pick.map(w => {
+      const others = shuffleArray(p.filter(x => x !== w)).slice(0, 3).map(x => x.uzb);
+      const options = shuffleArray(others.concat(w.uzb));
+      return { word: w.word, emoji: w.emoji || '', options, correct: options.indexOf(w.uzb) };
+    });
+  }
+
+  function card() {
+    const after = document.querySelector('#groupHub .qwq-cta');
+    if (!after) return;
+    let c = document.getElementById('lgLiveCard');
+    if (!c) {
+      c = document.createElement('div');
+      c.id = 'lgLiveCard'; c.className = 'card lgv3-live-card';
+      c.setAttribute('data-lgv3-tab', 'games');
+      c.innerHTML = '<div class="lgv3-live-cta"><span class="ic">&#128241;</span><span class="tx"><b>Live game on phones</b><small>Students join with a QR code and answer each word on their phone. The board shows the answers and the leaderboard.</small></span>'
+        + '<button type="button" class="btn btn-primary" id="lgLiveStart">&#9654; Start a live game</button></div>';
+      c.querySelector('#lgLiveStart').onclick = setup;
+      after.parentNode.insertBefore(c, after.nextSibling);
+    }
+  }
+
+  function overlay(html) {
+    let o = document.getElementById('lgLive');
+    if (!o) { o = document.createElement('div'); o.id = 'lgLive'; o.className = 'lgv3-live'; document.body.appendChild(o); }
+    o.innerHTML = html;
+    return o;
+  }
+  function close() {
+    clearInterval(poll); poll = 0; G = null;
+    const o = document.getElementById('lgLive'); if (o) o.remove();
+    try { if (typeof stopBgMusic === 'function') stopBgMusic(); } catch (e) {}
+  }
+
+  function setup() {
+    const p = pool();
+    if (p.length < 4) { alert(T('This class needs at least 4 words with Uzbek meanings. Open Vocabulary Selection and tick some units first.')); return; }
+    const counts = [5, 10, 15].filter(n => n < p.length).concat([0]);
+    const o = overlay('<div class="lgv3-live-setup"><div class="lgv3-rv-mhead"><span class="add-form-title" style="margin:0;">&#128241; ' + T('Live game on phones') + '</span><button type="button" class="btn btn-sm" data-x>&#10005; ' + T('Close') + '</button></div>'
+      + '<label class="lgv3-hw-l">' + T('How many words') + '</label><div class="qs-chips" id="lgLvN" data-no-i18n>' + counts.map((n, i) => '<button type="button" class="qs-chip' + (i === Math.min(1, counts.length - 1) ? ' active' : '') + '" data-v="' + n + '">' + (n || T('All') + ' (' + p.length + ')') + '</button>').join('') + '</div>'
+      + '<label class="lgv3-hw-l">' + T('Seconds for each word') + '</label><div class="qs-chips" id="lgLvS" data-no-i18n>' + [10, 20, 30].map(n => '<button type="button" class="qs-chip' + (n === 20 ? ' active' : '') + '" data-v="' + n + '">' + n + '</button>').join('') + '</div>'
+      + '<p class="hint" style="margin:14px 0 0;">' + T('Students see the English word and pick its Uzbek meaning. Faster right answers get more points.') + '</p>'
+      + '<p class="hint lgv3-hw-err" id="lgLvErr"></p>'
+      + '<div class="lgv3-hw-act"><button type="button" class="btn" data-x>' + T('Cancel') + '</button><button type="button" class="btn btn-primary" id="lgLvGo">' + T('Open the game') + '</button></div></div>');
+    o.querySelectorAll('[data-x]').forEach(b => b.onclick = close);
+    const val = id => +o.querySelector('#' + id + ' .active').getAttribute('data-v');
+    ['lgLvN', 'lgLvS'].forEach(id => o.querySelectorAll('#' + id + ' [data-v]').forEach(b => b.onclick = () => { o.querySelectorAll('#' + id + ' [data-v]').forEach(x => x.classList.toggle('active', x === b)); }));
+    o.querySelector('#lgLvGo').onclick = async ev => {
+      const btn = ev.currentTarget; btn.disabled = true; btn.textContent = T('Opening…');
+      const questions = buildQuestions(val('lgLvN'));
+      const cls = (classes || []).find(c => c.id === currentClassId) || {};
+      try {
+        const d = await api('create', { title: cls.name || 'LexiGo', questions, secs: val('lgLvS') });
+        G = { code: d.code, key: d.key, questions, secs: d.secs, phase: 'lobby', q: -1, last: null };
+        lobby(); poll = setInterval(refresh, 1000); refresh();
+      } catch (e) { o.querySelector('#lgLvErr').textContent = '⚠️ ' + T(e.message); btn.disabled = false; btn.textContent = T('Open the game'); }
+    };
+  }
+
+  const joinUrl = () => location.origin + '/live.html?c=' + G.code;
+  const codeFmt = c => c.slice(0, 3) + ' ' + c.slice(3);
+  function top(html) { return '<div class="lv-top"><span class="lv-brand" data-no-i18n><span class="lg-owl" aria-hidden="true"></span><span>Lexi<em>Go</em></span></span><span class="lv-code" data-no-i18n>' + T('Code') + ': <b>' + codeFmt(G.code) + '</b></span>' + html + '<button type="button" class="lv-x" data-x>&#10005;</button></div>'; }
+  function bind(o) { o.querySelectorAll('[data-x]').forEach(b => b.onclick = () => { if (G && G.phase !== 'end' && G.phase !== 'lobby' && !confirm(T('Stop the live game?'))) return; close(); }); }
+
+  async function lobby() {
+    const o = overlay(top('') + '<div class="lv-lobby"><div class="lv-qr" id="lvQr"></div><div class="lv-join"><p class="lv-step">' + T('Scan the QR code with your phone camera') + '</p><p class="lv-or">' + T('or open') + '</p>'
+      + '<p class="lv-url" data-no-i18n>' + esc(location.host + '/live.html') + '</p><p class="lv-or">' + T('and type the code') + '</p><p class="lv-bigcode" data-no-i18n>' + codeFmt(G.code) + '</p></div></div>'
+      + '<div class="lv-players"><div class="lv-ph"><b id="lvCount">0</b> ' + T('students joined') + '</div><div class="lv-names" id="lvNames" data-no-i18n></div></div>'
+      + '<div class="lv-foot"><button type="button" class="lv-btn" id="lvStart" disabled>&#9654; ' + T('Start') + '</button></div>');
+    bind(o);
+    o.querySelector('#lvStart').onclick = () => step('question', 0);
+    try { await (window.lgQrLib ? window.lgQrLib() : Promise.reject()); } catch (e) {}
+    if (window.qrcode) { const q = window.qrcode(0, 'M'); q.addData(joinUrl()); q.make(); const el = o.querySelector('#lvQr'); if (el) el.innerHTML = q.createSvgTag({ cellSize: 8, margin: 2, scalable: true }); }
+  }
+
+  async function step(to, q) {
+    try { await api('step', { code: G.code, key: G.key, to, q }); } catch (e) { return; }
+    G.phase = to; if (q != null) G.q = q;
+    if (to === 'question') { G.qStart = Date.now(); try { if (typeof startBgMusic === 'function') startBgMusic(); } catch (e) {} }
+    render(G.last || { players: [], counts: [0, 0, 0, 0], answered: 0, left: G.secs * 1000 });
+    refresh();
+  }
+
+  async function refresh() {
+    if (!G) return;
+    let d;
+    try { d = await api('host', { code: G.code, key: G.key }); } catch (e) { return; }
+    if (!G) return;
+    G.last = d;
+    if (G.phase === 'lobby') {
+      const n = document.getElementById('lvCount'), names = document.getElementById('lvNames'), st = document.getElementById('lvStart');
+      if (n) n.textContent = d.players.length;
+      if (names) { const have = names.children.length; d.players.slice(have).forEach(p => { const sp = document.createElement('span'); sp.textContent = p.name; names.appendChild(sp); }); }
+      if (st) st.disabled = !d.players.length;
+      return;
+    }
+    if (G.phase === 'question' && d.phase === 'question' && (d.left <= 0 || (d.players.length && d.answered >= d.players.length))) { step('reveal'); return; }
+    render(d);
+  }
+
+  function render(d) {
+    const Q = G.questions[G.q];
+    if (G.phase === 'question') {
+      const left = Math.max(0, Math.ceil((d.left != null ? d.left : 0) / 1000));
+      let o = document.getElementById('lgLive');
+      if (o && o.dataset.view === 'q' + G.q) {
+        o.querySelector('#lvLeft').textContent = left;
+        o.querySelector('#lvAns').textContent = (d.answered || 0) + ' / ' + d.players.length;
+        return;
+      }
+      o = overlay(top('<span class="lv-n" data-no-i18n>' + (G.q + 1) + ' / ' + G.questions.length + '</span>')
+        + '<div class="lv-q"><div class="lv-e" data-no-i18n>' + esc(Q.emoji) + '</div><div class="lv-w" data-no-i18n>' + esc(Q.word) + '</div></div>'
+        + '<div class="lv-mid"><div class="lv-timer"><b id="lvLeft">' + left + '</b><small>' + T('sec') + '</small></div><div class="lv-ansc"><b id="lvAns">' + (d.answered || 0) + ' / ' + d.players.length + '</b><small>' + T('answered') + '</small></div></div>'
+        + '<div class="lv-opts">' + Q.options.map((t, i) => '<div class="lv-opt" style="background:' + COLORS[i] + '"><span class="l">' + 'ABCD'[i] + '</span><span data-no-i18n>' + esc(t) + '</span></div>').join('') + '</div>'
+        + '<div class="lv-foot"><button type="button" class="lv-btn ghost" id="lvReveal">' + T('Show the answer') + '</button></div>');
+      o.dataset.view = 'q' + G.q; bind(o);
+      o.querySelector('#lvReveal').onclick = () => step('reveal');
+      return;
+    }
+    if (G.phase === 'reveal') {
+      const o0 = document.getElementById('lgLive');
+      const key = 'r' + G.q + '|' + (d.answered || 0) + '|' + d.players.map(p => p.score).join(',');
+      if (o0 && o0.dataset.view === key) return;
+      const max = Math.max(1, ...(d.counts || [0]));
+      const last = G.q >= G.questions.length - 1;
+      const o = overlay(top('<span class="lv-n" data-no-i18n>' + (G.q + 1) + ' / ' + G.questions.length + '</span>')
+        + '<div class="lv-q small"><div class="lv-w" data-no-i18n>' + esc(Q.emoji) + ' ' + esc(Q.word) + ' = <span class="ok">' + esc(Q.options[Q.correct]) + '</span></div></div>'
+        + '<div class="lv-rev"><div class="lv-bars">' + Q.options.map((t, i) => '<div class="lv-bar' + (i === Q.correct ? ' ok' : ' no') + '"><div class="b" style="height:' + Math.round(((d.counts || [])[i] || 0) / max * 100) + '%;background:' + COLORS[i] + '"></div><b data-no-i18n>' + ((d.counts || [])[i] || 0) + '</b><span data-no-i18n>' + 'ABCD'[i] + (i === Q.correct ? ' ✓' : '') + '</span></div>').join('') + '</div>'
+        + '<ol class="lv-board">' + d.players.slice(0, 5).map((p, i) => '<li data-no-i18n><span>' + (i + 1) + '. ' + esc(p.name) + (p.last === 1 ? ' <i class="ok">✓</i>' : p.last === 0 ? ' <i class="no">✗</i>' : '') + '</span><b>' + p.score + '</b></li>').join('') + '</ol></div>'
+        + '<div class="lv-foot"><button type="button" class="lv-btn" id="lvNext">' + (last ? '&#127942; ' + T('Final results') : T('Next word') + ' &#8594;') + '</button></div>');
+      o.dataset.view = key; bind(o);
+      o.querySelector('#lvNext').onclick = () => last ? step('end') : step('question', G.q + 1);
+      return;
+    }
+    if (G.phase === 'end') {
+      const o0 = document.getElementById('lgLive');
+      if (o0 && o0.dataset.view === 'end') return;
+      clearInterval(poll); poll = 0;
+      try { if (typeof stopBgMusic === 'function') stopBgMusic(); } catch (e) {}
+      const p = d.players, podium = [p[1], p[0], p[2]];
+      const o = overlay(top('') + '<div class="lv-end"><h2>&#127942; ' + T('Final results') + '</h2>'
+        + '<div class="lv-podium">' + podium.map((x, i) => x ? '<div class="lv-pd p' + [2, 1, 3][i] + '"><span class="m">' + ['🥈', '🥇', '🥉'][i] + '</span><b data-no-i18n>' + esc(x.name) + '</b><small data-no-i18n>' + x.score + '</small><div class="col"></div></div>' : '<div class="lv-pd empty"></div>').join('') + '</div>'
+        + (p.length > 3 ? '<ol class="lv-board rest" start="4">' + p.slice(3).map((x, i) => '<li data-no-i18n><span>' + (i + 4) + '. ' + esc(x.name) + '</span><b>' + x.score + '</b></li>').join('') + '</ol>' : '') + '</div>'
+        + '<div class="lv-foot"><button type="button" class="lv-btn ghost" data-x>' + T('Close') + '</button></div>');
+      o.dataset.view = 'end'; bind(o);
+    }
+  }
+
+  function wrap(name, after) {
+    const f = window[name]; if (typeof f !== 'function') return;
+    window[name] = function () { const r = f.apply(this, arguments); try { after.apply(this, arguments); } catch (e) {} return r; };
+  }
+  wrap('openClass', card);
+  wrap('showSection', id => { if (id === 'sec-home') card(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && G && (G.phase === 'lobby' || G.phase === 'end')) close(); });
+})();
+</script>
+<script>
+/* 8B: small "Saved" sign in every page header and on Home. Click opens the
+   cloud sync settings. */
+(function () {
+  var ICON = {
+    ok: '<path d="M7 18a5 5 0 1 1 .9-9.9A6 6 0 0 1 19 10a4 4 0 0 1-1 8z"/><path d="M9.5 13.5l2 2 3.5-3.5"/>',
+    busy: '<path d="M7 18a5 5 0 1 1 .9-9.9A6 6 0 0 1 19 10a4 4 0 0 1-1 8z"/><path d="M12 11v4M10 13l2 2 2-2"/>',
+    off: '<path d="M7 18a5 5 0 1 1 .9-9.9A6 6 0 0 1 19 10a4 4 0 0 1-1 8z"/><path d="M4 4l16 16"/>',
+    warn: '<path d="M7 18a5 5 0 1 1 .9-9.9A6 6 0 0 1 19 10a4 4 0 0 1-1 8z"/><path d="M12 10.5v3M12 15.8v.2"/>'
+  };
+  function t(x) { return typeof window.lgT === 'function' ? window.lgT(x) : x; }
+  function info() {
+    var i = typeof window.lgCloudInfo === 'function' ? window.lgCloudInfo() : null;
+    if (!i) return null;
+    if (!i.code) return i.off ? { k: 'off', txt: 'Cloud saving off', tip: 'Turn it on in Settings' } : null;
+    if (!i.online) return { k: 'off', txt: 'Offline', tip: 'Saved on this computer. It goes to the cloud when the internet is back.' };
+    if (i.error && i.dirty && !i.pushing) return { k: 'warn', txt: 'Not saved yet', tip: i.error.replace(/^\W+/, '') };
+    if (i.dirty || i.pushing) return { k: 'busy', txt: 'Saving…', tip: 'Saving to the cloud' };
+    return { k: 'ok', txt: 'Saved', tip: 'Saved to the cloud', when: i.syncedAt };
+  }
+  function chip(host, where) {
+    var c = host.querySelector(':scope > .lgv3-sync');
+    if (!c) {
+      c = document.createElement('button');
+      c.type = 'button'; c.className = 'lgv3-sync';
+      c.setAttribute('data-no-i18n', '');
+      c.addEventListener('click', function () { if (typeof menuGoSettings === 'function') { menuGoSettings(); setTimeout(function () { var el = document.getElementById('cloudSyncBody'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'center' }); }, 150); } });
+      if (where) host.insertBefore(c, where); else host.appendChild(c);
+    }
+    return c;
+  }
+  function render() {
+    var s = info();
+    var hosts = Array.prototype.slice.call(document.querySelectorAll('.class-bar'));
+    var head = document.querySelector('#sec-main-menu .og-head');
+    if (head) hosts.push(head);
+    hosts.forEach(function (h) {
+      if (!s) { var old = h.querySelector(':scope > .lgv3-sync'); if (old) old.remove(); return; }
+      var where = h === head ? h.querySelector('#switchModeLabel') : h.querySelector(':scope > .bar-home');
+      var c = chip(h, where);
+      var key = s.k + '|' + t(s.txt) + '|' + s.tip;
+      if (c.dataset.key === key) return;
+      c.dataset.key = key; c.dataset.state = s.k; c.title = t(s.tip) + (s.when ? ' · ' + new Date(s.when).toLocaleString() : '');
+      c.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICON[s.k] + '</svg><span>' + t(s.txt) + '</span>';
+    });
+  }
+  window.lgSyncChipRender = render;
+  window.addEventListener('online', render); window.addEventListener('offline', render);
+  setInterval(render, 3000);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', render); else render();
 })();
 </script>
 <script src="lexify-promo.js"></script>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>LexiGo · Uyga vazifa</title>
+<link rel="icon" href="/icon-192.png" />
+<meta name="theme-color" content="#4456d8" />
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body { font-family: "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif; color: #1b2240; background: linear-gradient(160deg, #eef1ff 0%, #f7f3ff 55%, #fff6ec 100%); min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
+  header { width: 100%; max-width: 560px; display: flex; align-items: center; gap: 10px; padding: 18px 20px 6px; }
+  header img { width: 38px; height: 38px; border-radius: 50%; }
+  header b { font-size: 22px; letter-spacing: -.3px; } header b em { font-style: normal; color: #4456d8; }
+  main { width: 100%; max-width: 560px; padding: 10px 16px 40px; flex: 1; }
+  .card { background: #fff; border-radius: 24px; padding: 24px 22px; box-shadow: 0 14px 40px rgba(40,50,120,.10); border: 1px solid rgba(40,50,120,.06); }
+  h1 { font-size: 24px; margin: 0 0 6px; line-height: 1.25; }
+  .sub { color: #5b6380; margin: 0 0 18px; font-size: 15px; }
+  label { display: block; font-weight: 700; font-size: 14px; margin: 0 0 8px; color: #3a4266; }
+  input { width: 100%; font: inherit; font-size: 18px; padding: 14px 16px; border-radius: 14px; border: 2px solid #dfe3f5; outline: none; }
+  input:focus { border-color: #6b7cf0; }
+  .btn { display: block; width: 100%; font: inherit; font-size: 18px; font-weight: 800; padding: 15px; border-radius: 16px; border: 0; cursor: pointer; color: #fff; background: linear-gradient(100deg, #4456d8, #7656d6); margin-top: 16px; box-shadow: 0 10px 24px rgba(68,86,216,.28); }
+  .btn.ghost { background: #eef0fb; color: #3443b8; box-shadow: none; }
+  .btn:disabled { opacity: .55; }
+  a.btn { text-align: center; text-decoration: none; }
+  .btn.lexify { background: linear-gradient(100deg, #1f8a5b, #2fb37a); box-shadow: 0 10px 24px rgba(31,138,91,.25); }
+  .lx-note { font-size: 13px; color: #6a7190; text-align: center; margin: 8px 6px 0; }
+  .meta { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+  .pill { font-size: 13px; font-weight: 700; padding: 6px 11px; border-radius: 999px; background: #eef0fb; color: #3443b8; }
+  .bar { height: 8px; border-radius: 4px; background: #e6e9f7; overflow: hidden; margin-bottom: 18px; }
+  .bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #4456d8, #7656d6); transition: width .25s; }
+  .count { text-align: right; font-size: 13px; color: #6a7190; font-weight: 700; margin: -10px 0 8px; }
+  .q { text-align: center; padding: 10px 0 20px; }
+  .q .e { font-size: 54px; min-height: 60px; }
+  .q .w { font-size: 36px; font-weight: 900; letter-spacing: -.5px; }
+  .q .h { font-size: 14px; color: #6a7190; margin-top: 4px; }
+  .opts { display: grid; gap: 10px; }
+  .opt { font: inherit; font-size: 18px; font-weight: 700; text-align: left; padding: 15px 18px; border-radius: 16px; border: 2px solid #e1e5f6; background: #fff; color: #1b2240; cursor: pointer; }
+  .opt.ok { border-color: #22a05a; background: #e7f7ee; color: #146b3b; }
+  .opt.bad { border-color: #e2553f; background: #fdecea; color: #9b2b1b; }
+  .score { text-align: center; }
+  .ring { width: 150px; height: 150px; margin: 4px auto 14px; border-radius: 50%; display: grid; place-items: center; background: conic-gradient(#4456d8 var(--p), #e6e9f7 0); }
+  .ring span { width: 118px; height: 118px; border-radius: 50%; background: #fff; display: grid; place-items: center; font-size: 34px; font-weight: 900; }
+  .sent { margin: 6px 0 0; font-weight: 700; }
+  .sent.ok { color: #1c7a46; } .sent.err { color: #b4402e; }
+  .miss { margin-top: 18px; text-align: left; }
+  .miss h3 { font-size: 15px; margin: 0 0 8px; color: #3a4266; }
+  .miss li { list-style: none; display: flex; justify-content: space-between; gap: 10px; padding: 10px 14px; border-radius: 12px; background: #fdf3f1; margin-bottom: 6px; font-weight: 700; }
+  .miss li span { color: #5b6380; font-weight: 600; text-align: right; }
+  .miss ul { padding: 0; margin: 0; }
+  .err { color: #b4402e; font-weight: 700; }
+  .center { text-align: center; }
+  footer { font-size: 12px; color: #8a90aa; padding: 0 0 20px; }
+</style>
+</head>
+<body>
+<header><img src="/icon-192.png" alt="" /><b>Lexi<em>Go</em></b></header>
+<main><div class="card" id="app"><p class="center">Yuklanmoqda…</p></div></main>
+<footer>LexiGo · uyga vazifa</footer>
+<script>
+(function () {
+  const app = document.getElementById('app');
+  const id = (new URLSearchParams(location.search).get('h') || location.hash.slice(1) || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const DONE = 'lexigo_hw_done_' + id;
+  const LEXIFY = 'https://lexify.abdulbosit-sk.workers.dev';
+  let hw = null, name = '', order = [], i = 0, answers = [], startedAt = 0, practice = false;
+
+  async function api(action, payload) {
+    const res = await fetch('/api/homework', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(Object.assign({ action, id }, payload || {})) });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || !data.ok) throw new Error(data.error || 'Internet bilan muammo. Qayta urinib ko\'ring.');
+    return data;
+  }
+  const shuffle = a => { a = a.slice(); for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; };
+  const ERR = { 'This homework was not found. It may have expired.': 'Bu vazifa topilmadi. Muddati tugagan bo\'lishi mumkin.', 'That homework link is not valid.': 'Havola noto\'g\'ri.', 'The teacher has closed this homework.': 'O\'qituvchi bu vazifani yopgan.' };
+  const uzErr = m => ERR[m] || m;
+
+  function start() {
+    let done = null; try { done = JSON.parse(localStorage.getItem(DONE) || 'null'); } catch (e) {}
+    try { name = localStorage.getItem('lexigo_hw_name') || ''; } catch (e) {}
+    app.innerHTML = '<h1>' + esc(hw.title) + '</h1>'
+      + '<p class="sub">' + (hw.className ? esc(hw.className) + ' · ' : '') + 'Har bir so\'zning o\'zbekcha ma\'nosini tanlang.</p>'
+      + '<div class="meta"><span class="pill">' + hw.words.length + ' ta so\'z</span><span class="pill">~' + Math.max(1, Math.round(hw.words.length * 6 / 60)) + ' daqiqa</span></div>'
+      + (hw.closed ? '<p class="err">O\'qituvchi bu vazifani yopgan. Faqat mashq qilishingiz mumkin.</p>' : '')
+      + (done ? '<p class="sent ok">✓ Siz bu vazifani topshirgansiz: ' + done.score + '/' + done.total + '. Yana mashq qilishingiz mumkin, lekin natija qayta yuborilmaydi.</p>' : '')
+      + '<label for="nm">Ismingiz va familiyangiz</label><input id="nm" autocomplete="name" maxlength="40" placeholder="Masalan, Ali Valiyev" value="' + esc(name) + '" />'
+      + '<button class="btn" id="go">' + (done || hw.closed ? 'Mashq qilish' : 'Boshlash') + '</button>';
+    const nm = document.getElementById('nm');
+    document.getElementById('go').onclick = () => {
+      name = nm.value.trim();
+      if (!name) { nm.focus(); nm.style.borderColor = '#e2553f'; return; }
+      try { localStorage.setItem('lexigo_hw_name', name); } catch (e) {}
+      practice = !!done || hw.closed;
+      order = shuffle(hw.words); i = 0; answers = []; startedAt = Date.now();
+      question();
+    };
+    nm.addEventListener('keydown', e => { if (e.key === 'Enter') document.getElementById('go').click(); });
+  }
+
+  function question() {
+    const w = order[i];
+    const others = shuffle(hw.words.filter(x => x.uzb !== w.uzb).map(x => x.uzb)).filter((v, k, a) => a.indexOf(v) === k).slice(0, 3);
+    const opts = shuffle(others.concat(w.uzb));
+    app.innerHTML = '<div class="count">' + (i + 1) + ' / ' + order.length + '</div><div class="bar"><i style="width:' + (i / order.length * 100) + '%"></i></div>'
+      + '<div class="q"><div class="e">' + esc(w.emoji || '') + '</div><div class="w">' + esc(w.word) + '</div><div class="h">Ma\'nosini tanlang</div></div>'
+      + '<div class="opts">' + opts.map(o => '<button class="opt">' + esc(o) + '</button>').join('') + '</div>';
+    let locked = false;
+    app.querySelectorAll('.opt').forEach((b, k) => b.onclick = () => {
+      if (locked) return; locked = true;
+      const pass = opts[k] === w.uzb;
+      b.classList.add(pass ? 'ok' : 'bad');
+      if (!pass) app.querySelectorAll('.opt').forEach((c, j) => { if (opts[j] === w.uzb) c.classList.add('ok'); });
+      answers.push({ word: w.word, pass });
+      setTimeout(() => { i++; if (i < order.length) question(); else finish(); }, pass ? 550 : 1300);
+    });
+  }
+
+  async function finish() {
+    const score = answers.filter(a => a.pass).length, total = answers.length;
+    const missed = order.filter(w => answers.some(a => a.word === w.word && !a.pass));
+    app.innerHTML = '<div class="score"><h1>' + (score === total ? 'Barakalla! 🎉' : score / total >= .7 ? 'Yaxshi natija! 👏' : 'Yana mashq qilamiz 💪') + '</h1>'
+      + '<div class="ring" style="--p:' + Math.round(score / total * 100) + '%"><span>' + score + '/' + total + '</span></div>'
+      + '<p class="sent" id="st">' + (practice ? 'Bu mashq edi, natija yuborilmadi.' : 'Natija o\'qituvchiga yuborilmoqda…') + '</p></div>'
+      + (missed.length ? '<div class="miss"><h3>Xato qilingan so\'zlar</h3><ul>' + missed.map(w => '<li>' + esc(w.word) + '<span>' + esc(w.uzb) + '</span></li>').join('') + '</ul></div>' : '')
+      + (missed.length ? '<button class="btn ghost" id="again">Xatolarni qayta mashq qilish</button>' : '')
+      + '<a class="btn lexify" href="' + LEXIFY + '/#/lexigo/' + id + '/' + location.host + '" target="_blank" rel="noopener">📲 Bu so\'zlarni Lexify\'da yodlash</a>'
+      + '<p class="lx-note">Lexify: o\'yinlar va kartochkalar bilan so\'z yodlash ilovasi. So\'zlar u yerda ro\'yxat bo\'lib saqlanadi.</p>'
+      + '<div id="retry"></div>';
+    const again = document.getElementById('again');
+    if (again) again.onclick = () => { practice = true; order = shuffle(missed); i = 0; answers = []; question(); };
+    if (!practice) send(score, total);
+  }
+
+  async function send(score, total) {
+    const st = document.getElementById('st'), rt = document.getElementById('retry');
+    try {
+      await api('submit', { name, answers, durationMs: Date.now() - startedAt });
+      try { localStorage.setItem(DONE, JSON.stringify({ score, total, at: Date.now() })); } catch (e) {}
+      practice = true;
+      st.className = 'sent ok'; st.textContent = '✓ Natija o\'qituvchiga yuborildi.';
+      rt.innerHTML = '';
+    } catch (e) {
+      st.className = 'sent err'; st.textContent = uzErr(e.message);
+      rt.innerHTML = '<button class="btn">Qayta yuborish</button>';
+      rt.firstChild.onclick = () => { st.className = 'sent'; st.textContent = 'Yuborilmoqda…'; send(score, total); };
+    }
+  }
+
+  if (!id) { app.innerHTML = '<p class="err">Havola noto\'g\'ri. O\'qituvchidan yangi havola so\'rang.</p>'; return; }
+  api('get').then(d => { hw = d; if (hw.words.length < 4) throw new Error('Bu vazifada so\'zlar yetarli emas.'); start(); })
+    .catch(e => { app.innerHTML = '<p class="err">' + esc(uzErr(e.message)) + '</p>'; });
+})();
+</script>
+</body>
+</html>

@@ -14,5 +14,21 @@
   <body>
     <div id="app"></div>
     <script type="module" src="/src/main.js"></script>
+    <script>
+      // Installable app: keep the browser's install offer so LexiGo's own
+      // "Install app" button (on Home, inside the app frame) can show it.
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        window.lgInstallEvent = e;
+        window.dispatchEvent(new Event('lg-install-ready'));
+      });
+      window.addEventListener('appinstalled', function () {
+        window.lgInstallEvent = null;
+        window.dispatchEvent(new Event('lg-install-ready'));
+      });
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+      }
+    </script>
   </body>
 </html>

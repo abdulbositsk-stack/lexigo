@@ -76,8 +76,17 @@ export function kvStore(kv, prefix) {
   return {
     get: key => kv.get(prefix + key, 'json'),
     getText: key => kv.get(prefix + key),
-    set: (key, value) => kv.put(prefix + key, value),
-    delete: key => kv.delete(prefix + key)
+    set: (key, value, opts) => kv.put(prefix + key, value, opts && opts.ttl ? { expirationTtl: opts.ttl } : undefined),
+    delete: key => kv.delete(prefix + key),
+    list: async p => {
+      const out = []; let cursor;
+      do {
+        const r = await kv.list({ prefix: prefix + p, cursor });
+        r.keys.forEach(k => out.push(k.name.slice(prefix.length)));
+        cursor = r.list_complete ? null : r.cursor;
+      } while (cursor);
+      return out;
+    }
   };
 }
 
@@ -86,6 +95,7 @@ export function blobStore(store) {
     get: key => store.get(key, { type: 'json' }),
     getText: key => store.get(key),
     set: (key, value) => store.set(key, value),
-    delete: key => store.delete(key)
+    delete: key => store.delete(key),
+    list: async p => ((await store.list({ prefix: p })).blobs || []).map(b => b.key)
   };
 }

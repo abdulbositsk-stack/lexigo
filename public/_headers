@@ -1,0 +1,9 @@
+/sw.js
+  Cache-Control: no-cache
+/legacy/lexigo.html
+  Cache-Control: no-cache
+
+/hw.html
+  Cache-Control: no-cache
+/live.html
+  Cache-Control: no-cache

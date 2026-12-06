@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>LexiGo · Jonli o'yin</title>
+<link rel="icon" href="/icon-192.png" />
+<meta name="theme-color" content="#2b2f7a" />
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; min-height: 100%; }
+  body { font-family: "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif; color: #fff; background: radial-gradient(120% 80% at 50% 0%, #4a4fc4 0%, #2b2f7a 55%, #1a1c4d 100%); min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
+  header { width: 100%; max-width: 520px; display: flex; align-items: center; gap: 10px; padding: 16px 18px 4px; }
+  header img { width: 34px; height: 34px; border-radius: 50%; }
+  header b { font-size: 20px; } header b em { font-style: normal; color: #9fb4ff; }
+  header .sc { margin-left: auto; font-weight: 800; font-size: 15px; background: rgba(255,255,255,.14); padding: 6px 12px; border-radius: 999px; }
+  main { width: 100%; max-width: 520px; padding: 10px 16px 30px; flex: 1; display: flex; flex-direction: column; }
+  .card { background: #fff; color: #1b2240; border-radius: 24px; padding: 24px 22px; box-shadow: 0 18px 50px rgba(0,0,0,.25); }
+  h1 { font-size: 24px; margin: 0 0 6px; }
+  .sub { color: #5b6380; margin: 0 0 18px; }
+  label { display: block; font-weight: 700; font-size: 14px; margin: 14px 0 8px; color: #3a4266; }
+  input { width: 100%; font: inherit; font-size: 20px; padding: 14px 16px; border-radius: 14px; border: 2px solid #dfe3f5; outline: none; color: #1b2240; }
+  input.code { letter-spacing: .3em; text-align: center; font-weight: 800; font-size: 26px; }
+  input:focus { border-color: #6b7cf0; }
+  .btn { display: block; width: 100%; font: inherit; font-size: 19px; font-weight: 800; padding: 15px; border-radius: 16px; border: 0; cursor: pointer; color: #fff; background: linear-gradient(100deg, #4456d8, #7656d6); margin-top: 18px; }
+  .btn:disabled { opacity: .55; }
+  .err { color: #c0412d; font-weight: 700; margin: 12px 0 0; min-height: 1em; }
+  .center { text-align: center; }
+  .wait { text-align: center; margin: auto 0; padding: 30px 10px; }
+  .wait .big { font-size: 56px; }
+  .wait h2 { font-size: 26px; margin: 10px 0 6px; }
+  .wait p { opacity: .8; font-size: 17px; margin: 0; }
+  .dots::after { content: '…'; animation: d 1.2s infinite steps(4); display: inline-block; width: 1.2em; text-align: left; overflow: hidden; vertical-align: bottom; }
+  @keyframes d { 0% { width: 0; } 100% { width: 1.2em; } }
+  .qhead { text-align: center; margin: 6px 0 14px; }
+  .qhead .n { font-size: 14px; opacity: .75; font-weight: 700; }
+  .qhead .e { font-size: 44px; min-height: 48px; }
+  .qhead .w { font-size: 34px; font-weight: 900; }
+  .timer { height: 8px; border-radius: 4px; background: rgba(255,255,255,.18); overflow: hidden; margin-bottom: 16px; }
+  .timer i { display: block; height: 100%; background: #ffd166; transition: width .3s linear; }
+  .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; flex: 1; max-height: 420px; }
+  .opt { font: inherit; font-size: 18px; font-weight: 800; color: #fff; border: 0; border-radius: 18px; padding: 16px 12px; min-height: 110px; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; box-shadow: 0 6px 0 rgba(0,0,0,.25); text-align: center; line-height: 1.25; }
+  .opt .l { font-size: 13px; opacity: .85; background: rgba(0,0,0,.18); border-radius: 8px; padding: 2px 8px; }
+  .o0 { background: #e2553f; } .o1 { background: #3b7be6; } .o2 { background: #e0a21b; } .o3 { background: #22a05a; }
+  .opt.dim { opacity: .3; } .opt.pick { outline: 4px solid #fff; }
+  .res { text-align: center; margin: auto 0; }
+  .res .big { font-size: 70px; }
+  .res h2 { font-size: 30px; margin: 6px 0; }
+  .res .pts { font-size: 22px; font-weight: 800; color: #ffd166; }
+  .res .ans { font-size: 18px; margin-top: 10px; opacity: .9; }
+  .res .rank { display: inline-block; margin-top: 18px; background: rgba(255,255,255,.14); padding: 10px 18px; border-radius: 14px; font-weight: 800; font-size: 18px; }
+  .podium { list-style: none; padding: 0; margin: 18px 0 0; text-align: left; }
+  .podium li { display: flex; justify-content: space-between; padding: 12px 16px; border-radius: 14px; background: rgba(255,255,255,.12); margin-bottom: 8px; font-weight: 800; font-size: 18px; }
+</style>
+</head>
+<body>
+<header><img src="/icon-192.png" alt="" /><b>Lexi<em>Go</em></b><span class="sc" id="sc" hidden></span></header>
+<main id="app"></main>
+<script>
+(function () {
+  const app = document.getElementById('app'), scEl = document.getElementById('sc');
+  const API = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? location.origin + '/api/live' : 'https://lexify.abdulbosit-sk.workers.dev/api/live';
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const ERR = {
+    'No game with this code. Check the code on the board.': 'Bu kod bilan o\'yin yo\'q. Doskadagi kodni tekshiring.',
+    'Write your name first.': 'Avval ismingizni yozing.', 'This game has finished.': 'Bu o\'yin tugagan.', 'The game is full.': 'O\'yinda joy qolmagan.',
+    'Too late for this word.': 'Bu so\'zga vaqt tugadi.'
+  };
+  const uz = m => ERR[m] || 'Internet bilan muammo. Qayta urinib ko\'ring.';
+  let code = (new URLSearchParams(location.search).get('c') || '').replace(/\D/g, '').slice(0, 6);
+  let me = null, last = '', timer = 0, answering = false;
+
+  async function api(action, payload) {
+    const res = await fetch(API, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(Object.assign({ action, code }, payload || {})) });
+    const d = await res.json().catch(() => ({}));
+    if (!res.ok || !d.ok) { const e = new Error(d.error || 'net'); e.rejoin = d.rejoin; throw e; }
+    return d;
+  }
+  const saved = c => { try { return JSON.parse(localStorage.getItem('lexigo_live_' + c) || 'null'); } catch (e) { return null; } };
+
+  function joinForm(msg) {
+    clearInterval(timer); scEl.hidden = true;
+    let name = ''; try { name = localStorage.getItem('lexigo_hw_name') || ''; } catch (e) {}
+    app.innerHTML = '<div class="card"><h1>Jonli o\'yin</h1><p class="sub">Doskadagi kodni va ismingizni yozing.</p>'
+      + '<label for="cd">O\'yin kodi</label><input id="cd" class="code" inputmode="numeric" maxlength="6" placeholder="000000" value="' + esc(code) + '" />'
+      + '<label for="nm">Ismingiz</label><input id="nm" maxlength="30" autocomplete="given-name" placeholder="Masalan, Ali" value="' + esc(name) + '" />'
+      + '<button class="btn" id="go">Kirish</button><p class="err" id="er">' + esc(msg || '') + '</p></div>';
+    const go = document.getElementById('go');
+    go.onclick = async () => {
+      code = document.getElementById('cd').value.replace(/\D/g, '').slice(0, 6);
+      const nm = document.getElementById('nm').value.trim();
+      const er = document.getElementById('er');
+      if (code.length !== 6) { er.textContent = 'Kod 6 ta raqamdan iborat.'; return; }
+      if (!nm) { er.textContent = 'Avval ismingizni yozing.'; return; }
+      go.disabled = true; er.textContent = '';
+      try {
+        const d = await api('join', { name: nm });
+        me = { code, pid: d.pid, name: nm };
+        try { localStorage.setItem('lexigo_live_' + code, JSON.stringify(me)); localStorage.setItem('lexigo_hw_name', nm); } catch (e) {}
+        history.replaceState(null, '', '?c=' + code);
+        start();
+      } catch (e) { er.textContent = uz(e.message); go.disabled = false; }
+    };
+    app.querySelectorAll('input').forEach(i => i.addEventListener('keydown', e => { if (e.key === 'Enter') go.click(); }));
+  }
+
+  function start() { last = ''; tick(); clearInterval(timer); timer = setInterval(tick, 1200); }
+
+  async function tick() {
+    let d;
+    try { d = await api('poll', { pid: me.pid }); }
+    catch (e) { if (e.rejoin) { try { localStorage.removeItem('lexigo_live_' + code); } catch (x) {} joinForm('O\'yinga qayta kiring.'); } return; }
+    scEl.hidden = false; scEl.textContent = d.score + ' ball';
+    const key = d.phase + '|' + d.q + '|' + (d.mine != null);
+    if (key === last && d.phase === 'question') { bar(d.left); return; }
+    if (key === last) return;
+    last = key;
+    if (d.phase === 'lobby') {
+      app.innerHTML = '<div class="wait"><div class="big">🎉</div><h2>Siz o\'yindasiz, ' + esc(d.name) + '!</h2><p class="dots">O\'qituvchi boshlashini kuting</p></div>';
+    } else if (d.phase === 'question') {
+      if (d.mine != null) {
+        app.innerHTML = '<div class="wait"><div class="big">✅</div><h2>Javob qabul qilindi</h2><p class="dots">Boshqalarni kutamiz</p></div>';
+        return;
+      }
+      app.innerHTML = '<div class="qhead"><div class="n">' + (d.q + 1) + ' / ' + d.total + '</div><div class="e">' + esc(d.question.emoji || '') + '</div><div class="w">' + esc(d.question.word) + '</div></div>'
+        + '<div class="timer"><i id="tb"></i></div>'
+        + '<div class="opts">' + d.question.options.map((o, i) => '<button class="opt o' + i + '" data-i="' + i + '"><span class="l">' + 'ABCD'[i] + '</span>' + esc(o) + '</button>').join('') + '</div>';
+      window.__total = 0;
+      bar(d.left);
+      app.querySelectorAll('.opt').forEach(b => b.onclick = () => answer(d.q, +b.dataset.i, b));
+    } else if (d.phase === 'reveal') {
+      const ok = d.mine === d.correct, none = d.mine == null;
+      app.innerHTML = '<div class="res"><div class="big">' + (ok ? '🎯' : none ? '⏰' : '😕') + '</div><h2>' + (ok ? 'To\'g\'ri!' : none ? 'Vaqt tugadi' : 'Xato') + '</h2>'
+        + (ok ? '<div class="pts">+' + d.points + ' ball</div>' : '')
+        + '<div class="ans">' + esc(d.question.word) + ' = <b>' + esc(d.question.options[d.correct]) + '</b></div>'
+        + '<div class="rank">' + d.rank + '-o\'rin · ' + d.players + ' kishidan</div></div>';
+    } else if (d.phase === 'end') {
+      clearInterval(timer);
+      app.innerHTML = '<div class="res"><div class="big">' + (d.rank <= 3 ? ['🥇', '🥈', '🥉'][d.rank - 1] : '🏁') + '</div><h2>O\'yin tugadi!</h2><div class="pts">' + d.score + ' ball</div>'
+        + '<div class="rank">' + d.rank + '-o\'rin · ' + d.players + ' kishidan</div>'
+        + '<ol class="podium">' + (d.top || []).map((p, i) => '<li><span>' + ['🥇', '🥈', '🥉'][i] + ' ' + esc(p.name) + '</span><span>' + p.score + '</span></li>').join('') + '</ol></div>';
+    }
+  }
+  function bar(left) {
+    const tb = document.getElementById('tb'); if (!tb) return;
+    const total = Math.max(window.__total || 0, left); window.__total = total;
+    tb.style.width = (total ? left / total * 100 : 0) + '%';
+  }
+  async function answer(q, i, b) {
+    if (answering) return; answering = true;
+    app.querySelectorAll('.opt').forEach(x => x.classList.toggle('dim', x !== b));
+    b.classList.add('pick');
+    try { await api('answer', { pid: me.pid, q, choice: i }); } catch (e) {}
+    answering = false; last = ''; tick();
+  }
+
+  me = code ? saved(code) : null;
+  if (me) start(); else joinForm();
+})();
+</script>
+</body>
+</html>
