@@ -20,7 +20,7 @@ function cipherSecret(env) {
 const encrypt = (env, value) => encryptText(cipherSecret(env), value);
 const decrypt = (env, value) => decryptText(cipherSecret(env), value);
 
-async function telegram(token, method, payload) {
+export async function telegram(token, method, payload) {
   const response = await fetch(`${TELEGRAM_API}/bot${token}/${method}`, {
     method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload)
   });
@@ -37,13 +37,13 @@ function telegramError(data, method) {
 
 // The shared LexiGo bot: its token lives only in the site environment
 // variable TELEGRAM_BOT_TOKEN, so teachers never need BotFather at all.
-function sharedToken(env) {
+export function sharedToken(env) {
   const token = String(env.TELEGRAM_BOT_TOKEN || '').trim();
   return /^\d{6,}:[A-Za-z0-9_-]{20,}$/.test(token) ? token : '';
 }
 
 let sharedBotCache = null;
-async function sharedBotInfo(env) {
+export async function sharedBotInfo(env) {
   const token = sharedToken(env);
   if (!token) return null;
   if (!sharedBotCache) {
@@ -60,7 +60,7 @@ function pairCommand(text) {
 
 // Reads new updates of the shared bot once (moving the offset forward so the
 // queue never fills up) and remembers every "/connect 123456" seen in a group.
-async function collectSharedPairs(store, token) {
+export async function collectSharedPairs(store, token) {
   const state = await store.get('shared/offset.json') || {};
   const updates = await telegram(token, 'getUpdates', {
     offset: state.next || 0, limit: 100, timeout: 0, allowed_updates: ['message', 'channel_post']
@@ -69,6 +69,17 @@ async function collectSharedPairs(store, token) {
   for (const update of updates || []) {
     next = Math.max(next, update.update_id + 1);
     const message = update.message || update.channel_post;
+    // Teacher login: "/start lg<nonce>" in a private chat with the bot.
+    const login = message && message.chat && message.chat.type === 'private' && message.from && String(message.text || '').match(/^\/start\s+lg([A-Za-z0-9]{20,40})\b/);
+    if (login) {
+      const wait = await store.get('login/' + login[1] + '.json');
+      if (wait && !wait.user && wait.exp > Date.now()) {
+        const f = message.from;
+        await store.set('login/' + login[1] + '.json', JSON.stringify({ ...wait, user: { id: String(f.id), name: [f.first_name, f.last_name].filter(Boolean).join(' ').slice(0, 60), username: String(f.username || '').slice(0, 40) } }));
+        telegram(token, 'sendMessage', { chat_id: message.chat.id, text: '✅ LexiGo\'ga kirdingiz. Brauzerga qayting.' }).catch(() => {});
+      }
+      continue;
+    }
     if (!message || !message.chat || !['group', 'supergroup'].includes(message.chat.type)) continue;
     const code = pairCommand(message.text);
     if (!code) continue;
