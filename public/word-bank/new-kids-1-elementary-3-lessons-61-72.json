@@ -1,0 +1,1518 @@
+{
+ "level": "New Kids 1 · Elementary 3",
+ "source": "Kids 1 - all materials / Elementary 3 - Student Book.pdf (New Words pages)",
+ "units": [
+  {
+   "id": "new-kids-1-lesson-61",
+   "name": "Lesson 61 - Sports And Leisure",
+   "words": [
+    {
+     "word": "play",
+     "uzb": "o‘ynamoq",
+     "pronunciation": "[pley]",
+     "examples": {
+      "easy": "play with me"
+     }
+    },
+    {
+     "word": "swim",
+     "uzb": "suzmoq",
+     "pronunciation": "[svim]",
+     "examples": {
+      "easy": "I can swim."
+     }
+    },
+    {
+     "word": "ride",
+     "uzb": "minmoq",
+     "pronunciation": "[rayd]",
+     "examples": {
+      "easy": "ride a bike"
+     }
+    },
+    {
+     "word": "football",
+     "uzb": "futbol",
+     "pronunciation": "[futbol]",
+     "examples": {
+      "easy": "play football"
+     }
+    },
+    {
+     "word": "basketball",
+     "uzb": "basketbol",
+     "pronunciation": "[basketbol]",
+     "examples": {
+      "easy": "play basketball"
+     }
+    },
+    {
+     "word": "tennis",
+     "uzb": "tennis",
+     "pronunciation": "[tenis]",
+     "examples": {
+      "easy": "play tennis"
+     }
+    },
+    {
+     "word": "guitar",
+     "uzb": "gitara",
+     "pronunciation": "[gitaar]",
+     "examples": {
+      "easy": "play the guitar"
+     }
+    },
+    {
+     "word": "piano",
+     "uzb": "pianino",
+     "pronunciation": "[piyanou]",
+     "examples": {
+      "easy": "play the piano"
+     }
+    },
+    {
+     "word": "goal",
+     "uzb": "gol",
+     "pronunciation": "[goul]",
+     "examples": {
+      "easy": "score a goal"
+     }
+    },
+    {
+     "word": "string",
+     "uzb": "ip, tor",
+     "pronunciation": "[string]",
+     "examples": {
+      "easy": "a long string"
+     }
+    },
+    {
+     "word": "time",
+     "uzb": "vaqt",
+     "pronunciation": "[taym]",
+     "examples": {
+      "easy": "What time is it?"
+     }
+    },
+    {
+     "word": "free time",
+     "uzb": "bo‘sh vaqt",
+     "pronunciation": "[frii taym]",
+     "examples": {
+      "easy": "in my free time"
+     }
+    },
+    {
+     "word": "game night",
+     "uzb": "o‘yin kechasi",
+     "pronunciation": "[geym nayt]",
+     "examples": {
+      "easy": "a family game night"
+     }
+    },
+    {
+     "word": "badminton",
+     "uzb": "badminton",
+     "pronunciation": "[bedminten]",
+     "examples": {
+      "easy": "play badminton"
+     }
+    },
+    {
+     "word": "race car",
+     "uzb": "poyga mashinasi",
+     "pronunciation": "[reys kaa]",
+     "examples": {
+      "easy": "a red race car"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-62",
+   "name": "Lesson 62 - Play, Play, Play!",
+   "words": [
+    {
+     "word": "hoop",
+     "uzb": "halqa",
+     "pronunciation": "[huup]",
+     "examples": {
+      "easy": "a red hoop"
+     }
+    },
+    {
+     "word": "fast",
+     "uzb": "tez",
+     "pronunciation": "[faast]",
+     "examples": {
+      "easy": "run fast"
+     }
+    },
+    {
+     "word": "bounce",
+     "uzb": "sakratmoq",
+     "pronunciation": "[bauns]",
+     "examples": {
+      "easy": "bounce the ball"
+     }
+    },
+    {
+     "word": "tune",
+     "uzb": "kuy",
+     "pronunciation": "[tyuun]",
+     "examples": {
+      "easy": "a happy tune"
+     }
+    },
+    {
+     "word": "score",
+     "uzb": "gol urmoq",
+     "pronunciation": "[skor]",
+     "examples": {
+      "easy": "score a goal"
+     }
+    },
+    {
+     "word": "cycle",
+     "uzb": "velosipedda yurmoq",
+     "pronunciation": "[saykl]",
+     "examples": {
+      "easy": "cycle to school"
+     }
+    },
+    {
+     "word": "power",
+     "uzb": "kuch",
+     "pronunciation": "[pauer]",
+     "examples": {
+      "easy": "more power"
+     }
+    },
+    {
+     "word": "volleyball",
+     "uzb": "voleybol",
+     "pronunciation": "[volibool]",
+     "examples": {
+      "easy": "play volleyball"
+     }
+    },
+    {
+     "word": "badminton net",
+     "uzb": "badminton to‘ri",
+     "pronunciation": "[bedminten net]",
+     "examples": {
+      "easy": "a badminton net"
+     }
+    },
+    {
+     "word": "tennis ball",
+     "uzb": "tennis to‘pi",
+     "pronunciation": "[tenis bool]",
+     "examples": {
+      "easy": "a green tennis ball"
+     }
+    },
+    {
+     "word": "pass",
+     "uzb": "uzatmoq",
+     "pronunciation": "[paas]",
+     "examples": {
+      "easy": "pass the ball"
+     }
+    },
+    {
+     "word": "throw in",
+     "uzb": "to‘pni o‘yinga kiritmoq",
+     "pronunciation": "[throu in]",
+     "examples": {
+      "easy": "a throw in"
+     }
+    },
+    {
+     "word": "catch a ball",
+     "uzb": "to‘pni tutmoq",
+     "pronunciation": "[kech e bool]",
+     "examples": {
+      "easy": "I can catch a ball."
+     }
+    },
+    {
+     "word": "kick off",
+     "uzb": "o‘yinni boshlamoq",
+     "pronunciation": "[kik of]",
+     "examples": {
+      "easy": "We kick off at six."
+     }
+    },
+    {
+     "word": "referee",
+     "uzb": "hakam",
+     "pronunciation": "[referii]",
+     "examples": {
+      "easy": "the referee blows a whistle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-63",
+   "name": "Lesson 63 - I Can, I Can’t",
+   "words": [
+    {
+     "word": "speaker",
+     "uzb": "karnay",
+     "pronunciation": "[spiiker]",
+     "examples": {
+      "easy": "a small speaker"
+     }
+    },
+    {
+     "word": "rod",
+     "uzb": "qarmoq",
+     "pronunciation": "[rod]",
+     "examples": {
+      "easy": "a fishing rod"
+     }
+    },
+    {
+     "word": "lane",
+     "uzb": "yo‘lak",
+     "pronunciation": "[leyn]",
+     "examples": {
+      "easy": "a bike lane"
+     }
+    },
+    {
+     "word": "violin",
+     "uzb": "skripka",
+     "pronunciation": "[vayelin]",
+     "examples": {
+      "easy": "play the violin"
+     }
+    },
+    {
+     "word": "keyboard player",
+     "uzb": "klavishli soz chaluvchi",
+     "pronunciation": "[kiibood pleye]",
+     "examples": {
+      "easy": "a keyboard player"
+     }
+    },
+    {
+     "word": "drummer",
+     "uzb": "barabanchi",
+     "pronunciation": "[drame]",
+     "examples": {
+      "easy": "a good drummer"
+     }
+    },
+    {
+     "word": "flute",
+     "uzb": "nay",
+     "pronunciation": "[fluut]",
+     "examples": {
+      "easy": "play the flute"
+     }
+    },
+    {
+     "word": "beat",
+     "uzb": "zarb",
+     "pronunciation": "[biit]",
+     "examples": {
+      "easy": "a steady beat"
+     }
+    },
+    {
+     "word": "rhythm",
+     "uzb": "marom",
+     "pronunciation": "[ridhem]",
+     "examples": {
+      "easy": "clap the rhythm"
+     }
+    },
+    {
+     "word": "song",
+     "uzb": "qo‘shiq",
+     "pronunciation": "[song]",
+     "examples": {
+      "easy": "sing a song"
+     }
+    },
+    {
+     "word": "loudspeaker",
+     "uzb": "ovoz kuchaytirgich",
+     "pronunciation": "[laudspiike]",
+     "examples": {
+      "easy": "a big loudspeaker"
+     }
+    },
+    {
+     "word": "concert",
+     "uzb": "konsert",
+     "pronunciation": "[konseet]",
+     "examples": {
+      "easy": "at a concert"
+     }
+    },
+    {
+     "word": "chess",
+     "uzb": "shaxmat",
+     "pronunciation": "[ches]",
+     "examples": {
+      "easy": "play chess"
+     }
+    },
+    {
+     "word": "video game",
+     "uzb": "videoo‘yin",
+     "pronunciation": "[vidio geym]",
+     "examples": {
+      "easy": "a new video game"
+     }
+    },
+    {
+     "word": "practice",
+     "uzb": "mashq",
+     "pronunciation": "[prektis]",
+     "examples": {
+      "easy": "music practice"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-64",
+   "name": "Lesson 64 - Can You Play Football?",
+   "words": [
+    {
+     "word": "hit",
+     "uzb": "urmoq",
+     "pronunciation": "[hit]",
+     "examples": {
+      "easy": "hit the ball"
+     }
+    },
+    {
+     "word": "cupboard",
+     "uzb": "shkaf",
+     "pronunciation": "[kabard]",
+     "examples": {
+      "easy": "open the cupboard"
+     }
+    },
+    {
+     "word": "movie",
+     "uzb": "film",
+     "pronunciation": "[muuvi]",
+     "examples": {
+      "easy": "a funny movie"
+     }
+    },
+    {
+     "word": "cinema",
+     "uzb": "kinoteatr",
+     "pronunciation": "[sinema]",
+     "examples": {
+      "easy": "at the cinema"
+     }
+    },
+    {
+     "word": "actor",
+     "uzb": "aktyor",
+     "pronunciation": "[ekte]",
+     "examples": {
+      "easy": "a famous actor"
+     }
+    },
+    {
+     "word": "actress",
+     "uzb": "aktrisa",
+     "pronunciation": "[ektris]",
+     "examples": {
+      "easy": "a young actress"
+     }
+    },
+    {
+     "word": "funny",
+     "uzb": "kulgili",
+     "pronunciation": "[fani]",
+     "examples": {
+      "easy": "a funny story"
+     }
+    },
+    {
+     "word": "adventure",
+     "uzb": "sarguzasht",
+     "pronunciation": "[edvenche]",
+     "examples": {
+      "easy": "a big adventure"
+     }
+    },
+    {
+     "word": "bookshop",
+     "uzb": "kitob do‘koni",
+     "pronunciation": "[bukshop]",
+     "examples": {
+      "easy": "in a bookshop"
+     }
+    },
+    {
+     "word": "comic book",
+     "uzb": "rasmlar bilan hikoya",
+     "pronunciation": "[komik buk]",
+     "examples": {
+      "easy": "a new comic book"
+     }
+    },
+    {
+     "word": "cover",
+     "uzb": "muqova",
+     "pronunciation": "[kave]",
+     "examples": {
+      "easy": "a book cover"
+     }
+    },
+    {
+     "word": "page number",
+     "uzb": "sahifa raqami",
+     "pronunciation": "[peyj nambe]",
+     "examples": {
+      "easy": "a page number"
+     }
+    },
+    {
+     "word": "ending",
+     "uzb": "yakun",
+     "pronunciation": "[ending]",
+     "examples": {
+      "easy": "a happy ending"
+     }
+    },
+    {
+     "word": "magic",
+     "uzb": "sehr",
+     "pronunciation": "[mejik]",
+     "examples": {
+      "easy": "a magic trick"
+     }
+    },
+    {
+     "word": "character",
+     "uzb": "qahramon",
+     "pronunciation": "[kerikte]",
+     "examples": {
+      "easy": "my favourite character"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-65",
+   "name": "Lesson 65 - Sounds - Ay, Ai And Ey",
+   "words": [
+    {
+     "word": "day",
+     "uzb": "kun",
+     "pronunciation": "[dey]",
+     "examples": {
+      "easy": "a sunny day"
+     }
+    },
+    {
+     "word": "umbrella",
+     "uzb": "soyabon",
+     "pronunciation": "[ambrela]",
+     "examples": {
+      "easy": "a red umbrella"
+     }
+    },
+    {
+     "word": "weather",
+     "uzb": "ob-havo",
+     "pronunciation": "[vether]",
+     "examples": {
+      "easy": "nice weather"
+     }
+    },
+    {
+     "word": "puddle",
+     "uzb": "ko‘lmak",
+     "pronunciation": "[padl]",
+     "examples": {
+      "easy": "a big puddle"
+     }
+    },
+    {
+     "word": "calendar",
+     "uzb": "kalendar",
+     "pronunciation": "[kalender]",
+     "examples": {
+      "easy": "a wall calendar"
+     }
+    },
+    {
+     "word": "today",
+     "uzb": "bugun",
+     "pronunciation": "[tudey]",
+     "examples": {
+      "easy": "It is sunny today."
+     }
+    },
+    {
+     "word": "slow",
+     "uzb": "sekin",
+     "pronunciation": "[slou]",
+     "examples": {
+      "easy": "a slow snail"
+     }
+    },
+    {
+     "word": "channel",
+     "uzb": "kanal",
+     "pronunciation": "[chenel]",
+     "examples": {
+      "easy": "a TV channel"
+     }
+    },
+    {
+     "word": "show",
+     "uzb": "ko‘rsatuv",
+     "pronunciation": "[shou]",
+     "examples": {
+      "easy": "a funny show"
+     }
+    },
+    {
+     "word": "rainy",
+     "uzb": "yomg‘irli",
+     "pronunciation": "[reyni]",
+     "examples": {
+      "easy": "a rainy day"
+     }
+    },
+    {
+     "word": "cloud",
+     "uzb": "bulut",
+     "pronunciation": "[klaud]",
+     "examples": {
+      "easy": "a white cloud"
+     }
+    },
+    {
+     "word": "windy",
+     "uzb": "shamolli",
+     "pronunciation": "[windi]",
+     "examples": {
+      "easy": "a windy day"
+     }
+    },
+    {
+     "word": "play outside",
+     "uzb": "tashqarida o‘ynamoq",
+     "pronunciation": "[pley autsayd]",
+     "examples": {
+      "easy": "We play outside together."
+     }
+    },
+    {
+     "word": "stay",
+     "uzb": "qolmoq",
+     "pronunciation": "[stey]",
+     "examples": {
+      "easy": "stay at home"
+     }
+    },
+    {
+     "word": "invite",
+     "uzb": "taklif qilmoq",
+     "pronunciation": "[invayt]",
+     "examples": {
+      "easy": "invite a friend"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-66",
+   "name": "Lesson 66 - Toy Shop Story",
+   "words": [
+    {
+     "word": "broom",
+     "uzb": "supurgi",
+     "pronunciation": "[bruum]",
+     "examples": {
+      "easy": "a long broom"
+     }
+    },
+    {
+     "word": "surprise",
+     "uzb": "kutilmagan narsa",
+     "pronunciation": "[seprayz]",
+     "examples": {
+      "easy": "a big surprise"
+     }
+    },
+    {
+     "word": "cartoon",
+     "uzb": "multfilm",
+     "pronunciation": "[kartuun]",
+     "examples": {
+      "easy": "watch a cartoon"
+     }
+    },
+    {
+     "word": "internet",
+     "uzb": "internet",
+     "pronunciation": "[intenet]",
+     "examples": {
+      "easy": "on the internet"
+     }
+    },
+    {
+     "word": "website",
+     "uzb": "sayt",
+     "pronunciation": "[websayt]",
+     "examples": {
+      "easy": "a school website"
+     }
+    },
+    {
+     "word": "message",
+     "uzb": "xabar",
+     "pronunciation": "[mesij]",
+     "examples": {
+      "easy": "send a message"
+     }
+    },
+    {
+     "word": "online game",
+     "uzb": "onlayn o‘yin",
+     "pronunciation": "[onlayn geym]",
+     "examples": {
+      "easy": "an online game"
+     }
+    },
+    {
+     "word": "play catch",
+     "uzb": "to‘p otib ilish o‘yini",
+     "pronunciation": "[pley kech]",
+     "examples": {
+      "easy": "We play catch at lunch."
+     }
+    },
+    {
+     "word": "park bench",
+     "uzb": "bog‘dagi o‘rindiq",
+     "pronunciation": "[paak bench]",
+     "examples": {
+      "easy": "sit on a park bench"
+     }
+    },
+    {
+     "word": "outside game",
+     "uzb": "ochiq havodagi o‘yin",
+     "pronunciation": "[autsayd geym]",
+     "examples": {
+      "easy": "an outside game"
+     }
+    },
+    {
+     "word": "skip",
+     "uzb": "arqonda sakramoq",
+     "pronunciation": "[skip]",
+     "examples": {
+      "easy": "skip with a rope"
+     }
+    },
+    {
+     "word": "toy shop",
+     "uzb": "o‘yinchoqlar do‘koni",
+     "pronunciation": "[toy shop]",
+     "examples": {
+      "easy": "a big toy shop"
+     }
+    },
+    {
+     "word": "pay",
+     "uzb": "to‘lamoq",
+     "pronunciation": "[pey]",
+     "examples": {
+      "easy": "pay for a toy"
+     }
+    },
+    {
+     "word": "ticket",
+     "uzb": "chipta",
+     "pronunciation": "[tikit]",
+     "examples": {
+      "easy": "a bus ticket"
+     }
+    },
+    {
+     "word": "shopkeeper",
+     "uzb": "sotuvchi",
+     "pronunciation": "[shopkiipe]",
+     "examples": {
+      "easy": "a kind shopkeeper"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-67",
+   "name": "Lesson 67 - At The Funfair",
+   "words": [
+    {
+     "word": "plane",
+     "uzb": "samolyot",
+     "pronunciation": "[pleyn]",
+     "examples": {
+      "easy": "a big plane"
+     }
+    },
+    {
+     "word": "lorry",
+     "uzb": "yuk mashinasi",
+     "pronunciation": "[lori]",
+     "examples": {
+      "easy": "a red lorry"
+     }
+    },
+    {
+     "word": "motorbike",
+     "uzb": "mototsikl",
+     "pronunciation": "[motorbayk]",
+     "examples": {
+      "easy": "a fast motorbike"
+     }
+    },
+    {
+     "word": "helicopter",
+     "uzb": "vertolyot",
+     "pronunciation": "[helikopter]",
+     "examples": {
+      "easy": "a blue helicopter"
+     }
+    },
+    {
+     "word": "boat",
+     "uzb": "qayiq",
+     "pronunciation": "[bout]",
+     "examples": {
+      "easy": "a little boat"
+     }
+    },
+    {
+     "word": "funfair",
+     "uzb": "attraksion",
+     "pronunciation": "[fanfeer]",
+     "examples": {
+      "easy": "at the funfair"
+     }
+    },
+    {
+     "word": "roundabout",
+     "uzb": "karusel",
+     "pronunciation": "[raundabaut]",
+     "examples": {
+      "easy": "on the roundabout"
+     }
+    },
+    {
+     "word": "tent",
+     "uzb": "chodir",
+     "pronunciation": "[tent]",
+     "examples": {
+      "easy": "a small tent"
+     }
+    },
+    {
+     "word": "sail",
+     "uzb": "yelkan",
+     "pronunciation": "[seyl]",
+     "examples": {
+      "easy": "sail a boat"
+     }
+    },
+    {
+     "word": "pilot",
+     "uzb": "uchuvchi",
+     "pronunciation": "[paylet]",
+     "examples": {
+      "easy": "a good pilot"
+     }
+    },
+    {
+     "word": "propeller",
+     "uzb": "parrak",
+     "pronunciation": "[prapeler]",
+     "examples": {
+      "easy": "a propeller spins"
+     }
+    },
+    {
+     "word": "indoors",
+     "uzb": "ichkarida",
+     "pronunciation": "[indooz]",
+     "examples": {
+      "easy": "play indoors"
+     }
+    },
+    {
+     "word": "alone",
+     "uzb": "yolg‘iz",
+     "pronunciation": "[eloun]",
+     "examples": {
+      "easy": "read alone"
+     }
+    },
+    {
+     "word": "ride a horse",
+     "uzb": "ot minmoq",
+     "pronunciation": "[rayd e hoos]",
+     "examples": {
+      "easy": "I can ride a horse."
+     }
+    },
+    {
+     "word": "queue",
+     "uzb": "navbat",
+     "pronunciation": "[kyuu]",
+     "examples": {
+      "easy": "wait in a queue"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-68",
+   "name": "Lesson 68 - Transport Chant",
+   "words": [
+    {
+     "word": "transport",
+     "uzb": "transport",
+     "pronunciation": "[transport]",
+     "examples": {
+      "easy": "public transport"
+     }
+    },
+    {
+     "word": "key",
+     "uzb": "kalit",
+     "pronunciation": "[kii]",
+     "examples": {
+      "easy": "a door key"
+     }
+    },
+    {
+     "word": "cushion",
+     "uzb": "yostiq",
+     "pronunciation": "[kushn]",
+     "examples": {
+      "easy": "a soft cushion"
+     }
+    },
+    {
+     "word": "station",
+     "uzb": "bekat",
+     "pronunciation": "[steyshn]",
+     "examples": {
+      "easy": "a train station"
+     }
+    },
+    {
+     "word": "airport",
+     "uzb": "aeroport",
+     "pronunciation": "[eepoot]",
+     "examples": {
+      "easy": "at the airport"
+     }
+    },
+    {
+     "word": "taxi",
+     "uzb": "taksi",
+     "pronunciation": "[teksi]",
+     "examples": {
+      "easy": "a yellow taxi"
+     }
+    },
+    {
+     "word": "tram",
+     "uzb": "tramvay",
+     "pronunciation": "[trem]",
+     "examples": {
+      "easy": "a city tram"
+     }
+    },
+    {
+     "word": "scooter",
+     "uzb": "samokat",
+     "pronunciation": "[skuute]",
+     "examples": {
+      "easy": "my scooter"
+     }
+    },
+    {
+     "word": "bicycle",
+     "uzb": "velosiped",
+     "pronunciation": "[baysikl]",
+     "examples": {
+      "easy": "a new bicycle"
+     }
+    },
+    {
+     "word": "journey",
+     "uzb": "safar",
+     "pronunciation": "[jeeni]",
+     "examples": {
+      "easy": "a long journey"
+     }
+    },
+    {
+     "word": "map of town",
+     "uzb": "shahar xaritasi",
+     "pronunciation": "[mep ov taun]",
+     "examples": {
+      "easy": "a map of town"
+     }
+    },
+    {
+     "word": "bus stop",
+     "uzb": "avtobus bekati",
+     "pronunciation": "[bas stop]",
+     "examples": {
+      "easy": "at the bus stop"
+     }
+    },
+    {
+     "word": "behind",
+     "uzb": "orqasida",
+     "pronunciation": "[bihaynd]",
+     "examples": {
+      "easy": "behind the bus"
+     }
+    },
+    {
+     "word": "between",
+     "uzb": "orasida",
+     "pronunciation": "[bitwiin]",
+     "examples": {
+      "easy": "between two trees"
+     }
+    },
+    {
+     "word": "opposite",
+     "uzb": "qarshisida",
+     "pronunciation": "[opozit]",
+     "examples": {
+      "easy": "opposite the school"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-69",
+   "name": "Lesson 69 - What Are You Doing?",
+   "words": [
+    {
+     "word": "flying",
+     "uzb": "uchish",
+     "pronunciation": "[flaying]",
+     "examples": {
+      "easy": "I am flying."
+     }
+    },
+    {
+     "word": "riding",
+     "uzb": "minish",
+     "pronunciation": "[rayding]",
+     "examples": {
+      "easy": "I am riding a horse."
+     }
+    },
+    {
+     "word": "walking",
+     "uzb": "yurish",
+     "pronunciation": "[voking]",
+     "examples": {
+      "easy": "We are walking."
+     }
+    },
+    {
+     "word": "doing",
+     "uzb": "bajarish",
+     "pronunciation": "[duuing]",
+     "examples": {
+      "easy": "doing homework"
+     }
+    },
+    {
+     "word": "hospital",
+     "uzb": "shifoxona",
+     "pronunciation": "[hospitel]",
+     "examples": {
+      "easy": "at the hospital"
+     }
+    },
+    {
+     "word": "often",
+     "uzb": "tez-tez",
+     "pronunciation": "[ofen]",
+     "examples": {
+      "easy": "I often swim."
+     }
+    },
+    {
+     "word": "never",
+     "uzb": "hech qachon",
+     "pronunciation": "[neve]",
+     "examples": {
+      "easy": "I never skate."
+     }
+    },
+    {
+     "word": "always",
+     "uzb": "har doim",
+     "pronunciation": "[oolweyz]",
+     "examples": {
+      "easy": "I always read."
+     }
+    },
+    {
+     "word": "sometimes",
+     "uzb": "ba’zan",
+     "pronunciation": "[samtaymz]",
+     "examples": {
+      "easy": "I sometimes sing."
+     }
+    },
+    {
+     "word": "waiting",
+     "uzb": "kutish",
+     "pronunciation": "[weyting]",
+     "examples": {
+      "easy": "waiting for a friend"
+     }
+    },
+    {
+     "word": "running",
+     "uzb": "yugurish",
+     "pronunciation": "[raning]",
+     "examples": {
+      "easy": "running in the park"
+     }
+    },
+    {
+     "word": "swimming",
+     "uzb": "suzish",
+     "pronunciation": "[swiming]",
+     "examples": {
+      "easy": "swimming in a pool"
+     }
+    },
+    {
+     "word": "skating",
+     "uzb": "konki uchish",
+     "pronunciation": "[skeyting]",
+     "examples": {
+      "easy": "skating on ice"
+     }
+    },
+    {
+     "word": "reading",
+     "uzb": "o‘qish",
+     "pronunciation": "[riiding]",
+     "examples": {
+      "easy": "reading a book"
+     }
+    },
+    {
+     "word": "playing",
+     "uzb": "o‘ynash",
+     "pronunciation": "[pleying]",
+     "examples": {
+      "easy": "playing football"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-70",
+   "name": "Lesson 70 - I’m Riding My Motorbike",
+   "words": [
+    {
+     "word": "driving",
+     "uzb": "haydash",
+     "pronunciation": "[drayving]",
+     "examples": {
+      "easy": "driving a car"
+     }
+    },
+    {
+     "word": "bridge",
+     "uzb": "ko‘prik",
+     "pronunciation": "[brij]",
+     "examples": {
+      "easy": "a long bridge"
+     }
+    },
+    {
+     "word": "traffic",
+     "uzb": "yo‘l harakati",
+     "pronunciation": "[trafik]",
+     "examples": {
+      "easy": "busy traffic"
+     }
+    },
+    {
+     "word": "captain",
+     "uzb": "kapitan",
+     "pronunciation": "[keptin]",
+     "examples": {
+      "easy": "the ship’s captain"
+     }
+    },
+    {
+     "word": "rider",
+     "uzb": "chavandoz",
+     "pronunciation": "[rayder]",
+     "examples": {
+      "easy": "a good rider"
+     }
+    },
+    {
+     "word": "tyre",
+     "uzb": "shina",
+     "pronunciation": "[tayer]",
+     "examples": {
+      "easy": "a bike tyre"
+     }
+    },
+    {
+     "word": "cliff",
+     "uzb": "qoya",
+     "pronunciation": "[klif]",
+     "examples": {
+      "easy": "a high cliff"
+     }
+    },
+    {
+     "word": "lightning",
+     "uzb": "chaqmoq",
+     "pronunciation": "[laytning]",
+     "examples": {
+      "easy": "a flash of lightning"
+     }
+    },
+    {
+     "word": "passenger",
+     "uzb": "yo‘lovchi",
+     "pronunciation": "[pesinje]",
+     "examples": {
+      "easy": "a bus passenger"
+     }
+    },
+    {
+     "word": "sailing",
+     "uzb": "qayiqda suzish",
+     "pronunciation": "[seyling]",
+     "examples": {
+      "easy": "sailing a boat"
+     }
+    },
+    {
+     "word": "learning",
+     "uzb": "o‘rganish",
+     "pronunciation": "[leening]",
+     "examples": {
+      "easy": "learning English"
+     }
+    },
+    {
+     "word": "trying",
+     "uzb": "urinib ko‘rish",
+     "pronunciation": "[traying]",
+     "examples": {
+      "easy": "Keep trying!"
+     }
+    },
+    {
+     "word": "helmet strap",
+     "uzb": "dubulg‘a tasmasi",
+     "pronunciation": "[helmit strep]",
+     "examples": {
+      "easy": "a helmet strap"
+     }
+    },
+    {
+     "word": "cross",
+     "uzb": "kesib o‘tmoq",
+     "pronunciation": "[kros]",
+     "examples": {
+      "easy": "cross the road"
+     }
+    },
+    {
+     "word": "slow down",
+     "uzb": "sekinlashmoq",
+     "pronunciation": "[slou daun]",
+     "examples": {
+      "easy": "Please slow down."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-71",
+   "name": "Lesson 71 - Sounds And Spelling - Ng",
+   "words": [
+    {
+     "word": "singing",
+     "uzb": "kuylash",
+     "pronunciation": "[singing]",
+     "examples": {
+      "easy": "singing a song"
+     }
+    },
+    {
+     "word": "jumping",
+     "uzb": "sakrash",
+     "pronunciation": "[jamping]",
+     "examples": {
+      "easy": "jumping up high"
+     }
+    },
+    {
+     "word": "clapping",
+     "uzb": "qarsak chalish",
+     "pronunciation": "[klaping]",
+     "examples": {
+      "easy": "clapping my hands"
+     }
+    },
+    {
+     "word": "swinging",
+     "uzb": "arg‘imchoq uchish",
+     "pronunciation": "[svinging]",
+     "examples": {
+      "easy": "swinging from a tree"
+     }
+    },
+    {
+     "word": "dancing",
+     "uzb": "raqsga tushish",
+     "pronunciation": "[daansing]",
+     "examples": {
+      "easy": "dancing to music"
+     }
+    },
+    {
+     "word": "trampoline",
+     "uzb": "batut",
+     "pronunciation": "[trampoliin]",
+     "examples": {
+      "easy": "on a trampoline"
+     }
+    },
+    {
+     "word": "band",
+     "uzb": "guruh",
+     "pronunciation": "[bend]",
+     "examples": {
+      "easy": "a school band"
+     }
+    },
+    {
+     "word": "slide",
+     "uzb": "sirg‘anchiq",
+     "pronunciation": "[slayd]",
+     "examples": {
+      "easy": "a long slide"
+     }
+    },
+    {
+     "word": "stall",
+     "uzb": "rasta",
+     "pronunciation": "[stool]",
+     "examples": {
+      "easy": "a fruit stall"
+     }
+    },
+    {
+     "word": "spelling",
+     "uzb": "imlo",
+     "pronunciation": "[speling]",
+     "examples": {
+      "easy": "a spelling game"
+     }
+    },
+    {
+     "word": "app",
+     "uzb": "ilova",
+     "pronunciation": "[ep]",
+     "examples": {
+      "easy": "a fun app"
+     }
+    },
+    {
+     "word": "drumstick",
+     "uzb": "baraban tayoqchasi",
+     "pronunciation": "[dramstik]",
+     "examples": {
+      "easy": "a wooden drumstick"
+     }
+    },
+    {
+     "word": "ringing",
+     "uzb": "jiringlash",
+     "pronunciation": "[ringing]",
+     "examples": {
+      "easy": "The bell is ringing."
+     }
+    },
+    {
+     "word": "talking",
+     "uzb": "gapirish",
+     "pronunciation": "[tooking]",
+     "examples": {
+      "easy": "talking to friends"
+     }
+    },
+    {
+     "word": "painting",
+     "uzb": "rasm chizish",
+     "pronunciation": "[peynting]",
+     "examples": {
+      "easy": "painting a picture"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-72",
+   "name": "Lesson 72 - The Hero Story",
+   "words": [
+    {
+     "word": "crossing",
+     "uzb": "kesib o‘tish",
+     "pronunciation": "[krosing]",
+     "examples": {
+      "easy": "crossing the road"
+     }
+    },
+    {
+     "word": "crowd",
+     "uzb": "olomon",
+     "pronunciation": "[kraud]",
+     "examples": {
+      "easy": "a big crowd"
+     }
+    },
+    {
+     "word": "rescue",
+     "uzb": "qutqarmoq",
+     "pronunciation": "[reskyu]",
+     "examples": {
+      "easy": "rescue a friend"
+     }
+    },
+    {
+     "word": "complete",
+     "uzb": "tugatmoq",
+     "pronunciation": "[kampliit]",
+     "examples": {
+      "easy": "complete the task"
+     }
+    },
+    {
+     "word": "activity",
+     "uzb": "mashg‘ulot",
+     "pronunciation": "[ektiviti]",
+     "examples": {
+      "easy": "a fun activity"
+     }
+    },
+    {
+     "word": "online",
+     "uzb": "onlayn",
+     "pronunciation": "[onlayn]",
+     "examples": {
+      "easy": "play online"
+     }
+    },
+    {
+     "word": "brave act",
+     "uzb": "jasorat",
+     "pronunciation": "[breyv ekt]",
+     "examples": {
+      "easy": "a brave act"
+     }
+    },
+    {
+     "word": "protective helmet",
+     "uzb": "himoya dubulg‘asi",
+     "pronunciation": "[protektiv helmit]",
+     "examples": {
+      "easy": "a protective helmet"
+     }
+    },
+    {
+     "word": "call for help",
+     "uzb": "yordamga chaqirmoq",
+     "pronunciation": "[kool fo help]",
+     "examples": {
+      "easy": "We call for help now."
+     }
+    },
+    {
+     "word": "bring",
+     "uzb": "olib kelmoq",
+     "pronunciation": "[bring]",
+     "examples": {
+      "easy": "bring a gift"
+     }
+    },
+    {
+     "word": "safe place",
+     "uzb": "xavfsiz joy",
+     "pronunciation": "[seyf pleys]",
+     "examples": {
+      "easy": "a safe place"
+     }
+    },
+    {
+     "word": "dangerous",
+     "uzb": "xavfli",
+     "pronunciation": "[deynjeres]",
+     "examples": {
+      "easy": "a dangerous road"
+     }
+    },
+    {
+     "word": "plan",
+     "uzb": "reja",
+     "pronunciation": "[plen]",
+     "examples": {
+      "easy": "make a plan"
+     }
+    },
+    {
+     "word": "dream job",
+     "uzb": "orzudagi kasb",
+     "pronunciation": "[driim job]",
+     "examples": {
+      "easy": "my dream job"
+     }
+    },
+    {
+     "word": "next time",
+     "uzb": "keyingi safar",
+     "pronunciation": "[nekst taym]",
+     "examples": {
+      "easy": "See you next time!"
+     }
+    }
+   ]
+  }
+ ]
+}

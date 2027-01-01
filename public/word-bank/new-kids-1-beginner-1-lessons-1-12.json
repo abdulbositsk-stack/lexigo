@@ -1,0 +1,1680 @@
+{
+ "level": "New Kids 1 · Beginner 1",
+ "source": "Kids 1 - all materials / Beginner 1 - Student Book.pdf (New Words pages)",
+ "units": [
+  {
+   "id": "new-kids-1-lesson-1",
+   "name": "Lesson 1 - Hello! What's your name",
+   "words": [
+    {
+     "word": "hello",
+     "uzb": "salom",
+     "emoji": "👋",
+     "pronunciation": "[helou]",
+     "examples": {
+      "easy": "Hello, Ali!"
+     }
+    },
+    {
+     "word": "goodbye",
+     "uzb": "xayr",
+     "emoji": "🙋",
+     "pronunciation": "[gudbay]",
+     "examples": {
+      "easy": "Goodbye, Eva!"
+     }
+    },
+    {
+     "word": "name",
+     "uzb": "ism",
+     "emoji": "📛",
+     "pronunciation": "[neym]",
+     "examples": {
+      "easy": "My name is Ali."
+     }
+    },
+    {
+     "word": "surname",
+     "uzb": "familiya",
+     "emoji": "👪",
+     "pronunciation": "[serneym]",
+     "examples": {
+      "easy": "My surname is Karimov."
+     }
+    },
+    {
+     "word": "age",
+     "uzb": "yosh",
+     "emoji": "🎂",
+     "pronunciation": "[eyj]",
+     "examples": {
+      "easy": "What is your age?"
+     }
+    },
+    {
+     "word": "listen",
+     "uzb": "tinglamoq",
+     "emoji": "👂",
+     "pronunciation": "[lisn]",
+     "examples": {
+      "easy": "Listen to me."
+     }
+    },
+    {
+     "word": "point",
+     "uzb": "ko‘rsatmoq",
+     "emoji": "👉",
+     "pronunciation": "[poynt]",
+     "examples": {
+      "easy": "Point to Monty."
+     }
+    },
+    {
+     "word": "star",
+     "uzb": "yulduz",
+     "emoji": "⭐",
+     "pronunciation": "[staar]",
+     "examples": {
+      "easy": "I see a star."
+     }
+    },
+    {
+     "word": "sing",
+     "uzb": "kuylamoq",
+     "emoji": "🎤",
+     "pronunciation": "[sing]",
+     "examples": {
+      "easy": "Let’s sing!"
+     }
+    },
+    {
+     "word": "letter",
+     "uzb": "harf",
+     "emoji": "🔤",
+     "pronunciation": "[lete]",
+     "examples": {
+      "easy": "A is a letter."
+     }
+    },
+    {
+     "word": "wave",
+     "uzb": "qo‘l silkitmoq",
+     "emoji": "👋",
+     "pronunciation": "[weyv]",
+     "examples": {
+      "easy": "Wave to a friend."
+     }
+    },
+    {
+     "word": "say",
+     "uzb": "aytmoq",
+     "emoji": "🗣️",
+     "pronunciation": "[sey]",
+     "examples": {
+      "easy": "Say hello."
+     }
+    },
+    {
+     "word": "write",
+     "uzb": "yozmoq",
+     "emoji": "✍️",
+     "pronunciation": "[rayt]",
+     "examples": {
+      "easy": "Write your name."
+     }
+    },
+    {
+     "word": "look",
+     "uzb": "qaramoq",
+     "emoji": "👀",
+     "pronunciation": "[luk]",
+     "examples": {
+      "easy": "Look at the star."
+     }
+    },
+    {
+     "word": "I",
+     "uzb": "men",
+     "emoji": "🙋",
+     "pronunciation": "[ay]",
+     "examples": {
+      "easy": "I am Ali."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-2",
+   "name": "Lesson 2 - Numbers 1-10",
+   "words": [
+    {
+     "word": "1️⃣ one",
+     "uzb": "bir",
+     "pronunciation": "[wan]",
+     "examples": {
+      "easy": "I have one pen."
+     }
+    },
+    {
+     "word": "2️⃣ two",
+     "uzb": "ikki",
+     "pronunciation": "[tuu]",
+     "examples": {
+      "easy": "I see two ants."
+     }
+    },
+    {
+     "word": "3️⃣ three",
+     "uzb": "uch",
+     "pronunciation": "[thrii]",
+     "examples": {
+      "easy": "I see three cats."
+     }
+    },
+    {
+     "word": "4️⃣ four",
+     "uzb": "to‘rt",
+     "pronunciation": "[foor]",
+     "examples": {
+      "easy": "A dog has four legs."
+     }
+    },
+    {
+     "word": "5️⃣ five",
+     "uzb": "besh",
+     "pronunciation": "[fayv]",
+     "examples": {
+      "easy": "Show me five fingers."
+     }
+    },
+    {
+     "word": "6️⃣ six",
+     "uzb": "olti",
+     "pronunciation": "[siks]",
+     "examples": {
+      "easy": "I am six."
+     }
+    },
+    {
+     "word": "7️⃣ seven",
+     "uzb": "yetti",
+     "pronunciation": "[sevn]",
+     "examples": {
+      "easy": "Count to seven."
+     }
+    },
+    {
+     "word": "8️⃣ eight",
+     "uzb": "sakkiz",
+     "pronunciation": "[eyt]",
+     "examples": {
+      "easy": "I have eight pencils."
+     }
+    },
+    {
+     "word": "9️⃣ nine",
+     "uzb": "to‘qqiz",
+     "pronunciation": "[nayn]",
+     "examples": {
+      "easy": "I see nine stars."
+     }
+    },
+    {
+     "word": "ten",
+     "uzb": "o‘n",
+     "emoji": "🔟",
+     "pronunciation": "[ten]",
+     "examples": {
+      "easy": "Let’s count to ten."
+     }
+    },
+    {
+     "word": "city",
+     "uzb": "shahar",
+     "emoji": "🏙️",
+     "pronunciation": "[siti]",
+     "examples": {
+      "easy": "I live in a city."
+     }
+    },
+    {
+     "word": "count",
+     "uzb": "sanamoq",
+     "emoji": "🧮",
+     "pronunciation": "[kaunt]",
+     "examples": {
+      "easy": "Count to ten."
+     }
+    },
+    {
+     "word": "ant",
+     "uzb": "chumoli",
+     "emoji": "🐜",
+     "pronunciation": "[ent]",
+     "examples": {
+      "easy": "An ant can help."
+     }
+    },
+    {
+     "word": "caterpillar",
+     "uzb": "qurt",
+     "emoji": "🐛",
+     "pronunciation": "[ketepile]",
+     "examples": {
+      "easy": "The caterpillar is green."
+     }
+    },
+    {
+     "word": "help",
+     "uzb": "yordam bermoq",
+     "emoji": "🆘",
+     "pronunciation": "[help]",
+     "examples": {
+      "easy": "Help me, please!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-3",
+   "name": "Lesson 3 - How old are you",
+   "words": [
+    {
+     "word": "birthday",
+     "uzb": "tug‘ilgan kun",
+     "emoji": "🎂",
+     "pronunciation": "[berthdey]",
+     "examples": {
+      "easy": "It’s my birthday!"
+     }
+    },
+    {
+     "word": "balloon",
+     "uzb": "shar",
+     "emoji": "🎈",
+     "pronunciation": "[beluun]",
+     "examples": {
+      "easy": "I see a red balloon."
+     }
+    },
+    {
+     "word": "candle",
+     "uzb": "sham",
+     "emoji": "🕯️",
+     "pronunciation": "[kendl]",
+     "examples": {
+      "easy": "Blow out the candle."
+     }
+    },
+    {
+     "word": "party",
+     "uzb": "bazm",
+     "emoji": "🎉",
+     "pronunciation": "[paati]",
+     "examples": {
+      "easy": "Come to my party!"
+     }
+    },
+    {
+     "word": "present",
+     "uzb": "sovg‘a",
+     "emoji": "🎁",
+     "pronunciation": "[prezent]",
+     "examples": {
+      "easy": "This present is for you."
+     }
+    },
+    {
+     "word": "boy",
+     "uzb": "o‘g‘il bola",
+     "emoji": "👦",
+     "pronunciation": "[boy]",
+     "examples": {
+      "easy": "The boy is six."
+     }
+    },
+    {
+     "word": "girl",
+     "uzb": "qiz bola",
+     "emoji": "👧",
+     "pronunciation": "[gerl]",
+     "examples": {
+      "easy": "The girl is seven."
+     }
+    },
+    {
+     "word": "school",
+     "uzb": "maktab",
+     "emoji": "🏫",
+     "pronunciation": "[skuul]",
+     "examples": {
+      "easy": "I go to school."
+     }
+    },
+    {
+     "word": "class",
+     "uzb": "sinf",
+     "emoji": "🧑‍🏫",
+     "pronunciation": "[klaas]",
+     "examples": {
+      "easy": "I’m in class two."
+     }
+    },
+    {
+     "word": "cat",
+     "uzb": "mushuk",
+     "emoji": "🐈",
+     "pronunciation": "[ket]",
+     "examples": {
+      "easy": "Look at my cat!"
+     }
+    },
+    {
+     "word": "egg",
+     "uzb": "tuxum",
+     "emoji": "🥚",
+     "pronunciation": "[eg]",
+     "examples": {
+      "easy": "I see an egg."
+     }
+    },
+    {
+     "word": "years old",
+     "uzb": "yoshda",
+     "emoji": "🎈",
+     "pronunciation": "[yirz ould]",
+     "examples": {
+      "easy": "I am eight years old."
+     }
+    },
+    {
+     "word": "number",
+     "uzb": "son",
+     "emoji": "🔢",
+     "pronunciation": "[nambe]",
+     "examples": {
+      "easy": "Pick a number."
+     }
+    },
+    {
+     "word": "happy",
+     "uzb": "xursand",
+     "emoji": "😊",
+     "pronunciation": "[hepi]",
+     "examples": {
+      "easy": "I am happy."
+     }
+    },
+    {
+     "word": "good",
+     "uzb": "yaxshi",
+     "emoji": "👍",
+     "pronunciation": "[gud]",
+     "examples": {
+      "easy": "It is a good day."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-4",
+   "name": "Lesson 4 - Colours",
+   "words": [
+    {
+     "word": "red",
+     "uzb": "qizil",
+     "emoji": "🔴",
+     "pronunciation": "[red]",
+     "examples": {
+      "easy": "It’s a red pen."
+     }
+    },
+    {
+     "word": "yellow",
+     "uzb": "sariq",
+     "emoji": "🟡",
+     "pronunciation": "[yelou]",
+     "examples": {
+      "easy": "The sun is yellow."
+     }
+    },
+    {
+     "word": "pink",
+     "uzb": "pushti",
+     "emoji": "🩷",
+     "pronunciation": "[pink]",
+     "examples": {
+      "easy": "My bag is pink."
+     }
+    },
+    {
+     "word": "green",
+     "uzb": "yashil",
+     "emoji": "🟢",
+     "pronunciation": "[griin]",
+     "examples": {
+      "easy": "Look at the green leaf."
+     }
+    },
+    {
+     "word": "orange",
+     "uzb": "to‘q sariq",
+     "emoji": "🟠",
+     "pronunciation": "[orinj]",
+     "examples": {
+      "easy": "The ball is orange."
+     }
+    },
+    {
+     "word": "purple",
+     "uzb": "binafsha",
+     "emoji": "🟣",
+     "pronunciation": "[perpl]",
+     "examples": {
+      "easy": "I have a purple pencil."
+     }
+    },
+    {
+     "word": "blue",
+     "uzb": "ko‘k",
+     "emoji": "🔵",
+     "pronunciation": "[bluu]",
+     "examples": {
+      "easy": "The sky is blue."
+     }
+    },
+    {
+     "word": "colour",
+     "uzb": "rang",
+     "emoji": "🎨",
+     "pronunciation": "[kale]",
+     "examples": {
+      "easy": "What colour is it?"
+     }
+    },
+    {
+     "word": "favourite",
+     "uzb": "sevimli",
+     "emoji": "💗",
+     "pronunciation": "[feyvrit]",
+     "examples": {
+      "easy": "My favourite colour is red."
+     }
+    },
+    {
+     "word": "food",
+     "uzb": "ovqat",
+     "emoji": "🍲",
+     "pronunciation": "[fuud]",
+     "examples": {
+      "easy": "What’s your favourite food?"
+     }
+    },
+    {
+     "word": "gift",
+     "uzb": "sovg‘a",
+     "emoji": "🎁",
+     "pronunciation": "[gift]",
+     "examples": {
+      "easy": "This gift is for you."
+     }
+    },
+    {
+     "word": "rock",
+     "uzb": "tosh",
+     "emoji": "🪨",
+     "pronunciation": "[rok]",
+     "examples": {
+      "easy": "Look at the rock."
+     }
+    },
+    {
+     "word": "heart",
+     "uzb": "yurak",
+     "emoji": "❤️",
+     "pronunciation": "[haat]",
+     "examples": {
+      "easy": "Draw a red heart."
+     }
+    },
+    {
+     "word": "picture",
+     "uzb": "rasm",
+     "emoji": "🖼️",
+     "pronunciation": "[pikche]",
+     "examples": {
+      "easy": "Look at the picture."
+     }
+    },
+    {
+     "word": "leaf",
+     "uzb": "barg",
+     "emoji": "🍃",
+     "pronunciation": "[liif]",
+     "examples": {
+      "easy": "The leaf is green."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-5",
+   "name": "Lesson 5 - The R sound",
+   "words": [
+    {
+     "word": "robot",
+     "uzb": "robot",
+     "emoji": "🤖",
+     "pronunciation": "[roubot]",
+     "examples": {
+      "easy": "It’s a red robot."
+     }
+    },
+    {
+     "word": "park",
+     "uzb": "bog‘",
+     "emoji": "🏞️",
+     "pronunciation": "[paak]",
+     "examples": {
+      "easy": "Let’s go to the park."
+     }
+    },
+    {
+     "word": "bench",
+     "uzb": "o‘rindiq",
+     "emoji": "🪑",
+     "pronunciation": "[bench]",
+     "examples": {
+      "easy": "Sit on the bench."
+     }
+    },
+    {
+     "word": "lamp",
+     "uzb": "chiroq",
+     "emoji": "💡",
+     "pronunciation": "[lemp]",
+     "examples": {
+      "easy": "I see a lamp."
+     }
+    },
+    {
+     "word": "nest",
+     "uzb": "uya",
+     "emoji": "🪺",
+     "pronunciation": "[nest]",
+     "examples": {
+      "easy": "A bird is in the nest."
+     }
+    },
+    {
+     "word": "flower",
+     "uzb": "gul",
+     "emoji": "🌷",
+     "pronunciation": "[flaue]",
+     "examples": {
+      "easy": "It’s a pink flower."
+     }
+    },
+    {
+     "word": "duck",
+     "uzb": "o‘rdak",
+     "emoji": "🦆",
+     "pronunciation": "[dak]",
+     "examples": {
+      "easy": "The duck can swim."
+     }
+    },
+    {
+     "word": "butterfly",
+     "uzb": "kapalak",
+     "emoji": "🦋",
+     "pronunciation": "[bateflay]",
+     "examples": {
+      "easy": "Look at the butterfly."
+     }
+    },
+    {
+     "word": "animal",
+     "uzb": "hayvon",
+     "emoji": "🐯",
+     "pronunciation": "[enimel]",
+     "examples": {
+      "easy": "What’s your favourite animal?"
+     }
+    },
+    {
+     "word": "sport",
+     "uzb": "sport",
+     "emoji": "⚽",
+     "pronunciation": "[spoort]",
+     "examples": {
+      "easy": "I like sport."
+     }
+    },
+    {
+     "word": "pond",
+     "uzb": "hovuz",
+     "emoji": "💧",
+     "pronunciation": "[pond]",
+     "examples": {
+      "easy": "Look in the pond."
+     }
+    },
+    {
+     "word": "snake",
+     "uzb": "ilon",
+     "emoji": "🐍",
+     "pronunciation": "[sneyk]",
+     "examples": {
+      "easy": "Is it a snake?"
+     }
+    },
+    {
+     "word": "shadow",
+     "uzb": "soya",
+     "emoji": "👤",
+     "pronunciation": "[shedou]",
+     "examples": {
+      "easy": "I can see my shadow."
+     }
+    },
+    {
+     "word": "face",
+     "uzb": "yuz",
+     "emoji": "🙂",
+     "pronunciation": "[feys]",
+     "examples": {
+      "easy": "Wash your face."
+     }
+    },
+    {
+     "word": "plant",
+     "uzb": "o‘simlik",
+     "emoji": "🪴",
+     "pronunciation": "[plaant]",
+     "examples": {
+      "easy": "The plant is green."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-6",
+   "name": "Lesson 6 - Story and review",
+   "words": [
+    {
+     "word": "box",
+     "uzb": "quti",
+     "emoji": "📦",
+     "pronunciation": "[boks]",
+     "examples": {
+      "easy": "Open the box."
+     }
+    },
+    {
+     "word": "monster",
+     "uzb": "maxluq",
+     "emoji": "👾",
+     "pronunciation": "[monste]",
+     "examples": {
+      "easy": "It’s a funny monster."
+     }
+    },
+    {
+     "word": "story",
+     "uzb": "hikoya",
+     "emoji": "📖",
+     "pronunciation": "[stoori]",
+     "examples": {
+      "easy": "Listen to the story."
+     }
+    },
+    {
+     "word": "card",
+     "uzb": "kartochka",
+     "emoji": "🃏",
+     "pronunciation": "[kaad]",
+     "examples": {
+      "easy": "Show me a card."
+     }
+    },
+    {
+     "word": "open",
+     "uzb": "ochmoq",
+     "emoji": "🔓",
+     "pronunciation": "[oupen]",
+     "examples": {
+      "easy": "Open the door."
+     }
+    },
+    {
+     "word": "hat",
+     "uzb": "bosh kiyim",
+     "emoji": "🎩",
+     "pronunciation": "[het]",
+     "examples": {
+      "easy": "I have a hat."
+     }
+    },
+    {
+     "word": "hen",
+     "uzb": "tovuq",
+     "emoji": "🐔",
+     "pronunciation": "[hen]",
+     "examples": {
+      "easy": "The hen has an egg."
+     }
+    },
+    {
+     "word": "hot",
+     "uzb": "issiq",
+     "emoji": "🔥",
+     "pronunciation": "[hot]",
+     "examples": {
+      "easy": "It’s hot today."
+     }
+    },
+    {
+     "word": "hobby",
+     "uzb": "sevimli mashg‘ulot What’s your hobby?",
+     "emoji": "🖍️",
+     "pronunciation": "[hobi]"
+    },
+    {
+     "word": "bike",
+     "uzb": "velosiped",
+     "emoji": "🚲",
+     "pronunciation": "[bayk]",
+     "examples": {
+      "easy": "I ride my bike."
+     }
+    },
+    {
+     "word": "pepper",
+     "uzb": "qalampir",
+     "emoji": "🌶️",
+     "pronunciation": "[pepe]",
+     "examples": {
+      "easy": "It’s a red pepper."
+     }
+    },
+    {
+     "word": "spicy",
+     "uzb": "achchiq",
+     "emoji": "🔥",
+     "pronunciation": "[spaysi]",
+     "examples": {
+      "easy": "It’s too spicy!"
+     }
+    },
+    {
+     "word": "water",
+     "uzb": "suv",
+     "emoji": "💧",
+     "pronunciation": "[woote]",
+     "examples": {
+      "easy": "Water, please!"
+     }
+    },
+    {
+     "word": "cake",
+     "uzb": "tort",
+     "emoji": "🍰",
+     "pronunciation": "[keyk]",
+     "examples": {
+      "easy": "I like birthday cake."
+     }
+    },
+    {
+     "word": "sweet",
+     "uzb": "shirin",
+     "emoji": "🍬",
+     "pronunciation": "[swiit]",
+     "examples": {
+      "easy": "The fruit is sweet."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-7",
+   "name": "Lesson 7 - School things",
+   "words": [
+    {
+     "word": "book",
+     "uzb": "kitob",
+     "emoji": "📕",
+     "pronunciation": "[buk]",
+     "examples": {
+      "easy": "Open your book."
+     }
+    },
+    {
+     "word": "pencil",
+     "uzb": "qalam",
+     "emoji": "✏️",
+     "pronunciation": "[pensl]",
+     "examples": {
+      "easy": "It’s a pencil."
+     }
+    },
+    {
+     "word": "pen",
+     "uzb": "ruchka",
+     "emoji": "🖊️",
+     "pronunciation": "[pen]",
+     "examples": {
+      "easy": "This is my pen."
+     }
+    },
+    {
+     "word": "chair",
+     "uzb": "stul",
+     "emoji": "🪑",
+     "pronunciation": "[chea]",
+     "examples": {
+      "easy": "Sit on the chair."
+     }
+    },
+    {
+     "word": "eraser",
+     "uzb": "o‘chirg‘ich",
+     "emoji": "🧽",
+     "pronunciation": "[ireyze]",
+     "examples": {
+      "easy": "I have an eraser."
+     }
+    },
+    {
+     "word": "bag",
+     "uzb": "sumka",
+     "emoji": "🎒",
+     "pronunciation": "[beg]",
+     "examples": {
+      "easy": "It’s my school bag."
+     }
+    },
+    {
+     "word": "ruler",
+     "uzb": "chizg‘ich",
+     "emoji": "📏",
+     "pronunciation": "[ruule]",
+     "examples": {
+      "easy": "My ruler is long."
+     }
+    },
+    {
+     "word": "jam",
+     "uzb": "murabbo",
+     "emoji": "🍯",
+     "pronunciation": "[jem]",
+     "examples": {
+      "easy": "I like jam."
+     }
+    },
+    {
+     "word": "family",
+     "uzb": "oila",
+     "emoji": "👨‍👩‍👧",
+     "pronunciation": "[femili]",
+     "examples": {
+      "easy": "This is my family."
+     }
+    },
+    {
+     "word": "brother",
+     "uzb": "aka yoki uka",
+     "emoji": "👦",
+     "pronunciation": "[brathe]",
+     "examples": {
+      "easy": "This is my brother."
+     }
+    },
+    {
+     "word": "sister",
+     "uzb": "opa yoki singil",
+     "emoji": "👧",
+     "pronunciation": "[siste]",
+     "examples": {
+      "easy": "This is my sister."
+     }
+    },
+    {
+     "word": "desk",
+     "uzb": "parta",
+     "emoji": "🏫",
+     "pronunciation": "[desk]",
+     "examples": {
+      "easy": "This is my desk."
+     }
+    },
+    {
+     "word": "pencil case",
+     "uzb": "qalamdon",
+     "emoji": "✏️",
+     "pronunciation": "[pensil keys]",
+     "examples": {
+      "easy": "It’s my pencil case."
+     }
+    },
+    {
+     "word": "long",
+     "uzb": "uzun",
+     "emoji": "📏",
+     "pronunciation": "[long]",
+     "examples": {
+      "easy": "This ruler is long."
+     }
+    },
+    {
+     "word": "short",
+     "uzb": "kalta",
+     "emoji": "📐",
+     "pronunciation": "[shoort]",
+     "examples": {
+      "easy": "My pencil is short."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-8",
+   "name": "Lesson 8 - In the classroom",
+   "words": [
+    {
+     "word": "classroom",
+     "uzb": "sinf xonasi",
+     "emoji": "🏫",
+     "pronunciation": "[klaasruum]",
+     "examples": {
+      "easy": "This is our classroom."
+     }
+    },
+    {
+     "word": "board",
+     "uzb": "doska",
+     "emoji": "🟩",
+     "pronunciation": "[bood]",
+     "examples": {
+      "easy": "Look at the board."
+     }
+    },
+    {
+     "word": "teacher",
+     "uzb": "o‘qituvchi",
+     "emoji": "🧑‍🏫",
+     "pronunciation": "[tiiche]",
+     "examples": {
+      "easy": "This is my teacher."
+     }
+    },
+    {
+     "word": "pupil",
+     "uzb": "o‘quvchi",
+     "emoji": "🧒",
+     "pronunciation": "[pyuupl]",
+     "examples": {
+      "easy": "I am a pupil."
+     }
+    },
+    {
+     "word": "clock",
+     "uzb": "soat",
+     "emoji": "🕐",
+     "pronunciation": "[klok]",
+     "examples": {
+      "easy": "Point to the clock."
+     }
+    },
+    {
+     "word": "globe",
+     "uzb": "globus",
+     "emoji": "🌍",
+     "pronunciation": "[gloub]",
+     "examples": {
+      "easy": "I see a globe."
+     }
+    },
+    {
+     "word": "flag",
+     "uzb": "bayroq",
+     "emoji": "🚩",
+     "pronunciation": "[fleg]",
+     "examples": {
+      "easy": "The flag is red."
+     }
+    },
+    {
+     "word": "bin",
+     "uzb": "chiqindi qutisi",
+     "emoji": "🗑️",
+     "pronunciation": "[bin]",
+     "examples": {
+      "easy": "Put it in the bin."
+     }
+    },
+    {
+     "word": "friend",
+     "uzb": "do‘st",
+     "emoji": "🤝",
+     "pronunciation": "[frend]",
+     "examples": {
+      "easy": "Ali is my friend."
+     }
+    },
+    {
+     "word": "subject",
+     "uzb": "fan",
+     "emoji": "📚",
+     "pronunciation": "[sabjikt]",
+     "examples": {
+      "easy": "What’s your favourite subject?"
+     }
+    },
+    {
+     "word": "drum",
+     "uzb": "baraban",
+     "emoji": "🥁",
+     "pronunciation": "[dram]",
+     "examples": {
+      "easy": "I can play the drum."
+     }
+    },
+    {
+     "word": "rope",
+     "uzb": "arqon",
+     "emoji": "🪢",
+     "pronunciation": "[roup]",
+     "examples": {
+      "easy": "I see a long rope."
+     }
+    },
+    {
+     "word": "push",
+     "uzb": "itarmoq",
+     "emoji": "👐",
+     "pronunciation": "[push]",
+     "examples": {
+      "easy": "Push the drum!"
+     }
+    },
+    {
+     "word": "pull",
+     "uzb": "tortmoq",
+     "emoji": "🪢",
+     "pronunciation": "[pul]",
+     "examples": {
+      "easy": "Pull the rope!"
+     }
+    },
+    {
+     "word": "berries",
+     "uzb": "rezavor mevalar",
+     "emoji": "🫐",
+     "pronunciation": "[beriz]",
+     "examples": {
+      "easy": "We like berries."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-9",
+   "name": "Lesson 9 - Who's that",
+   "words": [
+    {
+     "word": "children",
+     "uzb": "bolalar",
+     "emoji": "🧒",
+     "pronunciation": "[children]",
+     "examples": {
+      "easy": "I see two children."
+     }
+    },
+    {
+     "word": "ask",
+     "uzb": "so‘ramoq",
+     "emoji": "❓",
+     "pronunciation": "[aask]",
+     "examples": {
+      "easy": "Ask a friend."
+     }
+    },
+    {
+     "word": "answer",
+     "uzb": "javob bermoq",
+     "emoji": "💬",
+     "pronunciation": "[aanse]",
+     "examples": {
+      "easy": "Answer me, please."
+     }
+    },
+    {
+     "word": "glasses",
+     "uzb": "ko‘zoynak",
+     "emoji": "👓",
+     "pronunciation": "[glaasiz]",
+     "examples": {
+      "easy": "I wear glasses."
+     }
+    },
+    {
+     "word": "playground",
+     "uzb": "o‘yin maydoni",
+     "emoji": "🛝",
+     "pronunciation": "[pleygraund]",
+     "examples": {
+      "easy": "Let’s go to the playground."
+     }
+    },
+    {
+     "word": "jump",
+     "uzb": "sakramoq",
+     "emoji": "🦘",
+     "pronunciation": "[jamp]",
+     "examples": {
+      "easy": "I can jump."
+     }
+    },
+    {
+     "word": "kick",
+     "uzb": "tepmoq",
+     "emoji": "⚽",
+     "pronunciation": "[kik]",
+     "examples": {
+      "easy": "Kick the ball."
+     }
+    },
+    {
+     "word": "dog",
+     "uzb": "it",
+     "emoji": "🐶",
+     "pronunciation": "[dog]",
+     "examples": {
+      "easy": "It’s a little dog."
+     }
+    },
+    {
+     "word": "sun",
+     "uzb": "quyosh",
+     "emoji": "☀️",
+     "pronunciation": "[san]",
+     "examples": {
+      "easy": "The sun is yellow."
+     }
+    },
+    {
+     "word": "cup",
+     "uzb": "piyola",
+     "emoji": "☕",
+     "pronunciation": "[kap]",
+     "examples": {
+      "easy": "This is my cup."
+     }
+    },
+    {
+     "word": "music",
+     "uzb": "musiqa",
+     "emoji": "🎧",
+     "pronunciation": "[myuuzik]",
+     "examples": {
+      "easy": "I like music."
+     }
+    },
+    {
+     "word": "man",
+     "uzb": "erkak",
+     "emoji": "👨",
+     "pronunciation": "[men]",
+     "examples": {
+      "easy": "Who is that man?"
+     }
+    },
+    {
+     "word": "woman",
+     "uzb": "ayol",
+     "emoji": "👩",
+     "pronunciation": "[wumen]",
+     "examples": {
+      "easy": "I see a woman."
+     }
+    },
+    {
+     "word": "student",
+     "uzb": "o‘quvchi",
+     "emoji": "🎒",
+     "pronunciation": "[styudent]",
+     "examples": {
+      "easy": "I am a student."
+     }
+    },
+    {
+     "word": "together",
+     "uzb": "birga",
+     "emoji": "👯",
+     "pronunciation": "[tegethe]",
+     "examples": {
+      "easy": "We play together."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-10",
+   "name": "Lesson 10 - How are you",
+   "words": [
+    {
+     "word": "read",
+     "uzb": "o‘qimoq",
+     "emoji": "📖",
+     "pronunciation": "[riid]",
+     "examples": {
+      "easy": "Read the story."
+     }
+    },
+    {
+     "word": "thank you",
+     "uzb": "rahmat",
+     "emoji": "🙏",
+     "pronunciation": "[thenk yuu]",
+     "examples": {
+      "easy": "Thank you, Mum!"
+     }
+    },
+    {
+     "word": "fine",
+     "uzb": "yaxshi",
+     "emoji": "😊",
+     "pronunciation": "[fayn]",
+     "examples": {
+      "easy": "I’m fine, thank you."
+     }
+    },
+    {
+     "word": "well",
+     "uzb": "yaxshi",
+     "emoji": "😊",
+     "pronunciation": "[wel]",
+     "examples": {
+      "easy": "I feel well."
+     }
+    },
+    {
+     "word": "walk",
+     "uzb": "yurmoq",
+     "emoji": "🚶",
+     "pronunciation": "[wook]",
+     "examples": {
+      "easy": "I walk to school."
+     }
+    },
+    {
+     "word": "puppet",
+     "uzb": "qo‘g‘irchoq",
+     "emoji": "🧸",
+     "pronunciation": "[papit]",
+     "examples": {
+      "easy": "It’s a hand puppet."
+     }
+    },
+    {
+     "word": "jug",
+     "uzb": "ko‘za",
+     "emoji": "🏺",
+     "pronunciation": "[jag]",
+     "examples": {
+      "easy": "The jug is empty."
+     }
+    },
+    {
+     "word": "quiz",
+     "uzb": "viktorina",
+     "emoji": "❔",
+     "pronunciation": "[kwiz]",
+     "examples": {
+      "easy": "Let’s do a quiz."
+     }
+    },
+    {
+     "word": "weekend",
+     "uzb": "dam olish kunlari I play at the weekend.",
+     "emoji": "📅",
+     "pronunciation": "[wiikend]"
+    },
+    {
+     "word": "every day",
+     "uzb": "har kuni",
+     "emoji": "⏰",
+     "pronunciation": "[evri dey]",
+     "examples": {
+      "easy": "I read every day."
+     }
+    },
+    {
+     "word": "tea",
+     "uzb": "choy",
+     "emoji": "☕",
+     "pronunciation": "[tii]",
+     "examples": {
+      "easy": "I like tea."
+     }
+    },
+    {
+     "word": "cookies",
+     "uzb": "pechenyelar",
+     "emoji": "🍪",
+     "pronunciation": "[kukiz]",
+     "examples": {
+      "easy": "We have two cookies."
+     }
+    },
+    {
+     "word": "tail",
+     "uzb": "dum",
+     "emoji": "🐿️",
+     "pronunciation": "[teyl]",
+     "examples": {
+      "easy": "Look at its tail."
+     }
+    },
+    {
+     "word": "fire",
+     "uzb": "olov",
+     "emoji": "🔥",
+     "pronunciation": "[faye]",
+     "examples": {
+      "easy": "Stay away from fire."
+     }
+    },
+    {
+     "word": "rabbit",
+     "uzb": "quyon",
+     "emoji": "🐰",
+     "pronunciation": "[rebit]",
+     "examples": {
+      "easy": "The rabbit has a short tail."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-11",
+   "name": "Lesson 11 - The P and B sounds",
+   "words": [
+    {
+     "word": "pizza",
+     "uzb": "pitssa",
+     "emoji": "🍕",
+     "pronunciation": "[piitsa]",
+     "examples": {
+      "easy": "I like pizza."
+     }
+    },
+    {
+     "word": "lunch",
+     "uzb": "tushlik",
+     "emoji": "🍱",
+     "pronunciation": "[lanch]",
+     "examples": {
+      "easy": "It’s time for lunch."
+     }
+    },
+    {
+     "word": "eat",
+     "uzb": "yemoq",
+     "emoji": "🍴",
+     "pronunciation": "[iit]",
+     "examples": {
+      "easy": "Let’s eat!"
+     }
+    },
+    {
+     "word": "spell",
+     "uzb": "harflab aytmoq",
+     "emoji": "🔤",
+     "pronunciation": "[spel]",
+     "examples": {
+      "easy": "Spell your name."
+     }
+    },
+    {
+     "word": "backpack",
+     "uzb": "ryukzak",
+     "emoji": "🎒",
+     "pronunciation": "[bekpek]",
+     "examples": {
+      "easy": "My backpack is blue."
+     }
+    },
+    {
+     "word": "fruit",
+     "uzb": "meva",
+     "emoji": "🍎",
+     "pronunciation": "[fruut]",
+     "examples": {
+      "easy": "I like fruit."
+     }
+    },
+    {
+     "word": "van",
+     "uzb": "furgon",
+     "emoji": "🚐",
+     "pronunciation": "[ven]",
+     "examples": {
+      "easy": "I see a van."
+     }
+    },
+    {
+     "word": "kite",
+     "uzb": "varrak",
+     "emoji": "🪁",
+     "pronunciation": "[kayt]",
+     "examples": {
+      "easy": "My kite is red."
+     }
+    },
+    {
+     "word": "doctor",
+     "uzb": "shifokor",
+     "emoji": "🩺",
+     "pronunciation": "[dokte]",
+     "examples": {
+      "easy": "I want to be a doctor."
+     }
+    },
+    {
+     "word": "mountain",
+     "uzb": "tog‘",
+     "emoji": "⛰️",
+     "pronunciation": "[mauntin]",
+     "examples": {
+      "easy": "Look at the mountain."
+     }
+    },
+    {
+     "word": "ball",
+     "uzb": "to‘p",
+     "emoji": "⚽",
+     "pronunciation": "[bool]",
+     "examples": {
+      "easy": "Pass the ball."
+     }
+    },
+    {
+     "word": "pear",
+     "uzb": "nok",
+     "emoji": "🍐",
+     "pronunciation": "[peyr]",
+     "examples": {
+      "easy": "I like this pear."
+     }
+    },
+    {
+     "word": "banana",
+     "uzb": "banan",
+     "emoji": "🍌",
+     "pronunciation": "[benana]",
+     "examples": {
+      "easy": "This banana is yellow."
+     }
+    },
+    {
+     "word": "bus",
+     "uzb": "avtobus",
+     "emoji": "🚌",
+     "pronunciation": "[bas]",
+     "examples": {
+      "easy": "I see a bus."
+     }
+    },
+    {
+     "word": "bee",
+     "uzb": "asalari",
+     "emoji": "🐝",
+     "pronunciation": "[bii]",
+     "examples": {
+      "easy": "A bee can fly."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-12",
+   "name": "Lesson 12 - The giant pencil",
+   "words": [
+    {
+     "word": "mask",
+     "uzb": "niqob",
+     "emoji": "🎭",
+     "pronunciation": "[maask]",
+     "examples": {
+      "easy": "Put on your mask."
+     }
+    },
+    {
+     "word": "hero",
+     "uzb": "qahramon",
+     "emoji": "🦸",
+     "pronunciation": "[hierou]",
+     "examples": {
+      "easy": "He’s a hero."
+     }
+    },
+    {
+     "word": "stop",
+     "uzb": "to‘xtamoq",
+     "emoji": "🛑",
+     "pronunciation": "[stop]",
+     "examples": {
+      "easy": "Stop, please!"
+     }
+    },
+    {
+     "word": "angry",
+     "uzb": "jahli chiqqan",
+     "emoji": "😠",
+     "pronunciation": "[engri]",
+     "examples": {
+      "easy": "He’s angry."
+     }
+    },
+    {
+     "word": "scared",
+     "uzb": "qo‘rqqan",
+     "emoji": "😨",
+     "pronunciation": "[skead]",
+     "examples": {
+      "easy": "I’m scared."
+     }
+    },
+    {
+     "word": "surprised",
+     "uzb": "hayron qolgan",
+     "emoji": "😮",
+     "pronunciation": "[seprayzd]",
+     "examples": {
+      "easy": "She’s surprised."
+     }
+    },
+    {
+     "word": "zip",
+     "uzb": "fermuar",
+     "emoji": "🤐",
+     "pronunciation": "[zip]",
+     "examples": {
+      "easy": "Close the zip."
+     }
+    },
+    {
+     "word": "zoo",
+     "uzb": "hayvonot bog‘i",
+     "emoji": "🦁",
+     "pronunciation": "[zuu]",
+     "examples": {
+      "easy": "Let’s go to the zoo."
+     }
+    },
+    {
+     "word": "draw",
+     "uzb": "chizmoq",
+     "emoji": "🖍️",
+     "pronunciation": "[droo]",
+     "examples": {
+      "easy": "Draw a monster."
+     }
+    },
+    {
+     "word": "travel",
+     "uzb": "sayohat qilmoq",
+     "emoji": "✈️",
+     "pronunciation": "[trevl]",
+     "examples": {
+      "easy": "I want to travel."
+     }
+    },
+    {
+     "word": "shark",
+     "uzb": "akula",
+     "emoji": "🦈",
+     "pronunciation": "[shaak]",
+     "examples": {
+      "easy": "The shark is big."
+     }
+    },
+    {
+     "word": "pearl",
+     "uzb": "marvarid",
+     "emoji": "⚪",
+     "pronunciation": "[perl]",
+     "examples": {
+      "easy": "I see a pearl."
+     }
+    },
+    {
+     "word": "shell",
+     "uzb": "chig‘anoq",
+     "emoji": "🐚",
+     "pronunciation": "[shel]",
+     "examples": {
+      "easy": "Open the shell."
+     }
+    },
+    {
+     "word": "fin",
+     "uzb": "suzgich",
+     "emoji": "🦈",
+     "pronunciation": "[fin]",
+     "examples": {
+      "easy": "Look at its fin."
+     }
+    },
+    {
+     "word": "goggles",
+     "uzb": "suzish ko‘zoynagi Where are my goggles?",
+     "emoji": "🥽",
+     "pronunciation": "[goglz]"
+    }
+   ]
+  }
+ ]
+}

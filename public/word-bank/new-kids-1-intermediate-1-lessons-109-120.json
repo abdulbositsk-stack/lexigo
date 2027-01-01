@@ -1,0 +1,1518 @@
+{
+ "level": "New Kids 1 · Intermediate 1",
+ "source": "Kids 1 - all materials / Intermediate 1 - Student Book.pdf (New Words pages)",
+ "units": [
+  {
+   "id": "new-kids-1-lesson-109",
+   "name": "Lesson 109 - Sounds and Spelling - I-E",
+   "words": [
+    {
+     "word": "breeze",
+     "uzb": "yengil shamol",
+     "pronunciation": "[briiz]",
+     "examples": {
+      "easy": "a cool breeze"
+     }
+    },
+    {
+     "word": "lamp post",
+     "uzb": "ko‘cha chirog‘i",
+     "pronunciation": "[lamp poust]",
+     "examples": {
+      "easy": "a tall lamp post"
+     }
+    },
+    {
+     "word": "handlebars",
+     "uzb": "velosiped ruli",
+     "pronunciation": "[hendlbaaz]",
+     "examples": {
+      "easy": "hold the handlebars"
+     }
+    },
+    {
+     "word": "treetop",
+     "uzb": "daraxt uchi",
+     "pronunciation": "[triitop]",
+     "examples": {
+      "easy": "a bird on the treetop"
+     }
+    },
+    {
+     "word": "daisy",
+     "uzb": "moychechak",
+     "pronunciation": "[deyzi]",
+     "examples": {
+      "easy": "a white daisy"
+     }
+    },
+    {
+     "word": "streamer",
+     "uzb": "bezak lentasi",
+     "pronunciation": "[striime]",
+     "examples": {
+      "easy": "a long streamer"
+     }
+    },
+    {
+     "word": "hive",
+     "uzb": "ari uyasi",
+     "pronunciation": "[hayv]",
+     "examples": {
+      "easy": "bees in the hive"
+     }
+    },
+    {
+     "word": "pine",
+     "uzb": "qarag‘ay",
+     "pronunciation": "[payn]",
+     "examples": {
+      "easy": "a green pine tree"
+     }
+    },
+    {
+     "word": "twice",
+     "uzb": "ikki marta",
+     "pronunciation": "[tways]",
+     "examples": {
+      "easy": "Say it twice."
+     }
+    },
+    {
+     "word": "mile",
+     "uzb": "mil",
+     "pronunciation": "[mayl]",
+     "examples": {
+      "easy": "walk a mile"
+     }
+    },
+    {
+     "word": "sunshine",
+     "uzb": "quyosh nuri",
+     "pronunciation": "[sanshayn]",
+     "examples": {
+      "easy": "warm sunshine"
+     }
+    },
+    {
+     "word": "pavement",
+     "uzb": "yo‘lak",
+     "pronunciation": "[peyvment]",
+     "examples": {
+      "easy": "walk on the pavement"
+     }
+    },
+    {
+     "word": "temperature",
+     "uzb": "harorat",
+     "pronunciation": "[tempriche]",
+     "examples": {
+      "easy": "a high temperature"
+     }
+    },
+    {
+     "word": "season",
+     "uzb": "fasl",
+     "pronunciation": "[siizn]",
+     "examples": {
+      "easy": "my favourite season"
+     }
+    },
+    {
+     "word": "degrees",
+     "uzb": "daraja",
+     "pronunciation": "[digriiz]",
+     "examples": {
+      "easy": "It is 20 degrees."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-110",
+   "name": "Lesson 110 - Metal Mouth",
+   "words": [
+    {
+     "word": "metal",
+     "uzb": "metall",
+     "pronunciation": "[metl]",
+     "examples": {
+      "easy": "a metal robot"
+     }
+    },
+    {
+     "word": "rude",
+     "uzb": "qo‘pol",
+     "pronunciation": "[ruud]",
+     "examples": {
+      "easy": "Don’t be rude."
+     }
+    },
+    {
+     "word": "unkind",
+     "uzb": "yomon niyatli",
+     "pronunciation": "[ankaynd]",
+     "examples": {
+      "easy": "an unkind word"
+     }
+    },
+    {
+     "word": "forgive",
+     "uzb": "kechirmoq",
+     "pronunciation": "[fegiv]",
+     "examples": {
+      "easy": "forgive your friend"
+     }
+    },
+    {
+     "word": "upset",
+     "uzb": "xafa",
+     "pronunciation": "[apset]",
+     "examples": {
+      "easy": "He is upset."
+     }
+    },
+    {
+     "word": "battery",
+     "uzb": "batareyka",
+     "pronunciation": "[beteri]",
+     "examples": {
+      "easy": "a new battery"
+     }
+    },
+    {
+     "word": "screw",
+     "uzb": "vint",
+     "pronunciation": "[skruu]",
+     "examples": {
+      "easy": "a small screw"
+     }
+    },
+    {
+     "word": "speech bubble",
+     "uzb": "gap pufagi",
+     "pronunciation": "[spiich babl]",
+     "examples": {
+      "easy": "read the speech bubble"
+     }
+    },
+    {
+     "word": "act out",
+     "uzb": "rol o‘ynamoq",
+     "pronunciation": "[ekt aut]",
+     "examples": {
+      "easy": "act out the story"
+     }
+    },
+    {
+     "word": "superpower",
+     "uzb": "superkuch",
+     "pronunciation": "[suupepaue]",
+     "examples": {
+      "easy": "my superpower"
+     }
+    },
+    {
+     "word": "bloom",
+     "uzb": "gullamoq",
+     "pronunciation": "[bluum]",
+     "examples": {
+      "easy": "Flowers bloom."
+     }
+    },
+    {
+     "word": "heat",
+     "uzb": "jazirama",
+     "pronunciation": "[hiit]",
+     "examples": {
+      "easy": "the summer heat"
+     }
+    },
+    {
+     "word": "sunscreen",
+     "uzb": "quyosh kremi",
+     "pronunciation": "[sanskriin]",
+     "examples": {
+      "easy": "put on sunscreen"
+     }
+    },
+    {
+     "word": "sunhat",
+     "uzb": "yozgi shlyapa",
+     "pronunciation": "[sanhet]",
+     "examples": {
+      "easy": "a big sunhat"
+     }
+    },
+    {
+     "word": "sprout",
+     "uzb": "nihol",
+     "pronunciation": "[spraut]",
+     "examples": {
+      "easy": "a green sprout"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-111",
+   "name": "Lesson 111 - At Home",
+   "words": [
+    {
+     "word": "furniture",
+     "uzb": "mebel",
+     "pronunciation": "[foeniche]",
+     "examples": {
+      "easy": "new furniture"
+     }
+    },
+    {
+     "word": "saucer",
+     "uzb": "likopcha",
+     "pronunciation": "[soose]",
+     "examples": {
+      "easy": "a cup and saucer"
+     }
+    },
+    {
+     "word": "staircase",
+     "uzb": "zinapoya",
+     "pronunciation": "[steakeys]",
+     "examples": {
+      "easy": "a long staircase"
+     }
+    },
+    {
+     "word": "dollhouse",
+     "uzb": "qo‘g‘irchoq uyi",
+     "pronunciation": "[dolhaus]",
+     "examples": {
+      "easy": "a pink dollhouse"
+     }
+    },
+    {
+     "word": "bedside table",
+     "uzb": "tungi stolcha",
+     "pronunciation": "[bedsayd teybl]",
+     "examples": {
+      "easy": "a small bedside table"
+     }
+    },
+    {
+     "word": "doorstep",
+     "uzb": "ostona",
+     "pronunciation": "[doostep]",
+     "examples": {
+      "easy": "sit on the doorstep"
+     }
+    },
+    {
+     "word": "winter",
+     "uzb": "qish",
+     "pronunciation": "[winte]",
+     "examples": {
+      "easy": "a cold winter"
+     }
+    },
+    {
+     "word": "chilly",
+     "uzb": "salqin",
+     "pronunciation": "[chili]",
+     "examples": {
+      "easy": "a chilly day"
+     }
+    },
+    {
+     "word": "acorn",
+     "uzb": "eman yong‘og‘i",
+     "pronunciation": "[eykoon]",
+     "examples": {
+      "easy": "a little acorn"
+     }
+    },
+    {
+     "word": "rake",
+     "uzb": "xaskash",
+     "pronunciation": "[reyk]",
+     "examples": {
+      "easy": "rake the leaves"
+     }
+    },
+    {
+     "word": "snowflake",
+     "uzb": "qor uchquni",
+     "pronunciation": "[snoufleyk]",
+     "examples": {
+      "easy": "a white snowflake"
+     }
+    },
+    {
+     "word": "frosty",
+     "uzb": "qirovli",
+     "pronunciation": "[frosti]",
+     "examples": {
+      "easy": "a frosty window"
+     }
+    },
+    {
+     "word": "cosy",
+     "uzb": "shinam",
+     "pronunciation": "[kouzi]",
+     "examples": {
+      "easy": "a cosy room"
+     }
+    },
+    {
+     "word": "heater",
+     "uzb": "isitgich",
+     "pronunciation": "[hiite]",
+     "examples": {
+      "easy": "a warm heater"
+     }
+    },
+    {
+     "word": "bathtub",
+     "uzb": "vanna",
+     "pronunciation": "[baaθtab]",
+     "examples": {
+      "easy": "a white bathtub"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-112",
+   "name": "Lesson 112 - Things in Every Room",
+   "words": [
+    {
+     "word": "toilet paper",
+     "uzb": "hojatxona qog‘ozi",
+     "pronunciation": "[toylet peype]",
+     "examples": {
+      "easy": "a roll of toilet paper"
+     }
+    },
+    {
+     "word": "lampshade",
+     "uzb": "abajur",
+     "pronunciation": "[lampsheyd]",
+     "examples": {
+      "easy": "a yellow lampshade"
+     }
+    },
+    {
+     "word": "banister",
+     "uzb": "zina panjarasi",
+     "pronunciation": "[beniste]",
+     "examples": {
+      "easy": "hold the banister"
+     }
+    },
+    {
+     "word": "fairy lights",
+     "uzb": "chiroqli bezak",
+     "pronunciation": "[feari layts]",
+     "examples": {
+      "easy": "pretty fairy lights"
+     }
+    },
+    {
+     "word": "picture frame",
+     "uzb": "rasm ramkasi",
+     "pronunciation": "[pikche freym]",
+     "examples": {
+      "easy": "a gold picture frame"
+     }
+    },
+    {
+     "word": "coat hook",
+     "uzb": "kiyim ilgich",
+     "pronunciation": "[kout huk]",
+     "examples": {
+      "easy": "a coat hook on the door"
+     }
+    },
+    {
+     "word": "rocking chair",
+     "uzb": "tebranma kursi",
+     "pronunciation": "[roking chea]",
+     "examples": {
+      "easy": "an old rocking chair"
+     }
+    },
+    {
+     "word": "wall clock",
+     "uzb": "devor soati",
+     "pronunciation": "[wool klok]",
+     "examples": {
+      "easy": "a round wall clock"
+     }
+    },
+    {
+     "word": "bath mat",
+     "uzb": "vanna gilamchasi",
+     "pronunciation": "[baaθ met]",
+     "examples": {
+      "easy": "a soft bath mat"
+     }
+    },
+    {
+     "word": "soap dish",
+     "uzb": "sovundon",
+     "pronunciation": "[soup dish]",
+     "examples": {
+      "easy": "a blue soap dish"
+     }
+    },
+    {
+     "word": "cloudy",
+     "uzb": "bulutli",
+     "pronunciation": "[klaudi]",
+     "examples": {
+      "easy": "It’s cloudy."
+     }
+    },
+    {
+     "word": "clear sky",
+     "uzb": "musaffo osmon",
+     "pronunciation": "[klie skay]",
+     "examples": {
+      "easy": "a blue, clear sky"
+     }
+    },
+    {
+     "word": "dull",
+     "uzb": "xira",
+     "pronunciation": "[dal]",
+     "examples": {
+      "easy": "a dull day"
+     }
+    },
+    {
+     "word": "shady",
+     "uzb": "soyali",
+     "pronunciation": "[sheydi]",
+     "examples": {
+      "easy": "a shady place"
+     }
+    },
+    {
+     "word": "suntan",
+     "uzb": "quyoshda qorayish",
+     "pronunciation": "[santen]",
+     "examples": {
+      "easy": "a brown suntan"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-113",
+   "name": "Lesson 113 - Is It Mine or Yours?",
+   "words": [
+    {
+     "word": "mine",
+     "uzb": "meniki",
+     "pronunciation": "[mayn]",
+     "examples": {
+      "easy": "It’s mine!"
+     }
+    },
+    {
+     "word": "yours",
+     "uzb": "sizniki, seniki",
+     "pronunciation": "[yooz]",
+     "examples": {
+      "easy": "Is it yours?"
+     }
+    },
+    {
+     "word": "clothes peg",
+     "uzb": "kir qisqichi",
+     "pronunciation": "[klouz peg]",
+     "examples": {
+      "easy": "a wooden clothes peg"
+     }
+    },
+    {
+     "word": "dryer",
+     "uzb": "quritgich",
+     "pronunciation": "[draye]",
+     "examples": {
+      "easy": "a clothes dryer"
+     }
+    },
+    {
+     "word": "drying rack",
+     "uzb": "kir yoyish moslamasi",
+     "pronunciation": "[draying rek]",
+     "examples": {
+      "easy": "a tall drying rack"
+     }
+    },
+    {
+     "word": "fruit bowl",
+     "uzb": "meva idishi",
+     "pronunciation": "[fruut boul]",
+     "examples": {
+      "easy": "a big fruit bowl"
+     }
+    },
+    {
+     "word": "coffee table",
+     "uzb": "past stolcha",
+     "pronunciation": "[kofi teybl]",
+     "examples": {
+      "easy": "a low coffee table"
+     }
+    },
+    {
+     "word": "clothesline",
+     "uzb": "kir arqoni",
+     "pronunciation": "[klouzlayn]",
+     "examples": {
+      "easy": "a long clothesline"
+     }
+    },
+    {
+     "word": "washing powder",
+     "uzb": "kir kukuni",
+     "pronunciation": "[woshing paude]",
+     "examples": {
+      "easy": "a box of washing powder"
+     }
+    },
+    {
+     "word": "snowy",
+     "uzb": "qorli",
+     "pronunciation": "[snoui]",
+     "examples": {
+      "easy": "a snowy day"
+     }
+    },
+    {
+     "word": "snowman",
+     "uzb": "qor odam",
+     "pronunciation": "[snoumen]",
+     "examples": {
+      "easy": "make a snowman"
+     }
+    },
+    {
+     "word": "snowball",
+     "uzb": "qor to‘pi",
+     "pronunciation": "[snoubool]",
+     "examples": {
+      "easy": "throw a snowball"
+     }
+    },
+    {
+     "word": "wellies",
+     "uzb": "rezina etik",
+     "pronunciation": "[weliz]",
+     "examples": {
+      "easy": "red wellies"
+     }
+    },
+    {
+     "word": "drizzle",
+     "uzb": "mayda yomg‘ir",
+     "pronunciation": "[drizl]",
+     "examples": {
+      "easy": "a light drizzle"
+     }
+    },
+    {
+     "word": "waterproof",
+     "uzb": "suv o‘tkazmaydigan",
+     "pronunciation": "[wooteprouf]",
+     "examples": {
+      "easy": "a waterproof jacket"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-114",
+   "name": "Lesson 114 - Whose Shoes Are These?",
+   "words": [
+    {
+     "word": "hers",
+     "uzb": "uniki (qiz)",
+     "pronunciation": "[hoez]",
+     "examples": {
+      "easy": "The bag is hers."
+     }
+    },
+    {
+     "word": "his",
+     "uzb": "uniki (o‘g‘il)",
+     "pronunciation": "[hiz]",
+     "examples": {
+      "easy": "The kite is his."
+     }
+    },
+    {
+     "word": "ours",
+     "uzb": "bizniki",
+     "pronunciation": "[auez]",
+     "examples": {
+      "easy": "The house is ours."
+     }
+    },
+    {
+     "word": "theirs",
+     "uzb": "ularniki",
+     "pronunciation": "[ðeaz]",
+     "examples": {
+      "easy": "The car is theirs."
+     }
+    },
+    {
+     "word": "muddy",
+     "uzb": "loy bosgan",
+     "pronunciation": "[madi]",
+     "examples": {
+      "easy": "muddy shoes"
+     }
+    },
+    {
+     "word": "slippers",
+     "uzb": "shippak",
+     "pronunciation": "[slipez]",
+     "examples": {
+      "easy": "warm slippers"
+     }
+    },
+    {
+     "word": "flip-flops",
+     "uzb": "yozgi shippak",
+     "pronunciation": "[flip flops]",
+     "examples": {
+      "easy": "summer flip-flops"
+     }
+    },
+    {
+     "word": "shoebox",
+     "uzb": "tufli qutisi",
+     "pronunciation": "[shuuboks]",
+     "examples": {
+      "easy": "an empty shoebox"
+     }
+    },
+    {
+     "word": "shoe polish",
+     "uzb": "tufli moyi",
+     "pronunciation": "[shuu polish]",
+     "examples": {
+      "easy": "black shoe polish"
+     }
+    },
+    {
+     "word": "karaoke",
+     "uzb": "karaoke",
+     "pronunciation": "[kerioki]",
+     "examples": {
+      "easy": "sing karaoke"
+     }
+    },
+    {
+     "word": "stormy",
+     "uzb": "bo‘ronli",
+     "pronunciation": "[stoomi]",
+     "examples": {
+      "easy": "a stormy night"
+     }
+    },
+    {
+     "word": "gale",
+     "uzb": "kuchli shamol",
+     "pronunciation": "[geyl]",
+     "examples": {
+      "easy": "a strong gale"
+     }
+    },
+    {
+     "word": "hail",
+     "uzb": "do‘l",
+     "pronunciation": "[heyl]",
+     "examples": {
+      "easy": "rain and hail"
+     }
+    },
+    {
+     "word": "blow away",
+     "uzb": "uchirib ketmoq",
+     "pronunciation": "[blou ewey]",
+     "examples": {
+      "easy": "Hats blow away."
+     }
+    },
+    {
+     "word": "thunderstorm",
+     "uzb": "momaqaldiroq",
+     "pronunciation": "[θandestoom]",
+     "examples": {
+      "easy": "a loud thunderstorm"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-115",
+   "name": "Lesson 115 - Sounds and Spelling - -SE",
+   "words": [
+    {
+     "word": "those",
+     "uzb": "anavilar",
+     "pronunciation": "[ðouz]",
+     "examples": {
+      "easy": "Those are ears."
+     }
+    },
+    {
+     "word": "these",
+     "uzb": "bular",
+     "pronunciation": "[ðiiz]",
+     "examples": {
+      "easy": "These are eyes."
+     }
+    },
+    {
+     "word": "close",
+     "uzb": "yopmoq",
+     "pronunciation": "[klouz]",
+     "examples": {
+      "easy": "close the door"
+     }
+    },
+    {
+     "word": "pause",
+     "uzb": "to‘xtab turmoq",
+     "pronunciation": "[pooz]",
+     "examples": {
+      "easy": "pause the video"
+     }
+    },
+    {
+     "word": "nostril",
+     "uzb": "burun teshigi",
+     "pronunciation": "[nostril]",
+     "examples": {
+      "easy": "two nostrils"
+     }
+    },
+    {
+     "word": "jaw",
+     "uzb": "jag‘",
+     "pronunciation": "[joo]",
+     "examples": {
+      "easy": "open your jaw"
+     }
+    },
+    {
+     "word": "dimple",
+     "uzb": "yuz kulgichi",
+     "pronunciation": "[dimpl]",
+     "examples": {
+      "easy": "a cute dimple"
+     }
+    },
+    {
+     "word": "boiling",
+     "uzb": "juda issiq",
+     "pronunciation": "[boyling]",
+     "examples": {
+      "easy": "It’s boiling today!"
+     }
+    },
+    {
+     "word": "freezing",
+     "uzb": "juda sovuq",
+     "pronunciation": "[friizing]",
+     "examples": {
+      "easy": "It’s freezing today!"
+     }
+    },
+    {
+     "word": "shiver",
+     "uzb": "qaltiramoq",
+     "pronunciation": "[shive]",
+     "examples": {
+      "easy": "shiver in the cold"
+     }
+    },
+    {
+     "word": "sweat",
+     "uzb": "terlamoq",
+     "pronunciation": "[swet]",
+     "examples": {
+      "easy": "sweat in the heat"
+     }
+    },
+    {
+     "word": "melt",
+     "uzb": "erimoq",
+     "pronunciation": "[melt]",
+     "examples": {
+      "easy": "Ice can melt."
+     }
+    },
+    {
+     "word": "fan",
+     "uzb": "ventilyator",
+     "pronunciation": "[fen]",
+     "examples": {
+      "easy": "a cool fan"
+     }
+    },
+    {
+     "word": "ice cube",
+     "uzb": "muz bo‘lagi",
+     "pronunciation": "[ays kyuub]",
+     "examples": {
+      "easy": "a cold ice cube"
+     }
+    },
+    {
+     "word": "icicle",
+     "uzb": "sumalak muz",
+     "pronunciation": "[aysikl]",
+     "examples": {
+      "easy": "a long icicle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-116",
+   "name": "Lesson 116 - Story - Hide and Seek",
+   "words": [
+    {
+     "word": "hide and seek",
+     "uzb": "bekinmachoq",
+     "pronunciation": "[hayd en siik]",
+     "examples": {
+      "easy": "play hide and seek"
+     }
+    },
+    {
+     "word": "well done",
+     "uzb": "barakalla",
+     "pronunciation": "[wel dan]",
+     "examples": {
+      "easy": "Well done, Marie!"
+     }
+    },
+    {
+     "word": "rocking horse",
+     "uzb": "tebranma ot",
+     "pronunciation": "[roking hoos]",
+     "examples": {
+      "easy": "a toy rocking horse"
+     }
+    },
+    {
+     "word": "come out",
+     "uzb": "chiqmoq",
+     "pronunciation": "[kam aut]",
+     "examples": {
+      "easy": "Come out now!"
+     }
+    },
+    {
+     "word": "seeker",
+     "uzb": "qidiruvchi",
+     "pronunciation": "[siike]",
+     "examples": {
+      "easy": "I’m the seeker."
+     }
+    },
+    {
+     "word": "hiding place",
+     "uzb": "yashirin joy",
+     "pronunciation": "[hayding pleys]",
+     "examples": {
+      "easy": "a good hiding place"
+     }
+    },
+    {
+     "word": "found",
+     "uzb": "topdi",
+     "pronunciation": "[faund]",
+     "examples": {
+      "easy": "I found you!"
+     }
+    },
+    {
+     "word": "winter coat",
+     "uzb": "qishki palto",
+     "pronunciation": "[winte kout]",
+     "examples": {
+      "easy": "a long winter coat"
+     }
+    },
+    {
+     "word": "woolly hat",
+     "uzb": "jun shapka",
+     "pronunciation": "[wuli het]",
+     "examples": {
+      "easy": "a warm woolly hat"
+     }
+    },
+    {
+     "word": "earmuffs",
+     "uzb": "quloqchin",
+     "pronunciation": "[iemafs]",
+     "examples": {
+      "easy": "pink earmuffs"
+     }
+    },
+    {
+     "word": "snow boots",
+     "uzb": "qishki etik",
+     "pronunciation": "[snou buuts]",
+     "examples": {
+      "easy": "big snow boots"
+     }
+    },
+    {
+     "word": "cheerful",
+     "uzb": "quvnoq",
+     "pronunciation": "[chieful]",
+     "examples": {
+      "easy": "a cheerful girl"
+     }
+    },
+    {
+     "word": "gloomy",
+     "uzb": "ma’yus",
+     "pronunciation": "[gluumi]",
+     "examples": {
+      "easy": "a gloomy day"
+     }
+    },
+    {
+     "word": "thermos",
+     "uzb": "termos",
+     "pronunciation": "[θoemos]",
+     "examples": {
+      "easy": "a thermos of tea"
+     }
+    },
+    {
+     "word": "cough sweet",
+     "uzb": "yo‘tal konfeti",
+     "pronunciation": "[kof swiit]",
+     "examples": {
+      "easy": "a lemon cough sweet"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-117",
+   "name": "Lesson 117 - Marie’s Art - Origami",
+   "words": [
+    {
+     "word": "origami",
+     "uzb": "origami",
+     "pronunciation": "[origaami]",
+     "examples": {
+      "easy": "make an origami"
+     }
+    },
+    {
+     "word": "crane",
+     "uzb": "turna",
+     "pronunciation": "[kreyn]",
+     "examples": {
+      "easy": "a paper crane"
+     }
+    },
+    {
+     "word": "cube",
+     "uzb": "kub",
+     "pronunciation": "[kyuub]",
+     "examples": {
+      "easy": "a green cube"
+     }
+    },
+    {
+     "word": "paper plane",
+     "uzb": "qog‘oz samolyot",
+     "pronunciation": "[peype pleyn]",
+     "examples": {
+      "easy": "fly a paper plane"
+     }
+    },
+    {
+     "word": "paper boat",
+     "uzb": "qog‘oz qayiq",
+     "pronunciation": "[peype bout]",
+     "examples": {
+      "easy": "a red paper boat"
+     }
+    },
+    {
+     "word": "world",
+     "uzb": "dunyo",
+     "pronunciation": "[woeld]",
+     "examples": {
+      "easy": "around the world"
+     }
+    },
+    {
+     "word": "world record",
+     "uzb": "jahon rekordi",
+     "pronunciation": "[woeld rekood]",
+     "examples": {
+      "easy": "a new world record"
+     }
+    },
+    {
+     "word": "crease",
+     "uzb": "buklam",
+     "pronunciation": "[kriis]",
+     "examples": {
+      "easy": "a straight crease"
+     }
+    },
+    {
+     "word": "corner fold",
+     "uzb": "burchak buklami",
+     "pronunciation": "[koone fould]",
+     "examples": {
+      "easy": "make a corner fold"
+     }
+    },
+    {
+     "word": "Japan",
+     "uzb": "Yaponiya",
+     "pronunciation": "[jepen]",
+     "examples": {
+      "easy": "Hiro is from Japan."
+     }
+    },
+    {
+     "word": "sledge",
+     "uzb": "chana",
+     "pronunciation": "[slej]",
+     "examples": {
+      "easy": "a fast sledge"
+     }
+    },
+    {
+     "word": "snowball fight",
+     "uzb": "qorbo‘ron",
+     "pronunciation": "[snoubool fayt]",
+     "examples": {
+      "easy": "a big snowball fight"
+     }
+    },
+    {
+     "word": "ice skate",
+     "uzb": "konkida uchmoq",
+     "pronunciation": "[ays skeyt]",
+     "examples": {
+      "easy": "ice skate in winter"
+     }
+    },
+    {
+     "word": "sandcastle",
+     "uzb": "qum qal’a",
+     "pronunciation": "[sendkaasl]",
+     "examples": {
+      "easy": "build a sandcastle"
+     }
+    },
+    {
+     "word": "sunbathe",
+     "uzb": "quyoshda toblanmoq",
+     "pronunciation": "[sanbeyð]",
+     "examples": {
+      "easy": "sunbathe on the beach"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-118",
+   "name": "Lesson 118 - Reuse and Recycle",
+   "words": [
+    {
+     "word": "reuse",
+     "uzb": "qayta ishlatmoq",
+     "pronunciation": "[riiyuuz]",
+     "examples": {
+      "easy": "reuse a bottle"
+     }
+    },
+    {
+     "word": "plastic",
+     "uzb": "plastik",
+     "pronunciation": "[plastik]",
+     "examples": {
+      "easy": "a plastic cup"
+     }
+    },
+    {
+     "word": "plastic bag",
+     "uzb": "selofan paket",
+     "pronunciation": "[plastik beg]",
+     "examples": {
+      "easy": "an old plastic bag"
+     }
+    },
+    {
+     "word": "plastic bottle",
+     "uzb": "plastik idish",
+     "pronunciation": "[plastik botl]",
+     "examples": {
+      "easy": "an empty plastic bottle"
+     }
+    },
+    {
+     "word": "made from",
+     "uzb": "...dan yasalgan",
+     "pronunciation": "[meyd from]",
+     "examples": {
+      "easy": "It’s made from paper."
+     }
+    },
+    {
+     "word": "recycling bin",
+     "uzb": "qayta ishlash qutisi",
+     "pronunciation": "[riisaykling bin]",
+     "examples": {
+      "easy": "a green recycling bin"
+     }
+    },
+    {
+     "word": "tin can",
+     "uzb": "tunuka banka",
+     "pronunciation": "[tin ken]",
+     "examples": {
+      "easy": "an old tin can"
+     }
+    },
+    {
+     "word": "glass jar",
+     "uzb": "shisha banka",
+     "pronunciation": "[glaas jaa]",
+     "examples": {
+      "easy": "a clean glass jar"
+     }
+    },
+    {
+     "word": "bottle top",
+     "uzb": "shisha qopqog‘i",
+     "pronunciation": "[botl top]",
+     "examples": {
+      "easy": "a red bottle top"
+     }
+    },
+    {
+     "word": "sock puppet",
+     "uzb": "paypoq qo‘g‘irchoq",
+     "pronunciation": "[sok papit]",
+     "examples": {
+      "easy": "a funny sock puppet"
+     }
+    },
+    {
+     "word": "pollution",
+     "uzb": "ifloslanish",
+     "pronunciation": "[peluushn]",
+     "examples": {
+      "easy": "stop pollution"
+     }
+    },
+    {
+     "word": "energy",
+     "uzb": "energiya",
+     "pronunciation": "[eneji]",
+     "examples": {
+      "easy": "save energy"
+     }
+    },
+    {
+     "word": "solar panel",
+     "uzb": "quyosh paneli",
+     "pronunciation": "[soule penl]",
+     "examples": {
+      "easy": "a big solar panel"
+     }
+    },
+    {
+     "word": "wind turbine",
+     "uzb": "shamol turbinasi",
+     "pronunciation": "[wind toebayn]",
+     "examples": {
+      "easy": "a tall wind turbine"
+     }
+    },
+    {
+     "word": "least",
+     "uzb": "eng kam",
+     "pronunciation": "[liist]",
+     "examples": {
+      "easy": "my least favourite"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-119",
+   "name": "Lesson 119 - Review - Units 1–4",
+   "words": [
+    {
+     "word": "telephone",
+     "uzb": "telefon",
+     "pronunciation": "[telifoun]",
+     "examples": {
+      "easy": "an old telephone"
+     }
+    },
+    {
+     "word": "footstool",
+     "uzb": "oyoq kursisi",
+     "pronunciation": "[futstuul]",
+     "examples": {
+      "easy": "a soft footstool"
+     }
+    },
+    {
+     "word": "armrest",
+     "uzb": "qo‘l tirgak",
+     "pronunciation": "[aamrest]",
+     "examples": {
+      "easy": "a wide armrest"
+     }
+    },
+    {
+     "word": "firewood",
+     "uzb": "o‘tin",
+     "pronunciation": "[fayewud]",
+     "examples": {
+      "easy": "dry firewood"
+     }
+    },
+    {
+     "word": "odd one out",
+     "uzb": "ortiqchasi",
+     "pronunciation": "[od wan aut]",
+     "examples": {
+      "easy": "find the odd one out"
+     }
+    },
+    {
+     "word": "fog",
+     "uzb": "tuman",
+     "pronunciation": "[fog]",
+     "examples": {
+      "easy": "thick fog"
+     }
+    },
+    {
+     "word": "foggy",
+     "uzb": "tumanli",
+     "pronunciation": "[fogi]",
+     "examples": {
+      "easy": "a foggy morning"
+     }
+    },
+    {
+     "word": "mist",
+     "uzb": "yengil tuman",
+     "pronunciation": "[mist]",
+     "examples": {
+      "easy": "a light mist"
+     }
+    },
+    {
+     "word": "humid",
+     "uzb": "nam",
+     "pronunciation": "[hyuumid]",
+     "examples": {
+      "easy": "hot and humid"
+     }
+    },
+    {
+     "word": "climate",
+     "uzb": "iqlim",
+     "pronunciation": "[klaymit]",
+     "examples": {
+      "easy": "a dry climate"
+     }
+    },
+    {
+     "word": "peak",
+     "uzb": "cho‘qqi",
+     "pronunciation": "[piik]",
+     "examples": {
+      "easy": "a high peak"
+     }
+    },
+    {
+     "word": "skyline",
+     "uzb": "shahar manzarasi",
+     "pronunciation": "[skaylayn]",
+     "examples": {
+      "easy": "the city skyline"
+     }
+    },
+    {
+     "word": "ski",
+     "uzb": "chang‘i uchmoq",
+     "pronunciation": "[skii]",
+     "examples": {
+      "easy": "ski in the mountains"
+     }
+    },
+    {
+     "word": "snow-capped",
+     "uzb": "cho‘qqisi qorli",
+     "pronunciation": "[snou kept]",
+     "examples": {
+      "easy": "a snow-capped mountain"
+     }
+    },
+    {
+     "word": "sunrise",
+     "uzb": "quyosh chiqishi",
+     "pronunciation": "[sanrayz]",
+     "examples": {
+      "easy": "a red sunrise"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-120",
+   "name": "Lesson 120 - Review Game - Units 1–4",
+   "words": [
+    {
+     "word": "washbasin",
+     "uzb": "qo‘l yuvgich",
+     "pronunciation": "[woshbeysn]",
+     "examples": {
+      "easy": "a clean washbasin"
+     }
+    },
+    {
+     "word": "quilt",
+     "uzb": "qaviqli ko‘rpa",
+     "pronunciation": "[kwilt]",
+     "examples": {
+      "easy": "a warm quilt"
+     }
+    },
+    {
+     "word": "headboard",
+     "uzb": "karavot boshi",
+     "pronunciation": "[hedbood]",
+     "examples": {
+      "easy": "a wooden headboard"
+     }
+    },
+    {
+     "word": "tomorrow",
+     "uzb": "ertaga",
+     "pronunciation": "[temorou]",
+     "examples": {
+      "easy": "See you tomorrow!"
+     }
+    },
+    {
+     "word": "forecast",
+     "uzb": "ob-havo ma’lumoti",
+     "pronunciation": "[fookaast]",
+     "examples": {
+      "easy": "the weather forecast"
+     }
+    },
+    {
+     "word": "weather map",
+     "uzb": "ob-havo xaritasi",
+     "pronunciation": "[weðe mep]",
+     "examples": {
+      "easy": "a big weather map"
+     }
+    },
+    {
+     "word": "rainbow",
+     "uzb": "kamalak",
+     "pronunciation": "[reynbou]",
+     "examples": {
+      "easy": "a beautiful rainbow"
+     }
+    },
+    {
+     "word": "mild",
+     "uzb": "mo‘tadil",
+     "pronunciation": "[mayld]",
+     "examples": {
+      "easy": "a mild day"
+     }
+    },
+    {
+     "word": "pleasant",
+     "uzb": "yoqimli",
+     "pronunciation": "[pleznt]",
+     "examples": {
+      "easy": "a pleasant evening"
+     }
+    },
+    {
+     "word": "my turn",
+     "uzb": "mening navbatim",
+     "pronunciation": "[may toen]",
+     "examples": {
+      "easy": "It’s my turn!"
+     }
+    },
+    {
+     "word": "miss a turn",
+     "uzb": "navbat o‘tkazmoq",
+     "pronunciation": "[mis e toen]",
+     "examples": {
+      "easy": "I miss a turn."
+     }
+    },
+    {
+     "word": "go back",
+     "uzb": "orqaga qaytmoq",
+     "pronunciation": "[gou bek]",
+     "examples": {
+      "easy": "go back two squares"
+     }
+    },
+    {
+     "word": "move on",
+     "uzb": "oldinga yurmoq",
+     "pronunciation": "[muuv on]",
+     "examples": {
+      "easy": "move on three squares"
+     }
+    },
+    {
+     "word": "umbrella stand",
+     "uzb": "soyabon idishi",
+     "pronunciation": "[ambrele stend]",
+     "examples": {
+      "easy": "an old umbrella stand"
+     }
+    },
+    {
+     "word": "barometer",
+     "uzb": "barometr",
+     "pronunciation": "[beromite]",
+     "examples": {
+      "easy": "look at the barometer"
+     }
+    }
+   ]
+  }
+ ]
+}

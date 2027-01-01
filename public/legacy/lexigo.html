@@ -8680,7 +8680,7 @@ function findClassUnitForBank(cls, b) {
   if (!cls || !cls.groupTypeId) return null;
   const name = bankUnitDisplayName(b).toLowerCase();
   return units.find(u => u.groupTypeId === cls.groupTypeId
-    && (u.bankUnitId === b.id || String(u.name).toLowerCase() === name || String(u.name).toLowerCase() === String(b.name).toLowerCase())) || null;
+    && (u.bankUnitId === b.id || (!u.bankUnitId && (String(u.name).toLowerCase() === name || String(u.name).toLowerCase() === String(b.name).toLowerCase())))) || null;
 }
 
 function addBankUnitToClass(bankId) {
@@ -12001,6 +12001,21 @@ const WORD_BANK_FILES = [
   { id: 'kids-1-109-144', category: 'kids-1', label: 'Kids 1', path: '/word-bank/kids-1-lessons-109-144.json' },
   { id: 'kids-1-145-180', category: 'kids-1', label: 'Kids 1', path: '/word-bank/kids-1-lessons-145-180.json' },
   { id: 'kids-2-1-192', category: 'kids-2', label: 'Kids 2', path: '/word-bank/kids-2-lessons-1-192.json' },
+  { id: 'new-kids-1-beginner-1', category: 'new-kids-1-beginner-1', label: 'New Kids 1', path: '/word-bank/new-kids-1-beginner-1-lessons-1-12.json' },
+  { id: 'new-kids-1-beginner-2', category: 'new-kids-1-beginner-2', label: 'New Kids 1', path: '/word-bank/new-kids-1-beginner-2-lessons-13-24.json' },
+  { id: 'new-kids-1-beginner-3', category: 'new-kids-1-beginner-3', label: 'New Kids 1', path: '/word-bank/new-kids-1-beginner-3-lessons-25-36.json' },
+  { id: 'new-kids-1-elementary-1', category: 'new-kids-1-elementary-1', label: 'New Kids 1', path: '/word-bank/new-kids-1-elementary-1-lessons-37-48.json' },
+  { id: 'new-kids-1-elementary-2', category: 'new-kids-1-elementary-2', label: 'New Kids 1', path: '/word-bank/new-kids-1-elementary-2-lessons-49-60.json' },
+  { id: 'new-kids-1-elementary-3', category: 'new-kids-1-elementary-3', label: 'New Kids 1', path: '/word-bank/new-kids-1-elementary-3-lessons-61-72.json' },
+  { id: 'new-kids-1-pre-intermediate-1', category: 'new-kids-1-pre-intermediate-1', label: 'New Kids 1', path: '/word-bank/new-kids-1-pre-intermediate-1-lessons-73-84.json' },
+  { id: 'new-kids-1-pre-intermediate-2', category: 'new-kids-1-pre-intermediate-2', label: 'New Kids 1', path: '/word-bank/new-kids-1-pre-intermediate-2-lessons-85-96.json' },
+  { id: 'new-kids-1-pre-intermediate-3', category: 'new-kids-1-pre-intermediate-3', label: 'New Kids 1', path: '/word-bank/new-kids-1-pre-intermediate-3-lessons-97-108.json' },
+  { id: 'new-kids-1-intermediate-1', category: 'new-kids-1-intermediate-1', label: 'New Kids 1', path: '/word-bank/new-kids-1-intermediate-1-lessons-109-120.json' },
+  { id: 'new-kids-1-intermediate-2', category: 'new-kids-1-intermediate-2', label: 'New Kids 1', path: '/word-bank/new-kids-1-intermediate-2-lessons-121-132.json' },
+  { id: 'new-kids-1-intermediate-3', category: 'new-kids-1-intermediate-3', label: 'New Kids 1', path: '/word-bank/new-kids-1-intermediate-3-lessons-133-144.json' },
+  { id: 'new-kids-1-advanced-1', category: 'new-kids-1-advanced-1', label: 'New Kids 1', path: '/word-bank/new-kids-1-advanced-1-lessons-145-156.json' },
+  { id: 'new-kids-1-advanced-2', category: 'new-kids-1-advanced-2', label: 'New Kids 1', path: '/word-bank/new-kids-1-advanced-2-lessons-157-168.json' },
+  { id: 'new-kids-1-advanced-3', category: 'new-kids-1-advanced-3', label: 'New Kids 1', path: '/word-bank/new-kids-1-advanced-3-lessons-169-180.json' },
   { id: 'adult-mt-starter-1-8', category: 'adult-mt-starter', label: 'Adult MT · Starter', path: '/word-bank/adult-mt-starter-lessons-1-8.json' },
   { id: 'adult-mt-beginner-9-24', category: 'adult-mt-beginner', label: 'Adult MT · Beginner', path: '/word-bank/adult-mt-beginner-lessons-9-24.json' },
   { id: 'adult-mt-elementary-25-40', category: 'adult-mt-elementary', label: 'Adult MT · Elementary', path: '/word-bank/adult-mt-elementary-lessons-25-40.json' },
@@ -12016,6 +12031,22 @@ const WORD_BANK_FILES = [
 ];
 const WORD_BANK_CATEGORIES = [
   { id: 'kids-1', mode: 'kids', label: 'Kids 1', emoji: '🧒', detail: 'Lessons 1–180' },
+  { id: 'new-kids-1', mode: 'kids', label: 'New Kids 1', emoji: '🆕', detail: 'Lessons 1–180' },
+  { id: 'new-kids-1-beginner-1', parent: 'new-kids-1', mode: 'kids', label: 'Beginner 1', emoji: '🌱', detail: 'Lessons 1–12' },
+  { id: 'new-kids-1-beginner-2', parent: 'new-kids-1', mode: 'kids', label: 'Beginner 2', emoji: '🌱', detail: 'Lessons 13–24' },
+  { id: 'new-kids-1-beginner-3', parent: 'new-kids-1', mode: 'kids', label: 'Beginner 3', emoji: '🌱', detail: 'Lessons 25–36' },
+  { id: 'new-kids-1-elementary-1', parent: 'new-kids-1', mode: 'kids', label: 'Elementary 1', emoji: '📗', detail: 'Lessons 37–48' },
+  { id: 'new-kids-1-elementary-2', parent: 'new-kids-1', mode: 'kids', label: 'Elementary 2', emoji: '📗', detail: 'Lessons 49–60' },
+  { id: 'new-kids-1-elementary-3', parent: 'new-kids-1', mode: 'kids', label: 'Elementary 3', emoji: '📗', detail: 'Lessons 61–72' },
+  { id: 'new-kids-1-pre-intermediate-1', parent: 'new-kids-1', mode: 'kids', label: 'Pre-Intermediate 1', emoji: '📙', detail: 'Lessons 73–84' },
+  { id: 'new-kids-1-pre-intermediate-2', parent: 'new-kids-1', mode: 'kids', label: 'Pre-Intermediate 2', emoji: '📙', detail: 'Lessons 85–96' },
+  { id: 'new-kids-1-pre-intermediate-3', parent: 'new-kids-1', mode: 'kids', label: 'Pre-Intermediate 3', emoji: '📙', detail: 'Lessons 97–108' },
+  { id: 'new-kids-1-intermediate-1', parent: 'new-kids-1', mode: 'kids', label: 'Intermediate 1', emoji: '📕', detail: 'Lessons 109–120' },
+  { id: 'new-kids-1-intermediate-2', parent: 'new-kids-1', mode: 'kids', label: 'Intermediate 2', emoji: '📕', detail: 'Lessons 121–132' },
+  { id: 'new-kids-1-intermediate-3', parent: 'new-kids-1', mode: 'kids', label: 'Intermediate 3', emoji: '📕', detail: 'Lessons 133–144' },
+  { id: 'new-kids-1-advanced-1', parent: 'new-kids-1', mode: 'kids', label: 'Advanced 1', emoji: '🎓', detail: 'Lessons 145–156' },
+  { id: 'new-kids-1-advanced-2', parent: 'new-kids-1', mode: 'kids', label: 'Advanced 2', emoji: '🎓', detail: 'Lessons 157–168' },
+  { id: 'new-kids-1-advanced-3', parent: 'new-kids-1', mode: 'kids', label: 'Advanced 3', emoji: '🎓', detail: 'Lessons 169–180' },
   { id: 'kids-2', mode: 'kids', label: 'Kids 2', emoji: '🧑', detail: 'Lessons 1–192' },
   { id: 'adult-mt', mode: 'adult', label: 'Adult MT', emoji: '📘', detail: 'Main Lesson vocabulary' },
   { id: 'adult-vt', mode: 'adult', label: 'Adult VT', emoji: '🎬', detail: 'Video Lesson vocabulary' },
@@ -12063,7 +12094,7 @@ function renderWordBankCategories(parentId) {
   if (grid) { grid.style.display = 'none'; grid.innerHTML = ''; }
   if (preview) preview.innerHTML = '';
   if (breadcrumb) breadcrumb.innerHTML = parentId
-    ? '<button class="btn btn-sm" onclick="renderWordBankCategories()">← Adult Word Bank</button> <span class="hint" style="margin-left:8px;">Select a level</span>'
+    ? '<button class="btn btn-sm" onclick="renderWordBankCategories()">← Back</button> <span class="hint" style="margin-left:8px;">' + esc(((WORD_BANK_CATEGORIES.find(c => c.id === parentId) || {}).label || '')) + ' · Select a level</span>'
     : '<span class="hint">Select a group to browse its ready-made vocabulary.</span>';
   const availableCategories = WORD_BANK_CATEGORIES.filter(category => category.mode === currentSourceMode() && (category.parent || null) === parentId);
   categoryGrid.innerHTML = availableCategories.map(category =>
