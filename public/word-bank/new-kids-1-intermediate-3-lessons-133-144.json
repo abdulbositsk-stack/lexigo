@@ -1,0 +1,1518 @@
+{
+ "level": "New Kids 1 · Intermediate 3",
+ "source": "Kids 1 - all materials / Intermediate 3 - Student Book.pdf (New Words pages)",
+ "units": [
+  {
+   "id": "new-kids-1-lesson-133",
+   "name": "Lesson 133 - Where Does Food Come From?",
+   "words": [
+    {
+     "word": "plants",
+     "uzb": "o‘simliklar",
+     "pronunciation": "[plaants]",
+     "examples": {
+      "easy": "food from plants"
+     }
+    },
+    {
+     "word": "vegetarian",
+     "uzb": "go‘sht yemaydigan odam",
+     "pronunciation": "[vejiteeriyen]",
+     "examples": {
+      "easy": "She is a vegetarian."
+     }
+    },
+    {
+     "word": "pasta",
+     "uzb": "makaron",
+     "pronunciation": "[paste]",
+     "examples": {
+      "easy": "a plate of pasta"
+     }
+    },
+    {
+     "word": "flavour",
+     "uzb": "ta’m",
+     "pronunciation": "[fleyve]",
+     "examples": {
+      "easy": "a new flavour"
+     }
+    },
+    {
+     "word": "come from",
+     "uzb": "-dan kelmoq, olinmoq",
+     "pronunciation": "[kam from]",
+     "examples": {
+      "easy": "Eggs come from hens."
+     }
+    },
+    {
+     "word": "rice field",
+     "uzb": "sholipoya",
+     "pronunciation": "[rays fiild]",
+     "examples": {
+      "easy": "a green rice field"
+     }
+    },
+    {
+     "word": "dairy",
+     "uzb": "sut mahsulotlari",
+     "pronunciation": "[deeri]",
+     "examples": {
+      "easy": "dairy food"
+     }
+    },
+    {
+     "word": "harvest",
+     "uzb": "hosil",
+     "pronunciation": "[haavist]",
+     "examples": {
+      "easy": "a big harvest"
+     }
+    },
+    {
+     "word": "produce",
+     "uzb": "ishlab chiqarmoq",
+     "pronunciation": "[predyuus]",
+     "examples": {
+      "easy": "Cows produce milk."
+     }
+    },
+    {
+     "word": "ham",
+     "uzb": "dudlangan go‘sht",
+     "pronunciation": "[hem]",
+     "examples": {
+      "easy": "bread and ham"
+     }
+    },
+    {
+     "word": "project",
+     "uzb": "loyiha",
+     "pronunciation": "[projekt]",
+     "examples": {
+      "easy": "a food project"
+     }
+    },
+    {
+     "word": "garage",
+     "uzb": "garaj",
+     "pronunciation": "[gerazh]",
+     "examples": {
+      "easy": "The car is in the garage."
+     }
+    },
+    {
+     "word": "petrol",
+     "uzb": "benzin",
+     "pronunciation": "[petrel]",
+     "examples": {
+      "easy": "petrol for the car"
+     }
+    },
+    {
+     "word": "by car",
+     "uzb": "mashinada",
+     "pronunciation": "[bay kaa]",
+     "examples": {
+      "easy": "I go by car."
+     }
+    },
+    {
+     "word": "seat belt",
+     "uzb": "xavfsizlik kamari",
+     "pronunciation": "[siit belt]",
+     "examples": {
+      "easy": "Put on your seat belt."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-134",
+   "name": "Lesson 134 - Eat Good Food",
+   "words": [
+    {
+     "word": "fizzy drink",
+     "uzb": "gazli ichimlik",
+     "pronunciation": "[fizi drink]",
+     "examples": {
+      "easy": "a cold fizzy drink"
+     }
+    },
+    {
+     "word": "unhealthy",
+     "uzb": "sog‘liq uchun zararli",
+     "pronunciation": "[anhelthi]",
+     "examples": {
+      "easy": "unhealthy food"
+     }
+    },
+    {
+     "word": "good for you",
+     "uzb": "senga foydali",
+     "pronunciation": "[gud fo yuu]",
+     "examples": {
+      "easy": "Fruit is good for you."
+     }
+    },
+    {
+     "word": "stew",
+     "uzb": "dimlama",
+     "pronunciation": "[styuu]",
+     "examples": {
+      "easy": "hot meat stew"
+     }
+    },
+    {
+     "word": "lovely",
+     "uzb": "ajoyib",
+     "pronunciation": "[lavli]",
+     "examples": {
+      "easy": "a lovely dinner"
+     }
+    },
+    {
+     "word": "salmon",
+     "uzb": "losos balig‘i",
+     "pronunciation": "[semen]",
+     "examples": {
+      "easy": "pink salmon"
+     }
+    },
+    {
+     "word": "mayonnaise",
+     "uzb": "mayonez",
+     "pronunciation": "[meyeneyz]",
+     "examples": {
+      "easy": "chips and mayonnaise"
+     }
+    },
+    {
+     "word": "hot dog",
+     "uzb": "xot-dog",
+     "pronunciation": "[hot dog]",
+     "examples": {
+      "easy": "eat a hot dog"
+     }
+    },
+    {
+     "word": "muesli",
+     "uzb": "myusli",
+     "pronunciation": "[myuuzli]",
+     "examples": {
+      "easy": "muesli for breakfast"
+     }
+    },
+    {
+     "word": "cola",
+     "uzb": "kola",
+     "pronunciation": "[koule]",
+     "examples": {
+      "easy": "a glass of cola"
+     }
+    },
+    {
+     "word": "motorcycle",
+     "uzb": "mototsikl",
+     "pronunciation": "[moutesaykl]",
+     "examples": {
+      "easy": "a fast motorcycle"
+     }
+    },
+    {
+     "word": "moped",
+     "uzb": "moped",
+     "pronunciation": "[mouped]",
+     "examples": {
+      "easy": "a small moped"
+     }
+    },
+    {
+     "word": "jeep",
+     "uzb": "jip mashinasi",
+     "pronunciation": "[jiip]",
+     "examples": {
+      "easy": "a green jeep"
+     }
+    },
+    {
+     "word": "sports car",
+     "uzb": "sport mashinasi",
+     "pronunciation": "[spoots kaa]",
+     "examples": {
+      "easy": "a red sports car"
+     }
+    },
+    {
+     "word": "pump",
+     "uzb": "nasos",
+     "pronunciation": "[pamp]",
+     "examples": {
+      "easy": "a bike pump"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-135",
+   "name": "Lesson 135 - At the Farm",
+   "words": [
+    {
+     "word": "goat",
+     "uzb": "echki",
+     "pronunciation": "[gout]",
+     "examples": {
+      "easy": "a white goat"
+     }
+    },
+    {
+     "word": "donkey",
+     "uzb": "eshak",
+     "pronunciation": "[donki]",
+     "examples": {
+      "easy": "a grey donkey"
+     }
+    },
+    {
+     "word": "lizard",
+     "uzb": "kaltakesak",
+     "pronunciation": "[lizad]",
+     "examples": {
+      "easy": "a green lizard"
+     }
+    },
+    {
+     "word": "lamb",
+     "uzb": "qo‘zichoq",
+     "pronunciation": "[lem]",
+     "examples": {
+      "easy": "a baby lamb"
+     }
+    },
+    {
+     "word": "calf",
+     "uzb": "buzoq",
+     "pronunciation": "[kaaf]",
+     "examples": {
+      "easy": "a brown calf"
+     }
+    },
+    {
+     "word": "piglet",
+     "uzb": "cho‘chqa bolasi",
+     "pronunciation": "[piglet]",
+     "examples": {
+      "easy": "a pink piglet"
+     }
+    },
+    {
+     "word": "foal",
+     "uzb": "toychoq",
+     "pronunciation": "[foul]",
+     "examples": {
+      "easy": "a little foal"
+     }
+    },
+    {
+     "word": "stable",
+     "uzb": "otxona",
+     "pronunciation": "[steybl]",
+     "examples": {
+      "easy": "horses in the stable"
+     }
+    },
+    {
+     "word": "farmer",
+     "uzb": "fermer",
+     "pronunciation": "[faame]",
+     "examples": {
+      "easy": "‍ ἳ a busy farmer"
+     }
+    },
+    {
+     "word": "bugs",
+     "uzb": "hasharotlar",
+     "pronunciation": "[bagz]",
+     "examples": {
+      "easy": "small bugs"
+     }
+    },
+    {
+     "word": "exit",
+     "uzb": "chiqish joyi",
+     "pronunciation": "[eksit]",
+     "examples": {
+      "easy": "Where’s the exit?"
+     }
+    },
+    {
+     "word": "return ticket",
+     "uzb": "borish-kelish chiptasi",
+     "pronunciation": "[ritöön tikit]",
+     "examples": {
+      "easy": "a return ticket to Tashkent"
+     }
+    },
+    {
+     "word": "one-way",
+     "uzb": "bir tomonga",
+     "pronunciation": "[wan wey]",
+     "examples": {
+      "easy": "a one-way ticket"
+     }
+    },
+    {
+     "word": "visa",
+     "uzb": "viza",
+     "pronunciation": "[viize]",
+     "examples": {
+      "easy": "I need a visa."
+     }
+    },
+    {
+     "word": "border",
+     "uzb": "chegara",
+     "pronunciation": "[boode]",
+     "examples": {
+      "easy": "at the border"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-136",
+   "name": "Lesson 136 - Cows in the Kitchen!",
+   "words": [
+    {
+     "word": "moo",
+     "uzb": "sigir ovozi",
+     "pronunciation": "[muu]",
+     "examples": {
+      "easy": "Cows say moo."
+     }
+    },
+    {
+     "word": "baa",
+     "uzb": "qo‘y ovozi",
+     "pronunciation": "[baa]",
+     "examples": {
+      "easy": "Sheep say baa."
+     }
+    },
+    {
+     "word": "croak",
+     "uzb": "qurbaqa ovozi",
+     "pronunciation": "[krouk]",
+     "examples": {
+      "easy": "Frogs say croak."
+     }
+    },
+    {
+     "word": "cluck",
+     "uzb": "tovuq ovozi",
+     "pronunciation": "[klak]",
+     "examples": {
+      "easy": "Hens say cluck."
+     }
+    },
+    {
+     "word": "neigh",
+     "uzb": "ot ovozi",
+     "pronunciation": "[ney]",
+     "examples": {
+      "easy": "Horses say neigh."
+     }
+    },
+    {
+     "word": "oink",
+     "uzb": "cho‘chqa ovozi",
+     "pronunciation": "[oynk]",
+     "examples": {
+      "easy": "Pigs say oink."
+     }
+    },
+    {
+     "word": "woof",
+     "uzb": "it ovozi",
+     "pronunciation": "[wuf]",
+     "examples": {
+      "easy": "Dogs say woof."
+     }
+    },
+    {
+     "word": "cowboy",
+     "uzb": "kovboy",
+     "pronunciation": "[kauboy]",
+     "examples": {
+      "easy": "a brave cowboy"
+     }
+    },
+    {
+     "word": "cottage",
+     "uzb": "kichik uy",
+     "pronunciation": "[kotij]",
+     "examples": {
+      "easy": "a small cottage"
+     }
+    },
+    {
+     "word": "village",
+     "uzb": "qishloq",
+     "pronunciation": "[vilij]",
+     "examples": {
+      "easy": "a quiet village"
+     }
+    },
+    {
+     "word": "noisy",
+     "uzb": "shovqinli",
+     "pronunciation": "[noyzi]",
+     "examples": {
+      "easy": "a noisy house"
+     }
+    },
+    {
+     "word": "metro",
+     "uzb": "metro",
+     "pronunciation": "[metrou]",
+     "examples": {
+      "easy": "by metro"
+     }
+    },
+    {
+     "word": "minibus",
+     "uzb": "mikroavtobus",
+     "pronunciation": "[minibas]",
+     "examples": {
+      "easy": "a white minibus"
+     }
+    },
+    {
+     "word": "platform",
+     "uzb": "platforma",
+     "pronunciation": "[pletfoom]",
+     "examples": {
+      "easy": "the train platform"
+     }
+    },
+    {
+     "word": "railway",
+     "uzb": "temiryo‘l",
+     "pronunciation": "[reylwey]",
+     "examples": {
+      "easy": "a long railway"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-137",
+   "name": "Lesson 137 - I Love Horses. So Do I!",
+   "words": [
+    {
+     "word": "agree",
+     "uzb": "rozi bo‘lmoq",
+     "pronunciation": "[egrii]",
+     "examples": {
+      "easy": "I agree with you."
+     }
+    },
+    {
+     "word": "disagree",
+     "uzb": "rozi bo‘lmaslik",
+     "pronunciation": "[disegrii]",
+     "examples": {
+      "easy": "I disagree with you."
+     }
+    },
+    {
+     "word": "so do I",
+     "uzb": "men ham",
+     "pronunciation": "[sou duu ay]",
+     "examples": {
+      "easy": "I love cats. – so do I."
+     }
+    },
+    {
+     "word": "me too",
+     "uzb": "men ham (qisqa)",
+     "pronunciation": "[mii tuu]",
+     "examples": {
+      "easy": "Me too, my friend!"
+     }
+    },
+    {
+     "word": "put",
+     "uzb": "qo‘ymoq",
+     "pronunciation": "[put]",
+     "examples": {
+      "easy": "put it here"
+     }
+    },
+    {
+     "word": "hate",
+     "uzb": "yomon ko‘rmoq",
+     "pronunciation": "[heyt]",
+     "examples": {
+      "easy": "I hate spiders."
+     }
+    },
+    {
+     "word": "crazy about",
+     "uzb": "juda yoqtirmoq",
+     "pronunciation": "[kreyzi ebaut]",
+     "examples": {
+      "easy": "I’m crazy about horses."
+     }
+    },
+    {
+     "word": "pet shop",
+     "uzb": "hayvonlar do‘koni",
+     "pronunciation": "[pet shop]",
+     "examples": {
+      "easy": "a new pet shop"
+     }
+    },
+    {
+     "word": "gallop",
+     "uzb": "tez chopmoq (ot)",
+     "pronunciation": "[gelep]",
+     "examples": {
+      "easy": "Horses can gallop."
+     }
+    },
+    {
+     "word": "cute",
+     "uzb": "yoqimtoy",
+     "pronunciation": "[kyuut]",
+     "examples": {
+      "easy": "a cute baby duck"
+     }
+    },
+    {
+     "word": "furry",
+     "uzb": "mayin yungli",
+     "pronunciation": "[fööri]",
+     "examples": {
+      "easy": "a furry animal"
+     }
+    },
+    {
+     "word": "double room",
+     "uzb": "ikki kishilik xona",
+     "pronunciation": "[dabl ruum]",
+     "examples": {
+      "easy": "a big double room"
+     }
+    },
+    {
+     "word": "single room",
+     "uzb": "bir kishilik xona",
+     "pronunciation": "[singl ruum]",
+     "examples": {
+      "easy": "a small single room"
+     }
+    },
+    {
+     "word": "key card",
+     "uzb": "kalit karta",
+     "pronunciation": "[kii kaad]",
+     "examples": {
+      "easy": "a hotel key card"
+     }
+    },
+    {
+     "word": "reception",
+     "uzb": "qabulxona",
+     "pronunciation": "[risepshn]",
+     "examples": {
+      "easy": "the hotel reception"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-138",
+   "name": "Lesson 138 - I Love Watermelon!",
+   "words": [
+    {
+     "word": "lime",
+     "uzb": "laym",
+     "pronunciation": "[laym]",
+     "examples": {
+      "easy": "a green lime"
+     }
+    },
+    {
+     "word": "papaya",
+     "uzb": "papayya",
+     "pronunciation": "[pepaye]",
+     "examples": {
+      "easy": "a sweet papaya"
+     }
+    },
+    {
+     "word": "blackberry",
+     "uzb": "maymunjon",
+     "pronunciation": "[blekberi]",
+     "examples": {
+      "easy": "one black blackberry"
+     }
+    },
+    {
+     "word": "chant",
+     "uzb": "jo‘r bo‘lib aytish",
+     "pronunciation": "[chaant]",
+     "examples": {
+      "easy": "say the chant"
+     }
+    },
+    {
+     "word": "pumpkin",
+     "uzb": "oshqovoq",
+     "pronunciation": "[pampkin]",
+     "examples": {
+      "easy": "a big orange pumpkin"
+     }
+    },
+    {
+     "word": "lettuce",
+     "uzb": "salat bargi",
+     "pronunciation": "[letis]",
+     "examples": {
+      "easy": "fresh lettuce"
+     }
+    },
+    {
+     "word": "turnip",
+     "uzb": "sholg‘om",
+     "pronunciation": "[töönip]",
+     "examples": {
+      "easy": "a round turnip"
+     }
+    },
+    {
+     "word": "celery",
+     "uzb": "selderey",
+     "pronunciation": "[seleri]",
+     "examples": {
+      "easy": "long green celery"
+     }
+    },
+    {
+     "word": "courgette",
+     "uzb": "qovoqcha",
+     "pronunciation": "[kuzhet]",
+     "examples": {
+      "easy": "a green courgette"
+     }
+    },
+    {
+     "word": "sweetcorn",
+     "uzb": "makkajo‘xori",
+     "pronunciation": "[swiitkoon]",
+     "examples": {
+      "easy": "yellow sweetcorn"
+     }
+    },
+    {
+     "word": "luggage",
+     "uzb": "yuk, bagaj",
+     "pronunciation": "[lagij]",
+     "examples": {
+      "easy": "heavy luggage"
+     }
+    },
+    {
+     "word": "rucksack",
+     "uzb": "sayohat sumkasi",
+     "pronunciation": "[raksek]",
+     "examples": {
+      "easy": "a blue rucksack"
+     }
+    },
+    {
+     "word": "guide",
+     "uzb": "gid, yo‘lboshchi",
+     "pronunciation": "[gayd]",
+     "examples": {
+      "easy": "a tour guide"
+     }
+    },
+    {
+     "word": "tour",
+     "uzb": "sayohat turi",
+     "pronunciation": "[tue]",
+     "examples": {
+      "easy": "a city tour"
+     }
+    },
+    {
+     "word": "guidebook",
+     "uzb": "sayohat kitobi",
+     "pronunciation": "[gaydbuk]",
+     "examples": {
+      "easy": "read the guidebook"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-139",
+   "name": "Lesson 139 - Sounds and Spelling - SL, SN, SC, SP",
+   "words": [
+    {
+     "word": "speedy",
+     "uzb": "chaqqon",
+     "pronunciation": "[spiidi]",
+     "examples": {
+      "easy": "a speedy spider"
+     }
+    },
+    {
+     "word": "racetrack",
+     "uzb": "poyga yo‘li",
+     "pronunciation": "[reystrek]",
+     "examples": {
+      "easy": "a long racetrack"
+     }
+    },
+    {
+     "word": "loser",
+     "uzb": "yutqazgan odam",
+     "pronunciation": "[luuze]",
+     "examples": {
+      "easy": "a good loser"
+     }
+    },
+    {
+     "word": "slippery",
+     "uzb": "sirpanchiq",
+     "pronunciation": "[slipri]",
+     "examples": {
+      "easy": "a slippery road"
+     }
+    },
+    {
+     "word": "sled",
+     "uzb": "chana",
+     "pronunciation": "[sled]",
+     "examples": {
+      "easy": "ride a sled"
+     }
+    },
+    {
+     "word": "skill",
+     "uzb": "mahorat",
+     "pronunciation": "[skil]",
+     "examples": {
+      "easy": "a new skill"
+     }
+    },
+    {
+     "word": "stick",
+     "uzb": "tayoq; yopishtirmoq",
+     "pronunciation": "[stik]",
+     "examples": {
+      "easy": "a long stick"
+     }
+    },
+    {
+     "word": "starting line",
+     "uzb": "start chizig‘i",
+     "pronunciation": "[staating layn]",
+     "examples": {
+      "easy": "at the starting line"
+     }
+    },
+    {
+     "word": "creep",
+     "uzb": "sekin sudralmoq",
+     "pronunciation": "[kriip]",
+     "examples": {
+      "easy": "creep on the wall"
+     }
+    },
+    {
+     "word": "headband",
+     "uzb": "bosh tasmasi",
+     "pronunciation": "[hedbend]",
+     "examples": {
+      "easy": "a green headband"
+     }
+    },
+    {
+     "word": "podium",
+     "uzb": "shohsupa",
+     "pronunciation": "[poudiyem]",
+     "examples": {
+      "easy": "stand on the podium"
+     }
+    },
+    {
+     "word": "island",
+     "uzb": "orol",
+     "pronunciation": "[aylend]",
+     "examples": {
+      "easy": "a small island"
+     }
+    },
+    {
+     "word": "waterfall",
+     "uzb": "sharshara",
+     "pronunciation": "[wootefool]",
+     "examples": {
+      "easy": "a high waterfall"
+     }
+    },
+    {
+     "word": "volcano",
+     "uzb": "vulqon",
+     "pronunciation": "[volkeynou]",
+     "examples": {
+      "easy": "a hot volcano"
+     }
+    },
+    {
+     "word": "lighthouse",
+     "uzb": "mayoq",
+     "pronunciation": "[laythaus]",
+     "examples": {
+      "easy": "a tall lighthouse"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-140",
+   "name": "Lesson 140 - Story - I Can’t Sleep!",
+   "words": [
+    {
+     "word": "sleep",
+     "uzb": "uxlamoq",
+     "pronunciation": "[sliip]",
+     "examples": {
+      "easy": "I can’t sleep."
+     }
+    },
+    {
+     "word": "be quiet",
+     "uzb": "jim bo‘l",
+     "pronunciation": "[bi kwayet]",
+     "examples": {
+      "easy": "Can you be quiet, please?"
+     }
+    },
+    {
+     "word": "try",
+     "uzb": "harakat qilmoq",
+     "pronunciation": "[tray]",
+     "examples": {
+      "easy": "I try to sleep."
+     }
+    },
+    {
+     "word": "mice",
+     "uzb": "sichqonlar",
+     "pronunciation": "[mays]",
+     "examples": {
+      "easy": "Cats catch mice."
+     }
+    },
+    {
+     "word": "goodnight",
+     "uzb": "xayrli tun",
+     "pronunciation": "[gudnayt]",
+     "examples": {
+      "easy": "Goodnight, Mum!"
+     }
+    },
+    {
+     "word": "snoring",
+     "uzb": "xurrak otish",
+     "pronunciation": "[snooring]",
+     "examples": {
+      "easy": "He is snoring."
+     }
+    },
+    {
+     "word": "count sheep",
+     "uzb": "qo‘ylarni sanash",
+     "pronunciation": "[kaunt shiip]",
+     "examples": {
+      "easy": "count sheep and sleep"
+     }
+    },
+    {
+     "word": "moonlight",
+     "uzb": "oy nuri",
+     "pronunciation": "[muunlayt]",
+     "examples": {
+      "easy": "in the moonlight"
+     }
+    },
+    {
+     "word": "mattress",
+     "uzb": "matras",
+     "pronunciation": "[metris]",
+     "examples": {
+      "easy": "a soft mattress"
+     }
+    },
+    {
+     "word": "silence",
+     "uzb": "jimlik",
+     "pronunciation": "[saylens]",
+     "examples": {
+      "easy": "Silence, please!"
+     }
+    },
+    {
+     "word": "night light",
+     "uzb": "tungi chiroq",
+     "pronunciation": "[nayt layt]",
+     "examples": {
+      "easy": "a small night light"
+     }
+    },
+    {
+     "word": "by train",
+     "uzb": "poyezdda",
+     "pronunciation": "[bay treyn]",
+     "examples": {
+      "easy": "We go by train."
+     }
+    },
+    {
+     "word": "high-speed train",
+     "uzb": "tezyurar poyezd",
+     "pronunciation": "[hay spiid treyn]",
+     "examples": {
+      "easy": "a new high-speed train"
+     }
+    },
+    {
+     "word": "cabin",
+     "uzb": "kabina, kupe",
+     "pronunciation": "[kebin]",
+     "examples": {
+      "easy": "our train cabin"
+     }
+    },
+    {
+     "word": "sleeper train",
+     "uzb": "yotoqli poyezd",
+     "pronunciation": "[sliipe treyn]",
+     "examples": {
+      "easy": "a night on the sleeper train"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-141",
+   "name": "Lesson 141 - My Town",
+   "words": [
+    {
+     "word": "shoe shop",
+     "uzb": "poyabzal do‘koni",
+     "pronunciation": "[shuu shop]",
+     "examples": {
+      "easy": "a new shoe shop"
+     }
+    },
+    {
+     "word": "flower shop",
+     "uzb": "gul do‘koni",
+     "pronunciation": "[flaue shop]",
+     "examples": {
+      "easy": "a pretty flower shop"
+     }
+    },
+    {
+     "word": "butcher",
+     "uzb": "qassob",
+     "pronunciation": "[buche]",
+     "examples": {
+      "easy": "buy meat at the butcher"
+     }
+    },
+    {
+     "word": "supermarket",
+     "uzb": "supermarket",
+     "pronunciation": "[suupemaakit]",
+     "examples": {
+      "easy": "a big supermarket"
+     }
+    },
+    {
+     "word": "bank",
+     "uzb": "bank",
+     "pronunciation": "[benk]",
+     "examples": {
+      "easy": "next to the bank"
+     }
+    },
+    {
+     "word": "post office",
+     "uzb": "pochta",
+     "pronunciation": "[poust ofis]",
+     "examples": {
+      "easy": "go to the post office"
+     }
+    },
+    {
+     "word": "theatre",
+     "uzb": "teatr",
+     "pronunciation": "[thiyete]",
+     "examples": {
+      "easy": "a puppet theatre"
+     }
+    },
+    {
+     "word": "church",
+     "uzb": "cherkov",
+     "pronunciation": "[chööch]",
+     "examples": {
+      "easy": "an old church"
+     }
+    },
+    {
+     "word": "fountain",
+     "uzb": "favvora",
+     "pronunciation": "[fauntin]",
+     "examples": {
+      "easy": "a fountain in the park"
+     }
+    },
+    {
+     "word": "statue",
+     "uzb": "haykal",
+     "pronunciation": "[stechuu]",
+     "examples": {
+      "easy": "a stone statue"
+     }
+    },
+    {
+     "word": "traffic light",
+     "uzb": "svetofor",
+     "pronunciation": "[trefik layt]",
+     "examples": {
+      "easy": "a red traffic light"
+     }
+    },
+    {
+     "word": "sightseeing",
+     "uzb": "shahar tomoshasi",
+     "pronunciation": "[saytsiiing]",
+     "examples": {
+      "easy": "We go sightseeing."
+     }
+    },
+    {
+     "word": "monument",
+     "uzb": "yodgorlik",
+     "pronunciation": "[monyument]",
+     "examples": {
+      "easy": "a famous monument"
+     }
+    },
+    {
+     "word": "landmark",
+     "uzb": "mashhur joy",
+     "pronunciation": "[lendmaak]",
+     "examples": {
+      "easy": "a city landmark"
+     }
+    },
+    {
+     "word": "selfie",
+     "uzb": "selfi",
+     "pronunciation": "[selfi]",
+     "examples": {
+      "easy": "take a selfie"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-142",
+   "name": "Lesson 142 - In the Street",
+   "words": [
+    {
+     "word": "men",
+     "uzb": "erkaklar",
+     "pronunciation": "[men]",
+     "examples": {
+      "easy": "two men"
+     }
+    },
+    {
+     "word": "women",
+     "uzb": "ayollar",
+     "pronunciation": "[wimin]",
+     "examples": {
+      "easy": "three women"
+     }
+    },
+    {
+     "word": "babies",
+     "uzb": "chaqaloqlar",
+     "pronunciation": "[beybiz]",
+     "examples": {
+      "easy": "two babies"
+     }
+    },
+    {
+     "word": "person",
+     "uzb": "odam, kishi",
+     "pronunciation": "[pöösn]",
+     "examples": {
+      "easy": "a kind person"
+     }
+    },
+    {
+     "word": "tourist",
+     "uzb": "sayyoh",
+     "pronunciation": "[tuerist]",
+     "examples": {
+      "easy": "a happy tourist"
+     }
+    },
+    {
+     "word": "cyclist",
+     "uzb": "velosipedchi",
+     "pronunciation": "[sayklist]",
+     "examples": {
+      "easy": "a fast cyclist"
+     }
+    },
+    {
+     "word": "closed",
+     "uzb": "yopiq",
+     "pronunciation": "[klouzd]",
+     "examples": {
+      "easy": "The shop is closed."
+     }
+    },
+    {
+     "word": "sale",
+     "uzb": "chegirmali savdo",
+     "pronunciation": "[seyl]",
+     "examples": {
+      "easy": "a big sale"
+     }
+    },
+    {
+     "word": "cheap",
+     "uzb": "arzon",
+     "pronunciation": "[chiip]",
+     "examples": {
+      "easy": "a cheap toy"
+     }
+    },
+    {
+     "word": "expensive",
+     "uzb": "qimmat",
+     "pronunciation": "[ikspensiv]",
+     "examples": {
+      "easy": "an expensive ring"
+     }
+    },
+    {
+     "word": "police officer",
+     "uzb": "politsiyachi",
+     "pronunciation": "[peliis ofise]",
+     "examples": {
+      "easy": "a kind police officer"
+     }
+    },
+    {
+     "word": "firefighter",
+     "uzb": "o‘t o‘chiruvchi",
+     "pronunciation": "[fayefayte]",
+     "examples": {
+      "easy": "‍ Ὡ a brave firefighter"
+     }
+    },
+    {
+     "word": "language",
+     "uzb": "til",
+     "pronunciation": "[lengwij]",
+     "examples": {
+      "easy": "a new language"
+     }
+    },
+    {
+     "word": "translate",
+     "uzb": "tarjima qilmoq",
+     "pronunciation": "[trensleyt]",
+     "examples": {
+      "easy": "translate this word"
+     }
+    },
+    {
+     "word": "currency",
+     "uzb": "valyuta",
+     "pronunciation": "[karensi]",
+     "examples": {
+      "easy": "currency of the country"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-143",
+   "name": "Lesson 143 - Between, Behind, In Front Of",
+   "words": [
+    {
+     "word": "in front of",
+     "uzb": "oldida",
+     "pronunciation": "[in frant ov]",
+     "examples": {
+      "easy": "in front of the school"
+     }
+    },
+    {
+     "word": "above",
+     "uzb": "tepasida",
+     "pronunciation": "[ebav]",
+     "examples": {
+      "easy": "above the door"
+     }
+    },
+    {
+     "word": "below",
+     "uzb": "pastida",
+     "pronunciation": "[bilou]",
+     "examples": {
+      "easy": "below the picture"
+     }
+    },
+    {
+     "word": "front",
+     "uzb": "old tomon",
+     "pronunciation": "[frant]",
+     "examples": {
+      "easy": "the front of the car"
+     }
+    },
+    {
+     "word": "side",
+     "uzb": "yon tomon",
+     "pronunciation": "[sayd]",
+     "examples": {
+      "easy": "on this side"
+     }
+    },
+    {
+     "word": "inside",
+     "uzb": "ichida",
+     "pronunciation": "[insayd]",
+     "examples": {
+      "easy": "inside the box"
+     }
+    },
+    {
+     "word": "audience",
+     "uzb": "tomoshabinlar",
+     "pronunciation": "[oodiyens]",
+     "examples": {
+      "easy": "a big audience"
+     }
+    },
+    {
+     "word": "orchestra",
+     "uzb": "orkestr",
+     "pronunciation": "[ookistre]",
+     "examples": {
+      "easy": "a school orchestra"
+     }
+    },
+    {
+     "word": "spotlight",
+     "uzb": "sahna chirog‘i",
+     "pronunciation": "[spotlayt]",
+     "examples": {
+      "easy": "in the spotlight"
+     }
+    },
+    {
+     "word": "all right",
+     "uzb": "yaxshi, mayli",
+     "pronunciation": "[ool rayt]",
+     "examples": {
+      "easy": "All right, sit here."
+     }
+    },
+    {
+     "word": "delay",
+     "uzb": "kechikish",
+     "pronunciation": "[diley]",
+     "examples": {
+      "easy": "a long delay"
+     }
+    },
+    {
+     "word": "thief",
+     "uzb": "o‘g‘ri",
+     "pronunciation": "[thiif]",
+     "examples": {
+      "easy": "Stop the thief!"
+     }
+    },
+    {
+     "word": "explore",
+     "uzb": "kashf qilmoq",
+     "pronunciation": "[iksploo]",
+     "examples": {
+      "easy": "explore the city"
+     }
+    },
+    {
+     "word": "first class",
+     "uzb": "birinchi klass",
+     "pronunciation": "[fööst klaas]",
+     "examples": {
+      "easy": "a first class seat"
+     }
+    },
+    {
+     "word": "camping",
+     "uzb": "lagerda dam olish",
+     "pronunciation": "[kemping]",
+     "examples": {
+      "easy": "go camping"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-144",
+   "name": "Lesson 144 - Put Two Books on the Table",
+   "words": [
+    {
+     "word": "sailing boat",
+     "uzb": "yelkanli qayiq",
+     "pronunciation": "[seyling bout]",
+     "examples": {
+      "easy": "a white sailing boat"
+     }
+    },
+    {
+     "word": "canoe",
+     "uzb": "kanoe qayig‘i",
+     "pronunciation": "[kenuu]",
+     "examples": {
+      "easy": "a long canoe"
+     }
+    },
+    {
+     "word": "submarine",
+     "uzb": "suv osti kemasi",
+     "pronunciation": "[sabmeriin]",
+     "examples": {
+      "easy": "a yellow submarine"
+     }
+    },
+    {
+     "word": "hot-air balloon",
+     "uzb": "havo shari",
+     "pronunciation": "[hot ee beluun]",
+     "examples": {
+      "easy": "a colourful hot-air balloon"
+     }
+    },
+    {
+     "word": "flight",
+     "uzb": "parvoz",
+     "pronunciation": "[flayt]",
+     "examples": {
+      "easy": "a long flight"
+     }
+    },
+    {
+     "word": "land",
+     "uzb": "qo‘nmoq",
+     "pronunciation": "[lend]",
+     "examples": {
+      "easy": "The plane can land."
+     }
+    },
+    {
+     "word": "terminal",
+     "uzb": "terminal",
+     "pronunciation": "[tööminl]",
+     "examples": {
+      "easy": "airport terminal"
+     }
+    },
+    {
+     "word": "boarding pass",
+     "uzb": "samolyotga chiqish taloni",
+     "pronunciation": "[booding paas]",
+     "examples": {
+      "easy": "show your boarding pass"
+     }
+    },
+    {
+     "word": "departure",
+     "uzb": "jo‘nab ketish",
+     "pronunciation": "[dipaache]",
+     "examples": {
+      "easy": "departure time"
+     }
+    },
+    {
+     "word": "arrival",
+     "uzb": "yetib kelish",
+     "pronunciation": "[erayvl]",
+     "examples": {
+      "easy": "arrival time"
+     }
+    },
+    {
+     "word": "hotel",
+     "uzb": "mehmonxona",
+     "pronunciation": "[houtel]",
+     "examples": {
+      "easy": "a nice hotel"
+     }
+    },
+    {
+     "word": "seaside",
+     "uzb": "dengiz bo‘yi",
+     "pronunciation": "[siisayd]",
+     "examples": {
+      "easy": "at the seaside"
+     }
+    },
+    {
+     "word": "cruise",
+     "uzb": "kema sayohati",
+     "pronunciation": "[kruuz]",
+     "examples": {
+      "easy": "a sea cruise"
+     }
+    },
+    {
+     "word": "visit",
+     "uzb": "tashrif buyurmoq",
+     "pronunciation": "[vizit]",
+     "examples": {
+      "easy": "visit Samarkand"
+     }
+    },
+    {
+     "word": "unpack",
+     "uzb": "yukni ochmoq",
+     "pronunciation": "[anpek]",
+     "examples": {
+      "easy": "unpack your bag"
+     }
+    }
+   ]
+  }
+ ]
+}

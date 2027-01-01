@@ -1,0 +1,1518 @@
+{
+ "level": "New Kids 1 · Advanced 2",
+ "source": "Kids 1 - all materials / Advanced 2 - Student Book.pdf (New Words pages)",
+ "units": [
+  {
+   "id": "new-kids-1-lesson-157",
+   "name": "Lesson 157 - Our Hobbies",
+   "words": [
+    {
+     "word": "sports",
+     "uzb": "sport turlari",
+     "pronunciation": "[spoots]",
+     "examples": {
+      "easy": "a sports day"
+     }
+    },
+    {
+     "word": "skateboarding",
+     "uzb": "skeytbordda uchish",
+     "pronunciation": "[skeytbooding]",
+     "examples": {
+      "easy": "I love skateboarding."
+     }
+    },
+    {
+     "word": "taking a photo",
+     "uzb": "rasmga olish",
+     "pronunciation": "[teyking e foutou]",
+     "examples": {
+      "easy": "Dad’s taking a photo."
+     }
+    },
+    {
+     "word": "boxing",
+     "uzb": "boks",
+     "pronunciation": "[boksing]",
+     "examples": {
+      "easy": "a boxing match"
+     }
+    },
+    {
+     "word": "karate",
+     "uzb": "karate",
+     "pronunciation": "[keraati]",
+     "examples": {
+      "easy": "a karate lesson"
+     }
+    },
+    {
+     "word": "gymnastics",
+     "uzb": "gimnastika",
+     "pronunciation": "[jimnestiks]",
+     "examples": {
+      "easy": "gymnastics after school"
+     }
+    },
+    {
+     "word": "cycling",
+     "uzb": "velosport",
+     "pronunciation": "[saykling]",
+     "examples": {
+      "easy": "cycling in the park"
+     }
+    },
+    {
+     "word": "fencing",
+     "uzb": "qilichbozlik",
+     "pronunciation": "[fensing]",
+     "examples": {
+      "easy": "a fencing mask"
+     }
+    },
+    {
+     "word": "archery",
+     "uzb": "kamondan otish",
+     "pronunciation": "[aacheri]",
+     "examples": {
+      "easy": "learn archery"
+     }
+    },
+    {
+     "word": "goalkeeper",
+     "uzb": "darvozabon",
+     "pronunciation": "[goulkiipe]",
+     "examples": {
+      "easy": "a tall goalkeeper"
+     }
+    },
+    {
+     "word": "this weekend",
+     "uzb": "shu dam olish kuni",
+     "pronunciation": "[dhis wiikend]",
+     "examples": {
+      "easy": "We’re busy this weekend."
+     }
+    },
+    {
+     "word": "next week",
+     "uzb": "keyingi hafta",
+     "pronunciation": "[nekst wiik]",
+     "examples": {
+      "easy": "Our test is next week."
+     }
+    },
+    {
+     "word": "tonight",
+     "uzb": "bugun kechqurun",
+     "pronunciation": "[tunayt]",
+     "examples": {
+      "easy": "See you tonight."
+     }
+    },
+    {
+     "word": "soon",
+     "uzb": "tez orada",
+     "pronunciation": "[suun]",
+     "examples": {
+      "easy": "Come back soon!"
+     }
+    },
+    {
+     "word": "later",
+     "uzb": "keyinroq",
+     "pronunciation": "[leyte]",
+     "examples": {
+      "easy": "See you later."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-158",
+   "name": "Lesson 158 - Say the Hobby",
+   "words": [
+    {
+     "word": "soccer",
+     "uzb": "futbol (AQSh)",
+     "pronunciation": "[soke]",
+     "examples": {
+      "easy": "a soccer game"
+     }
+    },
+    {
+     "word": "ID card",
+     "uzb": "guvohnoma",
+     "pronunciation": "[ay dii kaad]",
+     "examples": {
+      "easy": "my school ID card"
+     }
+    },
+    {
+     "word": "fishing",
+     "uzb": "baliq ovi",
+     "pronunciation": "[fishing]",
+     "examples": {
+      "easy": "go fishing with Dad"
+     }
+    },
+    {
+     "word": "fishing rod",
+     "uzb": "qarmoq",
+     "pronunciation": "[fishing rod]",
+     "examples": {
+      "easy": "a long fishing rod"
+     }
+    },
+    {
+     "word": "rowing",
+     "uzb": "eshkak eshish",
+     "pronunciation": "[rouing]",
+     "examples": {
+      "easy": "a rowing team"
+     }
+    },
+    {
+     "word": "wrestling",
+     "uzb": "kurash",
+     "pronunciation": "[resling]",
+     "examples": {
+      "easy": "a wrestling hall"
+     }
+    },
+    {
+     "word": "sprint",
+     "uzb": "qisqa masofaga yugurish",
+     "pronunciation": "[sprint]",
+     "examples": {
+      "easy": "a fast sprint"
+     }
+    },
+    {
+     "word": "marathon",
+     "uzb": "marafon",
+     "pronunciation": "[merethen]",
+     "examples": {
+      "easy": "run a marathon"
+     }
+    },
+    {
+     "word": "stopwatch",
+     "uzb": "sekundomer",
+     "pronunciation": "[stopwoch]",
+     "examples": {
+      "easy": "start the stopwatch"
+     }
+    },
+    {
+     "word": "long jump",
+     "uzb": "uzunlikka sakrash",
+     "pronunciation": "[long jamp]",
+     "examples": {
+      "easy": "a long jump record"
+     }
+    },
+    {
+     "word": "record",
+     "uzb": "rekord",
+     "pronunciation": "[rekood]",
+     "examples": {
+      "easy": "a new record"
+     }
+    },
+    {
+     "word": "next month",
+     "uzb": "keyingi oy",
+     "pronunciation": "[nekst manth]",
+     "examples": {
+      "easy": "I’m 10 next month."
+     }
+    },
+    {
+     "word": "next year",
+     "uzb": "keyingi yil",
+     "pronunciation": "[nekst yie]",
+     "examples": {
+      "easy": "I’m in Grade 5 next year."
+     }
+    },
+    {
+     "word": "plans",
+     "uzb": "rejalar",
+     "pronunciation": "[plenz]",
+     "examples": {
+      "easy": "summer plans"
+     }
+    },
+    {
+     "word": "going to",
+     "uzb": "…moqchi",
+     "pronunciation": "[gouing tu]",
+     "examples": {
+      "easy": "I’m going to swim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-159",
+   "name": "Lesson 159 - I Love Riding Horses",
+   "words": [
+    {
+     "word": "likes",
+     "uzb": "yoqtiradi",
+     "pronunciation": "[layks]",
+     "examples": {
+      "easy": "She likes reading."
+     }
+    },
+    {
+     "word": "dislikes",
+     "uzb": "yoqtirmaydigan narsalar",
+     "pronunciation": "[dislayks]",
+     "examples": {
+      "easy": "likes and dislikes"
+     }
+    },
+    {
+     "word": "gardening",
+     "uzb": "bog‘dorchilik",
+     "pronunciation": "[gaadning]",
+     "examples": {
+      "easy": "Mum loves gardening."
+     }
+    },
+    {
+     "word": "watching TV",
+     "uzb": "televizor ko‘rish",
+     "pronunciation": "[woching tii vii]",
+     "examples": {
+      "easy": "I like watching TV."
+     }
+    },
+    {
+     "word": "schedule",
+     "uzb": "jadval, ish tartibi",
+     "pronunciation": "[shedyuul]",
+     "examples": {
+      "easy": "a busy schedule"
+     }
+    },
+    {
+     "word": "reminder",
+     "uzb": "eslatma",
+     "pronunciation": "[rimaynde]",
+     "examples": {
+      "easy": "a phone reminder"
+     }
+    },
+    {
+     "word": "practise",
+     "uzb": "mashq qilmoq",
+     "pronunciation": "[prektis]",
+     "examples": {
+      "easy": "practise every day"
+     }
+    },
+    {
+     "word": "exam grade",
+     "uzb": "imtihon bahosi",
+     "pronunciation": "[igzem greyd]",
+     "examples": {
+      "easy": "a good exam grade"
+     }
+    },
+    {
+     "word": "history",
+     "uzb": "tarix",
+     "pronunciation": "[histri]",
+     "examples": {
+      "easy": "a history book"
+     }
+    },
+    {
+     "word": "chemistry",
+     "uzb": "kimyo",
+     "pronunciation": "[kemistri]",
+     "examples": {
+      "easy": "a chemistry lesson"
+     }
+    },
+    {
+     "word": "biology",
+     "uzb": "biologiya",
+     "pronunciation": "[bayoleji]",
+     "examples": {
+      "easy": "a biology teacher"
+     }
+    },
+    {
+     "word": "physics",
+     "uzb": "fizika",
+     "pronunciation": "[fiziks]",
+     "examples": {
+      "easy": "a physics test"
+     }
+    },
+    {
+     "word": "science lab",
+     "uzb": "laboratoriya",
+     "pronunciation": "[sayens leb]",
+     "examples": {
+      "easy": "work in the science lab"
+     }
+    },
+    {
+     "word": "essay",
+     "uzb": "insho",
+     "pronunciation": "[esey]",
+     "examples": {
+      "easy": "write an essay"
+     }
+    },
+    {
+     "word": "tutor",
+     "uzb": "repetitor",
+     "pronunciation": "[tyuute]",
+     "examples": {
+      "easy": "‍ Ἶ an English tutor"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-160",
+   "name": "Lesson 160 - Song - I Love Fishing!",
+   "words": [
+    {
+     "word": "flying kites",
+     "uzb": "varrak uchirish",
+     "pronunciation": "[flaying kayts]",
+     "examples": {
+      "easy": "I love flying kites."
+     }
+    },
+    {
+     "word": "suncream",
+     "uzb": "quyosh kremi",
+     "pronunciation": "[sankriim]",
+     "examples": {
+      "easy": "a bottle of suncream"
+     }
+    },
+    {
+     "word": "binoculars",
+     "uzb": "durbin",
+     "pronunciation": "[binokyulez]",
+     "examples": {
+      "easy": "look with binoculars"
+     }
+    },
+    {
+     "word": "sleeping bag",
+     "uzb": "uyqu xalta",
+     "pronunciation": "[sliiping beg]",
+     "examples": {
+      "easy": "a warm sleeping bag"
+     }
+    },
+    {
+     "word": "campfire",
+     "uzb": "gulxan",
+     "pronunciation": "[kempfaye]",
+     "examples": {
+      "easy": "sit by the campfire"
+     }
+    },
+    {
+     "word": "campsite",
+     "uzb": "lager joyi",
+     "pronunciation": "[kempsayt]",
+     "examples": {
+      "easy": "a quiet campsite"
+     }
+    },
+    {
+     "word": "souvenir",
+     "uzb": "esdalik sovg‘a",
+     "pronunciation": "[suuvenie]",
+     "examples": {
+      "easy": "buy a souvenir"
+     }
+    },
+    {
+     "word": "abroad",
+     "uzb": "chet elda, chet elga",
+     "pronunciation": "[ebrood]",
+     "examples": {
+      "easy": "go abroad"
+     }
+    },
+    {
+     "word": "arrive",
+     "uzb": "yetib kelmoq",
+     "pronunciation": "[erayv]",
+     "examples": {
+      "easy": "arrive at the airport"
+     }
+    },
+    {
+     "word": "set off",
+     "uzb": "yo‘lga chiqmoq",
+     "pronunciation": "[set of]",
+     "examples": {
+      "easy": "set off early"
+     }
+    },
+    {
+     "word": "by plane",
+     "uzb": "samolyotda",
+     "pronunciation": "[bay pleyn]",
+     "examples": {
+      "easy": "go by plane"
+     }
+    },
+    {
+     "word": "hiking",
+     "uzb": "tog‘ sayri",
+     "pronunciation": "[hayking]",
+     "examples": {
+      "easy": "go hiking"
+     }
+    },
+    {
+     "word": "wish list",
+     "uzb": "istaklar ro‘yxati",
+     "pronunciation": "[wish list]",
+     "examples": {
+      "easy": "my New Year wish list"
+     }
+    },
+    {
+     "word": "piggy bank",
+     "uzb": "pul yig‘adigan quti",
+     "pronunciation": "[pigi benk]",
+     "examples": {
+      "easy": "a full piggy bank"
+     }
+    },
+    {
+     "word": "smartwatch",
+     "uzb": "aqlli soat",
+     "pronunciation": "[smaatwoch]",
+     "examples": {
+      "easy": "a new smartwatch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-161",
+   "name": "Lesson 161 - Sounds and Spelling - A–E, AI, AY",
+   "words": [
+    {
+     "word": "new skill",
+     "uzb": "yangi ko‘nikma",
+     "pronunciation": "[nyuu skil]",
+     "examples": {
+      "easy": "learn a new skill"
+     }
+    },
+    {
+     "word": "coding",
+     "uzb": "dasturlash",
+     "pronunciation": "[kouding]",
+     "examples": {
+      "easy": "a coding class"
+     }
+    },
+    {
+     "word": "yoga",
+     "uzb": "yoga",
+     "pronunciation": "[youge]",
+     "examples": {
+      "easy": "do yoga"
+     }
+    },
+    {
+     "word": "artist",
+     "uzb": "rassom",
+     "pronunciation": "[aatist]",
+     "examples": {
+      "easy": "‍ Ἲ a famous artist"
+     }
+    },
+    {
+     "word": "astronaut",
+     "uzb": "kosmonavt",
+     "pronunciation": "[estrenoot]",
+     "examples": {
+      "easy": "‍ Ὠ a brave astronaut"
+     }
+    },
+    {
+     "word": "photographer",
+     "uzb": "fotograf",
+     "pronunciation": "[fetogrefe]",
+     "examples": {
+      "easy": "a good photographer"
+     }
+    },
+    {
+     "word": "builder",
+     "uzb": "quruvchi",
+     "pronunciation": "[bilde]",
+     "examples": {
+      "easy": "a strong builder"
+     }
+    },
+    {
+     "word": "mechanic",
+     "uzb": "mexanik",
+     "pronunciation": "[mikenik]",
+     "examples": {
+      "easy": "a car mechanic"
+     }
+    },
+    {
+     "word": "sculptor",
+     "uzb": "haykaltarosh",
+     "pronunciation": "[skalpte]",
+     "examples": {
+      "easy": "a clever sculptor"
+     }
+    },
+    {
+     "word": "tour guide",
+     "uzb": "gid, yo‘l boshlovchi",
+     "pronunciation": "[tue gayd]",
+     "examples": {
+      "easy": "a friendly tour guide"
+     }
+    },
+    {
+     "word": "reporter",
+     "uzb": "muxbir",
+     "pronunciation": "[ripoote]",
+     "examples": {
+      "easy": "a TV reporter"
+     }
+    },
+    {
+     "word": "translator",
+     "uzb": "tarjimon",
+     "pronunciation": "[trensleyte]",
+     "examples": {
+      "easy": "an English translator"
+     }
+    },
+    {
+     "word": "magician",
+     "uzb": "sehrgar, fokuschi",
+     "pronunciation": "[mejishn]",
+     "examples": {
+      "easy": "a funny magician"
+     }
+    },
+    {
+     "word": "palm tree",
+     "uzb": "palma",
+     "pronunciation": "[paam trii]",
+     "examples": {
+      "easy": "a tall palm tree"
+     }
+    },
+    {
+     "word": "maybe",
+     "uzb": "balki",
+     "pronunciation": "[meybi]",
+     "examples": {
+      "easy": "maybe tomorrow"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-162",
+   "name": "Lesson 162 - Story - What a Great Goal!",
+   "words": [
+    {
+     "word": "I will",
+     "uzb": "men … qilaman",
+     "pronunciation": "[ay wil]",
+     "examples": {
+      "easy": "I will help you."
+     }
+    },
+    {
+     "word": "won’t",
+     "uzb": "qilmayman",
+     "pronunciation": "[wount]",
+     "examples": {
+      "easy": "I won’t be late."
+     }
+    },
+    {
+     "word": "probably",
+     "uzb": "ehtimol",
+     "pronunciation": "[probebli]",
+     "examples": {
+      "easy": "It will probably rain."
+     }
+    },
+    {
+     "word": "certainly",
+     "uzb": "albatta",
+     "pronunciation": "[söötnli]",
+     "examples": {
+      "easy": "Yes, certainly!"
+     }
+    },
+    {
+     "word": "prediction",
+     "uzb": "bashorat",
+     "pronunciation": "[pridikshn]",
+     "examples": {
+      "easy": "a weather prediction"
+     }
+    },
+    {
+     "word": "heatwave",
+     "uzb": "jazirama issiq",
+     "pronunciation": "[hiitweyv]",
+     "examples": {
+      "easy": "a summer heatwave"
+     }
+    },
+    {
+     "word": "rainy season",
+     "uzb": "yomg‘irli mavsum",
+     "pronunciation": "[reyni siizn]",
+     "examples": {
+      "easy": "the rainy season is here"
+     }
+    },
+    {
+     "word": "below zero",
+     "uzb": "noldan past",
+     "pronunciation": "[bilou zierou]",
+     "examples": {
+      "easy": "It’s below zero."
+     }
+    },
+    {
+     "word": "sledging",
+     "uzb": "chanada uchish",
+     "pronunciation": "[slejing]",
+     "examples": {
+      "easy": "go sledging"
+     }
+    },
+    {
+     "word": "ice skating",
+     "uzb": "muz ustida uchish",
+     "pronunciation": "[ays skeyting]",
+     "examples": {
+      "easy": "go ice skating"
+     }
+    },
+    {
+     "word": "tournament",
+     "uzb": "turnir",
+     "pronunciation": "[tuenement]",
+     "examples": {
+      "easy": "a chess tournament"
+     }
+    },
+    {
+     "word": "league",
+     "uzb": "liga",
+     "pronunciation": "[liig]",
+     "examples": {
+      "easy": "a football league"
+     }
+    },
+    {
+     "word": "victory",
+     "uzb": "g‘alaba",
+     "pronunciation": "[viktri]",
+     "examples": {
+      "easy": "a great victory"
+     }
+    },
+    {
+     "word": "goalie gloves",
+     "uzb": "darvozabon qo‘lqopi",
+     "pronunciation": "[gouli glavz]",
+     "examples": {
+      "easy": "big goalie gloves"
+     }
+    },
+    {
+     "word": "What a goal!",
+     "uzb": "Qanday zo‘r gol!",
+     "pronunciation": "[wot e goul]",
+     "examples": {
+      "easy": "What a goal! Number 18!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-163",
+   "name": "Lesson 163 - Summer and Winter Sports",
+   "words": [
+    {
+     "word": "mountain walking",
+     "uzb": "tog‘da yurish",
+     "pronunciation": "[maunten wooking]",
+     "examples": {
+      "easy": "mountain walking in summer"
+     }
+    },
+    {
+     "word": "skiing",
+     "uzb": "chang‘ida uchish",
+     "pronunciation": "[skiing]",
+     "examples": {
+      "easy": "skiing in winter"
+     }
+    },
+    {
+     "word": "snowboarding",
+     "uzb": "snoubordda uchish",
+     "pronunciation": "[snoubooding]",
+     "examples": {
+      "easy": "I love snowboarding."
+     }
+    },
+    {
+     "word": "surfboard",
+     "uzb": "syorfing taxtasi",
+     "pronunciation": "[sööfbood]",
+     "examples": {
+      "easy": "a blue surfboard"
+     }
+    },
+    {
+     "word": "surfing",
+     "uzb": "syorfing",
+     "pronunciation": "[sööfing]",
+     "examples": {
+      "easy": "surfing in the waves"
+     }
+    },
+    {
+     "word": "snorkelling",
+     "uzb": "nafas naychasi bilan suzish",
+     "pronunciation": "[snookeling]",
+     "examples": {
+      "easy": "snorkelling in warm water"
+     }
+    },
+    {
+     "word": "waves",
+     "uzb": "to‘lqinlar",
+     "pronunciation": "[weyvz]",
+     "examples": {
+      "easy": "big waves"
+     }
+    },
+    {
+     "word": "wetsuit",
+     "uzb": "suv kostyumi",
+     "pronunciation": "[wetsyuut]",
+     "examples": {
+      "easy": "a black wetsuit"
+     }
+    },
+    {
+     "word": "life jacket",
+     "uzb": "qutqaruv nimchasi",
+     "pronunciation": "[layf jekit]",
+     "examples": {
+      "easy": "wear a life jacket"
+     }
+    },
+    {
+     "word": "survey",
+     "uzb": "so‘rovnoma",
+     "pronunciation": "[söövey]",
+     "examples": {
+      "easy": "a class survey"
+     }
+    },
+    {
+     "word": "competition",
+     "uzb": "musobaqa",
+     "pronunciation": "[kompitishn]",
+     "examples": {
+      "easy": "a surfing competition"
+     }
+    },
+    {
+     "word": "popular",
+     "uzb": "mashhur, ommabop",
+     "pronunciation": "[popyule]",
+     "examples": {
+      "easy": "a popular sport"
+     }
+    },
+    {
+     "word": "candles",
+     "uzb": "shamlar",
+     "pronunciation": "[kendlz]",
+     "examples": {
+      "easy": "ten candles"
+     }
+    },
+    {
+     "word": "piñata",
+     "uzb": "pinyata",
+     "pronunciation": "[pinyaate]",
+     "examples": {
+      "easy": "a big piñata"
+     }
+    },
+    {
+     "word": "theme park",
+     "uzb": "attraksionlar bog‘i",
+     "pronunciation": "[thiim paak]",
+     "examples": {
+      "easy": "a day at a theme park"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-164",
+   "name": "Lesson 164 - Follow the Rules",
+   "words": [
+    {
+     "word": "follow the rules",
+     "uzb": "qoidalarga rioya qilmoq",
+     "pronunciation": "[folou dhe ruulz]",
+     "examples": {
+      "easy": "We follow the rules."
+     }
+    },
+    {
+     "word": "cricket",
+     "uzb": "kriket",
+     "pronunciation": "[krikit]",
+     "examples": {
+      "easy": "a cricket bat"
+     }
+    },
+    {
+     "word": "rugby",
+     "uzb": "regbi",
+     "pronunciation": "[ragbi]",
+     "examples": {
+      "easy": "a rugby ball"
+     }
+    },
+    {
+     "word": "hurdles",
+     "uzb": "to‘siqlar osha yugurish",
+     "pronunciation": "[höödlz]",
+     "examples": {
+      "easy": "jump over the hurdles"
+     }
+    },
+    {
+     "word": "relay race",
+     "uzb": "estafeta",
+     "pronunciation": "[riiley reys]",
+     "examples": {
+      "easy": "a school relay race"
+     }
+    },
+    {
+     "word": "future",
+     "uzb": "kelajak",
+     "pronunciation": "[fyuuche]",
+     "examples": {
+      "easy": "my future"
+     }
+    },
+    {
+     "word": "engineer",
+     "uzb": "muhandis",
+     "pronunciation": "[enjinie]",
+     "examples": {
+      "easy": "a clever engineer"
+     }
+    },
+    {
+     "word": "businessman",
+     "uzb": "tadbirkor",
+     "pronunciation": "[biznismen]",
+     "examples": {
+      "easy": "‍ Ὃ a rich businessman"
+     }
+    },
+    {
+     "word": "career",
+     "uzb": "kasbiy yo‘l",
+     "pronunciation": "[kerie]",
+     "examples": {
+      "easy": "a good career"
+     }
+    },
+    {
+     "word": "wedding",
+     "uzb": "to‘y",
+     "pronunciation": "[weding]",
+     "examples": {
+      "easy": "a big wedding"
+     }
+    },
+    {
+     "word": "grown-up",
+     "uzb": "katta odam",
+     "pronunciation": "[groun ap]",
+     "examples": {
+      "easy": "a kind grown-up"
+     }
+    },
+    {
+     "word": "flying car",
+     "uzb": "uchar mashina",
+     "pronunciation": "[flaying kaa]",
+     "examples": {
+      "easy": "a red flying car"
+     }
+    },
+    {
+     "word": "electric car",
+     "uzb": "elektromobil",
+     "pronunciation": "[ilektrik kaa]",
+     "examples": {
+      "easy": "a quiet electric car"
+     }
+    },
+    {
+     "word": "space station",
+     "uzb": "kosmik stansiya",
+     "pronunciation": "[speys steyshn]",
+     "examples": {
+      "easy": "a big space station"
+     }
+    },
+    {
+     "word": "telescope",
+     "uzb": "teleskop",
+     "pronunciation": "[teliskoup]",
+     "examples": {
+      "easy": "look at stars with a telescope"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-165",
+   "name": "Lesson 165 - My Birthday",
+   "words": [
+    {
+     "word": "sausages",
+     "uzb": "sosiskalar",
+     "pronunciation": "[sosijiz]",
+     "examples": {
+      "easy": "hot sausages"
+     }
+    },
+    {
+     "word": "fries",
+     "uzb": "qovurilgan kartoshka",
+     "pronunciation": "[frayz]",
+     "examples": {
+      "easy": "burgers and fries"
+     }
+    },
+    {
+     "word": "party food",
+     "uzb": "bayram taomi",
+     "pronunciation": "[paati fuud]",
+     "examples": {
+      "easy": "yummy party food"
+     }
+    },
+    {
+     "word": "dumplings",
+     "uzb": "chuchvara",
+     "pronunciation": "[damplingz]",
+     "examples": {
+      "easy": "hot dumplings"
+     }
+    },
+    {
+     "word": "bagel",
+     "uzb": "teshik kulcha",
+     "pronunciation": "[beygl]",
+     "examples": {
+      "easy": "a fresh bagel"
+     }
+    },
+    {
+     "word": "waffle",
+     "uzb": "vafli",
+     "pronunciation": "[wofl]",
+     "examples": {
+      "easy": "a sweet waffle"
+     }
+    },
+    {
+     "word": "cookie",
+     "uzb": "pechenye",
+     "pronunciation": "[kuki]",
+     "examples": {
+      "easy": "a chocolate cookie"
+     }
+    },
+    {
+     "word": "custard",
+     "uzb": "krem-kastard",
+     "pronunciation": "[kasted]",
+     "examples": {
+      "easy": "sweet custard"
+     }
+    },
+    {
+     "word": "olive",
+     "uzb": "zaytun",
+     "pronunciation": "[oliv]",
+     "examples": {
+      "easy": "a green olive"
+     }
+    },
+    {
+     "word": "own house",
+     "uzb": "o‘z uyi",
+     "pronunciation": "[oun haus]",
+     "examples": {
+      "easy": "my own house"
+     }
+    },
+    {
+     "word": "move house",
+     "uzb": "uy ko‘chmoq",
+     "pronunciation": "[muuv haus]",
+     "examples": {
+      "easy": "move house next year"
+     }
+    },
+    {
+     "word": "build a house",
+     "uzb": "uy qurmoq",
+     "pronunciation": "[bild e haus]",
+     "examples": {
+      "easy": "I’ll build a house."
+     }
+    },
+    {
+     "word": "plant a tree",
+     "uzb": "daraxt ekmoq",
+     "pronunciation": "[plaant e trii]",
+     "examples": {
+      "easy": "Let’s plant a tree!"
+     }
+    },
+    {
+     "word": "paper cup",
+     "uzb": "qog‘oz stakan",
+     "pronunciation": "[peype kap]",
+     "examples": {
+      "easy": "a small paper cup"
+     }
+    },
+    {
+     "word": "paper plate",
+     "uzb": "qog‘oz tarelka",
+     "pronunciation": "[peype pleyt]",
+     "examples": {
+      "easy": "cake on a paper plate"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-166",
+   "name": "Lesson 166 - Look at Them!",
+   "words": [
+    {
+     "word": "birthday party",
+     "uzb": "tug‘ilgan kun bazmi",
+     "pronunciation": "[bööthdey paati]",
+     "examples": {
+      "easy": "my birthday party today"
+     }
+    },
+    {
+     "word": "Look at him!",
+     "uzb": "Unga (o‘g‘il) qara!",
+     "pronunciation": "[luk et him]",
+     "examples": {
+      "easy": "Look at him! He can swim."
+     }
+    },
+    {
+     "word": "Look at her!",
+     "uzb": "Unga (qiz) qara!",
+     "pronunciation": "[luk et höö]",
+     "examples": {
+      "easy": "Look at her! She’s new."
+     }
+    },
+    {
+     "word": "Look at us!",
+     "uzb": "Bizga qara!",
+     "pronunciation": "[luk et as]",
+     "examples": {
+      "easy": "Look at us! We’re on a bus."
+     }
+    },
+    {
+     "word": "standing",
+     "uzb": "tik turgan",
+     "pronunciation": "[stending]",
+     "examples": {
+      "easy": "a boy standing up"
+     }
+    },
+    {
+     "word": "smile at",
+     "uzb": "…ga jilmaymoq",
+     "pronunciation": "[smayl et]",
+     "examples": {
+      "easy": "Smile at me!"
+     }
+    },
+    {
+     "word": "fitness",
+     "uzb": "jismoniy tayyorgarlik",
+     "pronunciation": "[fitnis]",
+     "examples": {
+      "easy": "a fitness goal"
+     }
+    },
+    {
+     "word": "push-up",
+     "uzb": "qo‘lda ko‘tarilish mashqi",
+     "pronunciation": "[push ap]",
+     "examples": {
+      "easy": "one more push-up"
+     }
+    },
+    {
+     "word": "sit-up",
+     "uzb": "press mashqi",
+     "pronunciation": "[sit ap]",
+     "examples": {
+      "easy": "one more sit-up"
+     }
+    },
+    {
+     "word": "jog",
+     "uzb": "sekin yugurmoq",
+     "pronunciation": "[jog]",
+     "examples": {
+      "easy": "jog in the park"
+     }
+    },
+    {
+     "word": "water bottle",
+     "uzb": "suv idishi",
+     "pronunciation": "[woote botl]",
+     "examples": {
+      "easy": "a school water bottle"
+     }
+    },
+    {
+     "word": "vitamins",
+     "uzb": "vitaminlar",
+     "pronunciation": "[viteminz]",
+     "examples": {
+      "easy": "vitamins in fruit"
+     }
+    },
+    {
+     "word": "budget",
+     "uzb": "byudjet",
+     "pronunciation": "[bajit]",
+     "examples": {
+      "easy": "a family budget"
+     }
+    },
+    {
+     "word": "savings",
+     "uzb": "jamg‘arma",
+     "pronunciation": "[seyvingz]",
+     "examples": {
+      "easy": "my savings"
+     }
+    },
+    {
+     "word": "credit card",
+     "uzb": "kredit karta",
+     "pronunciation": "[kredit kaad]",
+     "examples": {
+      "easy": "a bank credit card"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-167",
+   "name": "Lesson 167 - Would You Like Some Fries?",
+   "words": [
+    {
+     "word": "Would you like …?",
+     "uzb": "… xohlaysizmi?",
+     "pronunciation": "[wud yu layk]",
+     "examples": {
+      "easy": "Would you like …? a burger?"
+     }
+    },
+    {
+     "word": "one moment",
+     "uzb": "bir daqiqa",
+     "pronunciation": "[wan moument]",
+     "examples": {
+      "easy": "One moment, please."
+     }
+    },
+    {
+     "word": "some fries",
+     "uzb": "ozgina kartoshka fri",
+     "pronunciation": "[sam frayz]",
+     "examples": {
+      "easy": "I’d love some fries."
+     }
+    },
+    {
+     "word": "potatoes",
+     "uzb": "kartoshkalar",
+     "pronunciation": "[peteytouz]",
+     "examples": {
+      "easy": "hot potatoes"
+     }
+    },
+    {
+     "word": "mint",
+     "uzb": "yalpiz",
+     "pronunciation": "[mint]",
+     "examples": {
+      "easy": "tea with mint"
+     }
+    },
+    {
+     "word": "herbs",
+     "uzb": "ko‘katlar",
+     "pronunciation": "[hööbz]",
+     "examples": {
+      "easy": "fresh herbs"
+     }
+    },
+    {
+     "word": "avocado",
+     "uzb": "avokado",
+     "pronunciation": "[evekaadou]",
+     "examples": {
+      "easy": "half an avocado"
+     }
+    },
+    {
+     "word": "pickles",
+     "uzb": "tuzlangan bodring",
+     "pronunciation": "[piklz]",
+     "examples": {
+      "easy": "a jar of pickles"
+     }
+    },
+    {
+     "word": "diploma",
+     "uzb": "diplom",
+     "pronunciation": "[diploume]",
+     "examples": {
+      "easy": "an English diploma"
+     }
+    },
+    {
+     "word": "college",
+     "uzb": "kollej",
+     "pronunciation": "[kolij]",
+     "examples": {
+      "easy": "go to college"
+     }
+    },
+    {
+     "word": "pass an exam",
+     "uzb": "imtihondan o‘tmoq",
+     "pronunciation": "[paas en igzem]",
+     "examples": {
+      "easy": "pass an exam in May"
+     }
+    },
+    {
+     "word": "interview",
+     "uzb": "suhbat, intervyu",
+     "pronunciation": "[intevyuu]",
+     "examples": {
+      "easy": "a job interview"
+     }
+    },
+    {
+     "word": "focus",
+     "uzb": "diqqatni jamlamoq",
+     "pronunciation": "[foukes]",
+     "examples": {
+      "easy": "focus on your book"
+     }
+    },
+    {
+     "word": "effort",
+     "uzb": "harakat, urinish",
+     "pronunciation": "[efet]",
+     "examples": {
+      "easy": "a big effort"
+     }
+    },
+    {
+     "word": "success",
+     "uzb": "muvaffaqiyat",
+     "pronunciation": "[sekses]",
+     "examples": {
+      "easy": "hard work and success"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-168",
+   "name": "Lesson 168 - I’d Like a Great Big Cake",
+   "words": [
+    {
+     "word": "toffee",
+     "uzb": "iris konfeti",
+     "pronunciation": "[tofi]",
+     "examples": {
+      "easy": "a sweet toffee"
+     }
+    },
+    {
+     "word": "coloured pencils",
+     "uzb": "rangli qalamlar",
+     "pronunciation": "[kaled penslz]",
+     "examples": {
+      "easy": "a box of coloured pencils"
+     }
+    },
+    {
+     "word": "birthday card",
+     "uzb": "tug‘ilgan kun otkritkasi",
+     "pronunciation": "[bööthdey kaad]",
+     "examples": {
+      "easy": "a funny birthday card"
+     }
+    },
+    {
+     "word": "unwrap",
+     "uzb": "o‘ramini ochmoq",
+     "pronunciation": "[anrep]",
+     "examples": {
+      "easy": "unwrap the present"
+     }
+    },
+    {
+     "word": "gift bag",
+     "uzb": "sovg‘a xaltachasi",
+     "pronunciation": "[gift beg]",
+     "examples": {
+      "easy": "a small gift bag"
+     }
+    },
+    {
+     "word": "playlist",
+     "uzb": "qo‘shiqlar ro‘yxati",
+     "pronunciation": "[pleylist]",
+     "examples": {
+      "easy": "a party playlist"
+     }
+    },
+    {
+     "word": "marshmallow",
+     "uzb": "zefir",
+     "pronunciation": "[maashmelou]",
+     "examples": {
+      "easy": "a pink marshmallow"
+     }
+    },
+    {
+     "word": "ice lolly",
+     "uzb": "tayoqchali muzqaymoq",
+     "pronunciation": "[ays loli]",
+     "examples": {
+      "easy": "a cold ice lolly"
+     }
+    },
+    {
+     "word": "first step",
+     "uzb": "birinchi qadam",
+     "pronunciation": "[fööst step]",
+     "examples": {
+      "easy": "my first step"
+     }
+    },
+    {
+     "word": "hope",
+     "uzb": "umid",
+     "pronunciation": "[houp]",
+     "examples": {
+      "easy": "a big hope"
+     }
+    },
+    {
+     "word": "courage",
+     "uzb": "jasorat",
+     "pronunciation": "[karij]",
+     "examples": {
+      "easy": "a lot of courage"
+     }
+    },
+    {
+     "word": "never give up",
+     "uzb": "hech qachon taslim bo‘lma",
+     "pronunciation": "[neve giv ap]",
+     "examples": {
+      "easy": "Try and never give up!"
+     }
+    },
+    {
+     "word": "try your best",
+     "uzb": "bor kuchingni sarfla",
+     "pronunciation": "[tray yoo best]",
+     "examples": {
+      "easy": "Always try your best."
+     }
+    },
+    {
+     "word": "successful",
+     "uzb": "muvaffaqiyatli",
+     "pronunciation": "[seksesfl]",
+     "examples": {
+      "easy": "a successful day"
+     }
+    },
+    {
+     "word": "steady",
+     "uzb": "barqaror, bir maromda",
+     "pronunciation": "[stedi]",
+     "examples": {
+      "easy": "slow and steady"
+     }
+    }
+   ]
+  }
+ ]
+}

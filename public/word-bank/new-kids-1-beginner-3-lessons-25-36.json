@@ -1,0 +1,1518 @@
+{
+ "level": "New Kids 1 · Beginner 3",
+ "source": "Kids 1 - all materials / Beginner 3 - Student Book.pdf (New Words pages)",
+ "units": [
+  {
+   "id": "new-kids-1-lesson-25",
+   "name": "Lesson 25 - Sounds And Spelling - A",
+   "words": [
+    {
+     "word": "mat",
+     "uzb": "gilamcha",
+     "pronunciation": "[met]",
+     "examples": {
+      "easy": "on the mat"
+     }
+    },
+    {
+     "word": "mum",
+     "uzb": "oyi",
+     "pronunciation": "[mam]",
+     "examples": {
+      "easy": "my mum"
+     }
+    },
+    {
+     "word": "mug",
+     "uzb": "krujka",
+     "pronunciation": "[mag]",
+     "examples": {
+      "easy": "a blue mug"
+     }
+    },
+    {
+     "word": "pet",
+     "uzb": "uy hayvoni",
+     "pronunciation": "[pet]",
+     "examples": {
+      "easy": "a friendly pet"
+     }
+    },
+    {
+     "word": "paw",
+     "uzb": "panja",
+     "pronunciation": "[po]",
+     "examples": {
+      "easy": "a soft paw"
+     }
+    },
+    {
+     "word": "collar",
+     "uzb": "bo‘yinbog‘",
+     "pronunciation": "[koler]",
+     "examples": {
+      "easy": "a red collar"
+     }
+    },
+    {
+     "word": "bell",
+     "uzb": "qo‘ng‘iroq",
+     "pronunciation": "[bel]",
+     "examples": {
+      "easy": "a little bell"
+     }
+    },
+    {
+     "word": "crown",
+     "uzb": "toj",
+     "pronunciation": "[kraun]",
+     "examples": {
+      "easy": "a gold crown"
+     }
+    },
+    {
+     "word": "moustache",
+     "uzb": "mo‘ylov",
+     "pronunciation": "[mustaash]",
+     "examples": {
+      "easy": "a black moustache"
+     }
+    },
+    {
+     "word": "hairband",
+     "uzb": "sochbog‘",
+     "pronunciation": "[heerbend]",
+     "examples": {
+      "easy": "a pink hairband"
+     }
+    },
+    {
+     "word": "curly",
+     "uzb": "jingalak",
+     "pronunciation": "[kerli]",
+     "examples": {
+      "easy": "curly hair"
+     }
+    },
+    {
+     "word": "ponytail",
+     "uzb": "dumcha soch",
+     "pronunciation": "[pouniteyl]",
+     "examples": {
+      "easy": "a long ponytail"
+     }
+    },
+    {
+     "word": "stripes",
+     "uzb": "yo‘l-yo‘l",
+     "pronunciation": "[straypz]",
+     "examples": {
+      "easy": "black stripes"
+     }
+    },
+    {
+     "word": "flat",
+     "uzb": "kvartira",
+     "pronunciation": "[flet]",
+     "examples": {
+      "easy": "a small flat"
+     }
+    },
+    {
+     "word": "house",
+     "uzb": "uy",
+     "pronunciation": "[haus]",
+     "examples": {
+      "easy": "my house"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-26",
+   "name": "Lesson 26 - The Photo Album Story",
+   "words": [
+    {
+     "word": "costume",
+     "uzb": "libos",
+     "pronunciation": "[kostyum]",
+     "examples": {
+      "easy": "a superhero costume"
+     }
+    },
+    {
+     "word": "shirt",
+     "uzb": "rubashka",
+     "pronunciation": "[shert]",
+     "examples": {
+      "easy": "a white shirt"
+     }
+    },
+    {
+     "word": "handbag",
+     "uzb": "sumkacha",
+     "pronunciation": "[hendbeg]",
+     "examples": {
+      "easy": "a blue handbag"
+     }
+    },
+    {
+     "word": "brave",
+     "uzb": "jasur",
+     "pronunciation": "[breyv]",
+     "examples": {
+      "easy": "a brave lion"
+     }
+    },
+    {
+     "word": "strong",
+     "uzb": "kuchli",
+     "pronunciation": "[strong]",
+     "examples": {
+      "easy": "I am strong."
+     }
+    },
+    {
+     "word": "hug",
+     "uzb": "quchoqlamoq",
+     "pronunciation": "[hag]",
+     "examples": {
+      "easy": "a big hug"
+     }
+    },
+    {
+     "word": "love",
+     "uzb": "sevmoq",
+     "pronunciation": "[lav]",
+     "examples": {
+      "easy": "I love my family."
+     }
+    },
+    {
+     "word": "kiss",
+     "uzb": "o‘pmoq",
+     "pronunciation": "[kis]",
+     "examples": {
+      "easy": "a goodnight kiss"
+     }
+    },
+    {
+     "word": "page",
+     "uzb": "sahifa",
+     "pronunciation": "[peyj]",
+     "examples": {
+      "easy": "Turn the page."
+     }
+    },
+    {
+     "word": "comic",
+     "uzb": "komiks",
+     "pronunciation": "[komik]",
+     "examples": {
+      "easy": "a funny comic"
+     }
+    },
+    {
+     "word": "map",
+     "uzb": "xarita",
+     "pronunciation": "[mep]",
+     "examples": {
+      "easy": "a town map"
+     }
+    },
+    {
+     "word": "grandma",
+     "uzb": "buvijon",
+     "pronunciation": "[grendmaa]",
+     "examples": {
+      "easy": "my grandma"
+     }
+    },
+    {
+     "word": "grandpa",
+     "uzb": "bobojon",
+     "pronunciation": "[grendpaa]",
+     "examples": {
+      "easy": "my grandpa"
+     }
+    },
+    {
+     "word": "fair",
+     "uzb": "adolatli",
+     "pronunciation": "[feer]",
+     "examples": {
+      "easy": "a fair share"
+     }
+    },
+    {
+     "word": "dessert",
+     "uzb": "shirinlik",
+     "pronunciation": "[dizert]",
+     "examples": {
+      "easy": "a sweet dessert"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-27",
+   "name": "Lesson 27 - Planets And Earth",
+   "words": [
+    {
+     "word": "Earth",
+     "uzb": "Yer",
+     "pronunciation": "[erth]",
+     "examples": {
+      "easy": "planet Earth"
+     }
+    },
+    {
+     "word": "planet",
+     "uzb": "sayyora",
+     "pronunciation": "[planit]",
+     "examples": {
+      "easy": "a big planet"
+     }
+    },
+    {
+     "word": "space",
+     "uzb": "koinot",
+     "pronunciation": "[speys]",
+     "examples": {
+      "easy": "in space"
+     }
+    },
+    {
+     "word": "Mars",
+     "uzb": "Mars",
+     "pronunciation": "[maaz]",
+     "examples": {
+      "easy": "Mars is red."
+     }
+    },
+    {
+     "word": "Jupiter",
+     "uzb": "Yupiter",
+     "pronunciation": "[juupiter]",
+     "examples": {
+      "easy": "Jupiter is big."
+     }
+    },
+    {
+     "word": "Saturn",
+     "uzb": "Saturn",
+     "pronunciation": "[seten]",
+     "examples": {
+      "easy": "Saturn has rings."
+     }
+    },
+    {
+     "word": "Venus",
+     "uzb": "Venera",
+     "pronunciation": "[viinas]",
+     "examples": {
+      "easy": "bright Venus"
+     }
+    },
+    {
+     "word": "Mercury",
+     "uzb": "Merkuriy",
+     "pronunciation": "[merkyuri]",
+     "examples": {
+      "easy": "tiny Mercury"
+     }
+    },
+    {
+     "word": "Uranus",
+     "uzb": "Uran",
+     "pronunciation": "[yuranas]",
+     "examples": {
+      "easy": "distant Uranus"
+     }
+    },
+    {
+     "word": "Neptune",
+     "uzb": "Neptun",
+     "pronunciation": "[neptyuun]",
+     "examples": {
+      "easy": "blue Neptune"
+     }
+    },
+    {
+     "word": "rocket",
+     "uzb": "raketa",
+     "pronunciation": "[rokit]",
+     "examples": {
+      "easy": "a space rocket"
+     }
+    },
+    {
+     "word": "ring",
+     "uzb": "halqa",
+     "pronunciation": "[ring]",
+     "examples": {
+      "easy": "a big ring"
+     }
+    },
+    {
+     "word": "science",
+     "uzb": "fan",
+     "pronunciation": "[sayans]",
+     "examples": {
+      "easy": "a science lesson"
+     }
+    },
+    {
+     "word": "fact",
+     "uzb": "fakt",
+     "pronunciation": "[fekt]",
+     "examples": {
+      "easy": "a fun fact"
+     }
+    },
+    {
+     "word": "kitchen",
+     "uzb": "oshxona",
+     "pronunciation": "[kichin]",
+     "examples": {
+      "easy": "in the kitchen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-28",
+   "name": "Lesson 28 - Be Kind",
+   "words": [
+    {
+     "word": "sorry",
+     "uzb": "kechirasiz",
+     "pronunciation": "[sori]",
+     "examples": {
+      "easy": "I am sorry."
+     }
+    },
+    {
+     "word": "thanks",
+     "uzb": "rahmat",
+     "pronunciation": "[thenks]",
+     "examples": {
+      "easy": "Many thanks!"
+     }
+    },
+    {
+     "word": "please",
+     "uzb": "iltimos",
+     "pronunciation": "[pliiz]",
+     "examples": {
+      "easy": "Help me, please."
+     }
+    },
+    {
+     "word": "tidy",
+     "uzb": "yig‘ishtirmoq",
+     "pronunciation": "[taydi]",
+     "examples": {
+      "easy": "a tidy room"
+     }
+    },
+    {
+     "word": "hold",
+     "uzb": "ushlamoq",
+     "pronunciation": "[hould]",
+     "examples": {
+      "easy": "hold my hand"
+     }
+    },
+    {
+     "word": "nice",
+     "uzb": "yaxshi",
+     "pronunciation": "[nays]",
+     "examples": {
+      "easy": "a nice friend"
+     }
+    },
+    {
+     "word": "carrot",
+     "uzb": "sabzi",
+     "pronunciation": "[kerat]",
+     "examples": {
+      "easy": "an orange carrot"
+     }
+    },
+    {
+     "word": "crayon",
+     "uzb": "rangli qalam",
+     "pronunciation": "[kreyon]",
+     "examples": {
+      "easy": "a green crayon"
+     }
+    },
+    {
+     "word": "homework",
+     "uzb": "uy vazifasi",
+     "pronunciation": "[houmverk]",
+     "examples": {
+      "easy": "do my homework"
+     }
+    },
+    {
+     "word": "cloth",
+     "uzb": "latta",
+     "pronunciation": "[kloth]",
+     "examples": {
+      "easy": "a clean cloth"
+     }
+    },
+    {
+     "word": "net",
+     "uzb": "to‘r",
+     "pronunciation": "[net]",
+     "examples": {
+      "easy": "a tennis net"
+     }
+    },
+    {
+     "word": "racket",
+     "uzb": "raketka",
+     "pronunciation": "[rekit]",
+     "examples": {
+      "easy": "a tennis racket"
+     }
+    },
+    {
+     "word": "court",
+     "uzb": "maydon",
+     "pronunciation": "[kort]",
+     "examples": {
+      "easy": "on the court"
+     }
+    },
+    {
+     "word": "basket",
+     "uzb": "savat",
+     "pronunciation": "[baaskit]",
+     "examples": {
+      "easy": "a full basket"
+     }
+    },
+    {
+     "word": "careful",
+     "uzb": "ehtiyotkor",
+     "pronunciation": "[keerful]",
+     "examples": {
+      "easy": "Be careful!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-29",
+   "name": "Lesson 29 - Review Units 1-4",
+   "words": [
+    {
+     "word": "guess",
+     "uzb": "topmoq",
+     "pronunciation": "[ges]",
+     "examples": {
+      "easy": "guess my name"
+     }
+    },
+    {
+     "word": "people",
+     "uzb": "odamlar",
+     "pronunciation": "[piipl]",
+     "examples": {
+      "easy": "three people"
+     }
+    },
+    {
+     "word": "street",
+     "uzb": "ko‘cha",
+     "pronunciation": "[striit]",
+     "examples": {
+      "easy": "my street"
+     }
+    },
+    {
+     "word": "road",
+     "uzb": "yo‘l",
+     "pronunciation": "[roud]",
+     "examples": {
+      "easy": "a long road"
+     }
+    },
+    {
+     "word": "necklace",
+     "uzb": "marjon",
+     "pronunciation": "[neklis]",
+     "examples": {
+      "easy": "a gold necklace"
+     }
+    },
+    {
+     "word": "earring",
+     "uzb": "sirg‘a",
+     "pronunciation": "[iiring]",
+     "examples": {
+      "easy": "one earring"
+     }
+    },
+    {
+     "word": "suit",
+     "uzb": "kostyum",
+     "pronunciation": "[syuut]",
+     "examples": {
+      "easy": "a black suit"
+     }
+    },
+    {
+     "word": "jumper",
+     "uzb": "sviter",
+     "pronunciation": "[jamper]",
+     "examples": {
+      "easy": "a warm jumper"
+     }
+    },
+    {
+     "word": "pattern",
+     "uzb": "naqsh",
+     "pronunciation": "[petern]",
+     "examples": {
+      "easy": "a star pattern"
+     }
+    },
+    {
+     "word": "emoji",
+     "uzb": "emoji",
+     "pronunciation": "[imouji]",
+     "examples": {
+      "easy": "a happy emoji"
+     }
+    },
+    {
+     "word": "same",
+     "uzb": "bir xil",
+     "pronunciation": "[seym]",
+     "examples": {
+      "easy": "the same colour"
+     }
+    },
+    {
+     "word": "different",
+     "uzb": "boshqacha",
+     "pronunciation": "[diferent]",
+     "examples": {
+      "easy": "two different toys"
+     }
+    },
+    {
+     "word": "row",
+     "uzb": "qator",
+     "pronunciation": "[rou]",
+     "examples": {
+      "easy": "in a row"
+     }
+    },
+    {
+     "word": "town",
+     "uzb": "shaharcha",
+     "pronunciation": "[taun]",
+     "examples": {
+      "easy": "a small town"
+     }
+    },
+    {
+     "word": "bedroom",
+     "uzb": "yotoqxona",
+     "pronunciation": "[bedruum]",
+     "examples": {
+      "easy": "my bedroom"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-30",
+   "name": "Lesson 30 - Make A Spinner",
+   "words": [
+    {
+     "word": "spinner",
+     "uzb": "aylantirgich",
+     "pronunciation": "[spiner]",
+     "examples": {
+      "easy": "a colour spinner"
+     }
+    },
+    {
+     "word": "spin",
+     "uzb": "aylanmoq",
+     "pronunciation": "[spin]",
+     "examples": {
+      "easy": "spin the wheel"
+     }
+    },
+    {
+     "word": "turn",
+     "uzb": "navbat",
+     "pronunciation": "[tern]",
+     "examples": {
+      "easy": "my turn"
+     }
+    },
+    {
+     "word": "glue",
+     "uzb": "yelim",
+     "pronunciation": "[gluu]",
+     "examples": {
+      "easy": "a glue stick"
+     }
+    },
+    {
+     "word": "scissors",
+     "uzb": "qaychi",
+     "pronunciation": "[sizez]",
+     "examples": {
+      "easy": "use scissors"
+     }
+    },
+    {
+     "word": "cut",
+     "uzb": "qirqmoq",
+     "pronunciation": "[kat]",
+     "examples": {
+      "easy": "cut the paper"
+     }
+    },
+    {
+     "word": "fold",
+     "uzb": "buklamoq",
+     "pronunciation": "[fould]",
+     "examples": {
+      "easy": "fold it in half"
+     }
+    },
+    {
+     "word": "square",
+     "uzb": "kvadrat",
+     "pronunciation": "[skveer]",
+     "examples": {
+      "easy": "a blue square"
+     }
+    },
+    {
+     "word": "shape",
+     "uzb": "shakl",
+     "pronunciation": "[sheyp]",
+     "examples": {
+      "easy": "a new shape"
+     }
+    },
+    {
+     "word": "win",
+     "uzb": "yutmoq",
+     "pronunciation": "[vin]",
+     "examples": {
+      "easy": "We can win."
+     }
+    },
+    {
+     "word": "gold",
+     "uzb": "oltin",
+     "pronunciation": "[gould]",
+     "examples": {
+      "easy": "a gold medal"
+     }
+    },
+    {
+     "word": "player",
+     "uzb": "o‘yinchi",
+     "pronunciation": "[pleyer]",
+     "examples": {
+      "easy": "a good player"
+     }
+    },
+    {
+     "word": "start",
+     "uzb": "boshlamoq",
+     "pronunciation": "[staat]",
+     "examples": {
+      "easy": "start the game"
+     }
+    },
+    {
+     "word": "invisible",
+     "uzb": "ko‘rinmas",
+     "pronunciation": "[invizibl]",
+     "examples": {
+      "easy": "an invisible man"
+     }
+    },
+    {
+     "word": "smart",
+     "uzb": "aqlli",
+     "pronunciation": "[smaart]",
+     "examples": {
+      "easy": "a smart idea"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-31",
+   "name": "Lesson 31 - Our Pets",
+   "words": [
+    {
+     "word": "bird",
+     "uzb": "qush",
+     "pronunciation": "[berd]",
+     "examples": {
+      "easy": "a little bird"
+     }
+    },
+    {
+     "word": "fish",
+     "uzb": "baliq",
+     "pronunciation": "[fish]",
+     "examples": {
+      "easy": "a blue fish"
+     }
+    },
+    {
+     "word": "horse",
+     "uzb": "ot",
+     "pronunciation": "[hors]",
+     "examples": {
+      "easy": "a brown horse"
+     }
+    },
+    {
+     "word": "mouse",
+     "uzb": "sichqon",
+     "pronunciation": "[maus]",
+     "examples": {
+      "easy": "a grey mouse"
+     }
+    },
+    {
+     "word": "prize",
+     "uzb": "sovrin",
+     "pronunciation": "[prayz]",
+     "examples": {
+      "easy": "first prize"
+     }
+    },
+    {
+     "word": "parrot",
+     "uzb": "to‘tiqush",
+     "pronunciation": "[parrot]",
+     "examples": {
+      "easy": "a green parrot"
+     }
+    },
+    {
+     "word": "judge",
+     "uzb": "hakam",
+     "pronunciation": "[jaj]",
+     "examples": {
+      "easy": "the judge smiles"
+     }
+    },
+    {
+     "word": "medal",
+     "uzb": "medal",
+     "pronunciation": "[medal]",
+     "examples": {
+      "easy": "a gold medal"
+     }
+    },
+    {
+     "word": "ribbon",
+     "uzb": "lenta",
+     "pronunciation": "[ribon]",
+     "examples": {
+      "easy": "a red ribbon"
+     }
+    },
+    {
+     "word": "banner",
+     "uzb": "lavha",
+     "pronunciation": "[baner]",
+     "examples": {
+      "easy": "a big banner"
+     }
+    },
+    {
+     "word": "whiskers",
+     "uzb": "mo‘ylov",
+     "pronunciation": "[wiskerz]",
+     "examples": {
+      "easy": "long whiskers"
+     }
+    },
+    {
+     "word": "garden",
+     "uzb": "bog‘",
+     "pronunciation": "[gaaden]",
+     "examples": {
+      "easy": "our garden"
+     }
+    },
+    {
+     "word": "balcony",
+     "uzb": "balkon",
+     "pronunciation": "[belkeni]",
+     "examples": {
+      "easy": "on the balcony"
+     }
+    },
+    {
+     "word": "hamster",
+     "uzb": "og‘maxon",
+     "pronunciation": "[hemste]",
+     "examples": {
+      "easy": "a tiny hamster"
+     }
+    },
+    {
+     "word": "guinea pig",
+     "uzb": "dengiz cho‘chqasi",
+     "pronunciation": "[gini pig]",
+     "examples": {
+      "easy": "my guinea pig"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-32",
+   "name": "Lesson 32 - Pets Chant",
+   "words": [
+    {
+     "word": "kitten",
+     "uzb": "mushukcha",
+     "pronunciation": "[kitn]",
+     "examples": {
+      "easy": "a tiny kitten"
+     }
+    },
+    {
+     "word": "puppy",
+     "uzb": "kuchukcha",
+     "pronunciation": "[papi]",
+     "examples": {
+      "easy": "a happy puppy"
+     }
+    },
+    {
+     "word": "mud",
+     "uzb": "loy",
+     "pronunciation": "[mad]",
+     "examples": {
+      "easy": "in the mud"
+     }
+    },
+    {
+     "word": "goldfish",
+     "uzb": "oltin baliq",
+     "pronunciation": "[gouldfish]",
+     "examples": {
+      "easy": "my goldfish"
+     }
+    },
+    {
+     "word": "hoof",
+     "uzb": "tuyoq",
+     "pronunciation": "[huuf]",
+     "examples": {
+      "easy": "a horse’s hoof"
+     }
+    },
+    {
+     "word": "mane",
+     "uzb": "yol",
+     "pronunciation": "[meyn]",
+     "examples": {
+      "easy": "a lion’s mane"
+     }
+    },
+    {
+     "word": "bush",
+     "uzb": "buta",
+     "pronunciation": "[bush]",
+     "examples": {
+      "easy": "a green bush"
+     }
+    },
+    {
+     "word": "carry",
+     "uzb": "ko‘tarmoq",
+     "pronunciation": "[keri]",
+     "examples": {
+      "easy": "carry my bag"
+     }
+    },
+    {
+     "word": "afraid",
+     "uzb": "qo‘rqqan",
+     "pronunciation": "[efreyd]",
+     "examples": {
+      "easy": "I am afraid."
+     }
+    },
+    {
+     "word": "run",
+     "uzb": "yugurmoq",
+     "pronunciation": "[ran]",
+     "examples": {
+      "easy": "I can run."
+     }
+    },
+    {
+     "word": "hide",
+     "uzb": "yashirinmoq",
+     "pronunciation": "[hayd]",
+     "examples": {
+      "easy": "hide under a bed"
+     }
+    },
+    {
+     "word": "meow",
+     "uzb": "miyovlamoq",
+     "pronunciation": "[miyau]",
+     "examples": {
+      "easy": "Cats meow."
+     }
+    },
+    {
+     "word": "bark",
+     "uzb": "vovullamoq",
+     "pronunciation": "[baak]",
+     "examples": {
+      "easy": "Dogs bark."
+     }
+    },
+    {
+     "word": "pond fish",
+     "uzb": "hovuz balig‘i",
+     "pronunciation": "[pond fish]",
+     "examples": {
+      "easy": "a small pond fish"
+     }
+    },
+    {
+     "word": "hole",
+     "uzb": "teshik",
+     "pronunciation": "[houl]",
+     "examples": {
+      "easy": "a deep hole"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-33",
+   "name": "Lesson 33 - Big And Small",
+   "words": [
+    {
+     "word": "big",
+     "uzb": "katta",
+     "pronunciation": "[big]",
+     "examples": {
+      "easy": "a big elephant"
+     }
+    },
+    {
+     "word": "small",
+     "uzb": "kichkina",
+     "pronunciation": "[smol]",
+     "examples": {
+      "easy": "a small mouse"
+     }
+    },
+    {
+     "word": "clean",
+     "uzb": "toza",
+     "pronunciation": "[kliin]",
+     "examples": {
+      "easy": "a clean cage"
+     }
+    },
+    {
+     "word": "dirty",
+     "uzb": "iflos",
+     "pronunciation": "[derti]",
+     "examples": {
+      "easy": "dirty paws"
+     }
+    },
+    {
+     "word": "cage",
+     "uzb": "qafas",
+     "pronunciation": "[keyj]",
+     "examples": {
+      "easy": "in a cage"
+     }
+    },
+    {
+     "word": "wash",
+     "uzb": "yuvmoq",
+     "pronunciation": "[vosh]",
+     "examples": {
+      "easy": "wash your hands"
+     }
+    },
+    {
+     "word": "bath",
+     "uzb": "vanna",
+     "pronunciation": "[baath]",
+     "examples": {
+      "easy": "take a bath"
+     }
+    },
+    {
+     "word": "soap",
+     "uzb": "sovun",
+     "pronunciation": "[soup]",
+     "examples": {
+      "easy": "some soap"
+     }
+    },
+    {
+     "word": "puzzle",
+     "uzb": "pazl",
+     "pronunciation": "[pazl]",
+     "examples": {
+      "easy": "a fun puzzle"
+     }
+    },
+    {
+     "word": "peacock",
+     "uzb": "tovus",
+     "pronunciation": "[piikok]",
+     "examples": {
+      "easy": "a blue peacock"
+     }
+    },
+    {
+     "word": "arrow",
+     "uzb": "strelka",
+     "pronunciation": "[arrou]",
+     "examples": {
+      "easy": "a red arrow"
+     }
+    },
+    {
+     "word": "towel",
+     "uzb": "sochiq",
+     "pronunciation": "[tauel]",
+     "examples": {
+      "easy": "a dry towel"
+     }
+    },
+    {
+     "word": "ladder",
+     "uzb": "narvon",
+     "pronunciation": "[lader]",
+     "examples": {
+      "easy": "a tall ladder"
+     }
+    },
+    {
+     "word": "window",
+     "uzb": "deraza",
+     "pronunciation": "[windou]",
+     "examples": {
+      "easy": "open the window"
+     }
+    },
+    {
+     "word": "size",
+     "uzb": "o‘lcham",
+     "pronunciation": "[sayz]",
+     "examples": {
+      "easy": "What size?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-34",
+   "name": "Lesson 34 - Pet Show Song",
+   "words": [
+    {
+     "word": "feed",
+     "uzb": "boqmoq",
+     "pronunciation": "[fiid]",
+     "examples": {
+      "easy": "feed a rabbit"
+     }
+    },
+    {
+     "word": "lead",
+     "uzb": "tasma",
+     "pronunciation": "[liid]",
+     "examples": {
+      "easy": "a dog lead"
+     }
+    },
+    {
+     "word": "feather",
+     "uzb": "pat",
+     "pronunciation": "[fether]",
+     "examples": {
+      "easy": "a soft feather"
+     }
+    },
+    {
+     "word": "beak",
+     "uzb": "tumshuq",
+     "pronunciation": "[biik]",
+     "examples": {
+      "easy": "a yellow beak"
+     }
+    },
+    {
+     "word": "claw",
+     "uzb": "tirnoq",
+     "pronunciation": "[klo]",
+     "examples": {
+      "easy": "a sharp claw"
+     }
+    },
+    {
+     "word": "pony",
+     "uzb": "poni",
+     "pronunciation": "[pouni]",
+     "examples": {
+      "easy": "a little pony"
+     }
+    },
+    {
+     "word": "path",
+     "uzb": "so‘qmoq",
+     "pronunciation": "[paath]",
+     "examples": {
+      "easy": "a garden path"
+     }
+    },
+    {
+     "word": "example",
+     "uzb": "misol",
+     "pronunciation": "[igzampl]",
+     "examples": {
+      "easy": "an example"
+     }
+    },
+    {
+     "word": "wheelchair",
+     "uzb": "aravacha",
+     "pronunciation": "[viilcher]",
+     "examples": {
+      "easy": "a blue wheelchair"
+     }
+    },
+    {
+     "word": "mushroom",
+     "uzb": "qo‘ziqorin",
+     "pronunciation": "[mashruum]",
+     "examples": {
+      "easy": "a red mushroom"
+     }
+    },
+    {
+     "word": "finger",
+     "uzb": "barmoq",
+     "pronunciation": "[finge]",
+     "examples": {
+      "easy": "one finger"
+     }
+    },
+    {
+     "word": "insect",
+     "uzb": "hasharot",
+     "pronunciation": "[insekt]",
+     "examples": {
+      "easy": "a small insect"
+     }
+    },
+    {
+     "word": "sting",
+     "uzb": "chaqmoq",
+     "pronunciation": "[sting]",
+     "examples": {
+      "easy": "Bees sting."
+     }
+    },
+    {
+     "word": "quietly",
+     "uzb": "sekin",
+     "pronunciation": "[kvayetli]",
+     "examples": {
+      "easy": "walk quietly"
+     }
+    },
+    {
+     "word": "outside",
+     "uzb": "tashqarida",
+     "pronunciation": "[autsayd]",
+     "examples": {
+      "easy": "play outside"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-35",
+   "name": "Lesson 35 - Sounds And Spelling - E",
+   "words": [
+    {
+     "word": "chick",
+     "uzb": "jo‘ja",
+     "pronunciation": "[chik]",
+     "examples": {
+      "easy": "a yellow chick"
+     }
+    },
+    {
+     "word": "farm",
+     "uzb": "ferma",
+     "pronunciation": "[faarm]",
+     "examples": {
+      "easy": "on a farm"
+     }
+    },
+    {
+     "word": "barn",
+     "uzb": "ombor",
+     "pronunciation": "[baarn]",
+     "examples": {
+      "easy": "a red barn"
+     }
+    },
+    {
+     "word": "hay",
+     "uzb": "pichan",
+     "pronunciation": "[hey]",
+     "examples": {
+      "easy": "dry hay"
+     }
+    },
+    {
+     "word": "hatch",
+     "uzb": "tuxumdan chiqmoq",
+     "pronunciation": "[hach]",
+     "examples": {
+      "easy": "Chicks hatch."
+     }
+    },
+    {
+     "word": "rooster",
+     "uzb": "xo‘roz",
+     "pronunciation": "[ruuster]",
+     "examples": {
+      "easy": "a loud rooster"
+     }
+    },
+    {
+     "word": "sunflower",
+     "uzb": "kungaboqar",
+     "pronunciation": "[sanflauer]",
+     "examples": {
+      "easy": "a tall sunflower"
+     }
+    },
+    {
+     "word": "saddle",
+     "uzb": "egar",
+     "pronunciation": "[sadl]",
+     "examples": {
+      "easy": "a brown saddle"
+     }
+    },
+    {
+     "word": "fence",
+     "uzb": "panjara",
+     "pronunciation": "[fens]",
+     "examples": {
+      "easy": "a garden fence"
+     }
+    },
+    {
+     "word": "log",
+     "uzb": "yog‘och",
+     "pronunciation": "[log]",
+     "examples": {
+      "easy": "a heavy log"
+     }
+    },
+    {
+     "word": "petal",
+     "uzb": "gulbarg",
+     "pronunciation": "[petal]",
+     "examples": {
+      "easy": "a pink petal"
+     }
+    },
+    {
+     "word": "seed",
+     "uzb": "urug‘",
+     "pronunciation": "[siid]",
+     "examples": {
+      "easy": "plant a seed"
+     }
+    },
+    {
+     "word": "neighbour",
+     "uzb": "qo‘shni",
+     "pronunciation": "[neybe]",
+     "examples": {
+      "easy": "a friendly neighbour"
+     }
+    },
+    {
+     "word": "yard",
+     "uzb": "hovli",
+     "pronunciation": "[yaad]",
+     "examples": {
+      "easy": "our yard"
+     }
+    },
+    {
+     "word": "chore",
+     "uzb": "uy yumushi",
+     "pronunciation": "[choor]",
+     "examples": {
+      "easy": "a daily chore"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-36",
+   "name": "Lesson 36 - A Pet For The Hero",
+   "words": [
+    {
+     "word": "think",
+     "uzb": "o‘ylamoq",
+     "pronunciation": "[think]",
+     "examples": {
+      "easy": "I think so."
+     }
+    },
+    {
+     "word": "want",
+     "uzb": "xohlamoq",
+     "pronunciation": "[vont]",
+     "examples": {
+      "easy": "I want a pet."
+     }
+    },
+    {
+     "word": "idea",
+     "uzb": "fikr",
+     "pronunciation": "[aydia]",
+     "examples": {
+      "easy": "a great idea"
+     }
+    },
+    {
+     "word": "choose",
+     "uzb": "tanlamoq",
+     "pronunciation": "[chuuz]",
+     "examples": {
+      "easy": "choose a pet"
+     }
+    },
+    {
+     "word": "excited",
+     "uzb": "hayajonlangan",
+     "pronunciation": "[iksaytid]",
+     "examples": {
+      "easy": "I feel excited."
+     }
+    },
+    {
+     "word": "gloves",
+     "uzb": "qo‘lqop",
+     "pronunciation": "[glavz]",
+     "examples": {
+      "easy": "warm gloves"
+     }
+    },
+    {
+     "word": "fridge",
+     "uzb": "muzlatgich",
+     "pronunciation": "[frij]",
+     "examples": {
+      "easy": "in the fridge"
+     }
+    },
+    {
+     "word": "wish",
+     "uzb": "tilak",
+     "pronunciation": "[vish]",
+     "examples": {
+      "easy": "make a wish"
+     }
+    },
+    {
+     "word": "big wave",
+     "uzb": "katta to‘lqin",
+     "pronunciation": "[big weyv]",
+     "examples": {
+      "easy": "a big wave"
+     }
+    },
+    {
+     "word": "rain",
+     "uzb": "yomg‘ir",
+     "pronunciation": "[reyn]",
+     "examples": {
+      "easy": "heavy rain"
+     }
+    },
+    {
+     "word": "danger",
+     "uzb": "xavf",
+     "pronunciation": "[deynje]",
+     "examples": {
+      "easy": "in danger"
+     }
+    },
+    {
+     "word": "row a boat",
+     "uzb": "eshkak eshmoq",
+     "pronunciation": "[rou e bout]",
+     "examples": {
+      "easy": "We can row a boat."
+     }
+    },
+    {
+     "word": "tight",
+     "uzb": "mahkam",
+     "pronunciation": "[tayt]",
+     "examples": {
+      "easy": "hold on tight"
+     }
+    },
+    {
+     "word": "storm",
+     "uzb": "bo‘ron",
+     "pronunciation": "[stoorm]",
+     "examples": {
+      "easy": "a big storm"
+     }
+    },
+    {
+     "word": "fall",
+     "uzb": "yiqilmoq",
+     "pronunciation": "[fool]",
+     "examples": {
+      "easy": "Do not fall."
+     }
+    }
+   ]
+  }
+ ]
+}

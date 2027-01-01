@@ -1,0 +1,1518 @@
+{
+ "level": "New Kids 1 · Pre-Intermediate 2",
+ "source": "Kids 1 - all materials / Pre-Intermediate 2 - Student Book.pdf (New Words pages)",
+ "units": [
+  {
+   "id": "new-kids-1-lesson-85",
+   "name": "Lesson 85 - Sounds and Spelling - Review",
+   "words": [
+    {
+     "word": "poem",
+     "uzb": "she’r",
+     "pronunciation": "[pouim]",
+     "examples": {
+      "easy": "a short poem"
+     }
+    },
+    {
+     "word": "poet",
+     "uzb": "shoir",
+     "pronunciation": "[pouit]",
+     "examples": {
+      "easy": "a famous poet"
+     }
+    },
+    {
+     "word": "hiss",
+     "uzb": "vishillamoq",
+     "pronunciation": "[his]",
+     "examples": {
+      "easy": "Snakes hiss."
+     }
+    },
+    {
+     "word": "buzz",
+     "uzb": "g‘ing‘illamoq",
+     "pronunciation": "[baz]",
+     "examples": {
+      "easy": "Bees buzz."
+     }
+    },
+    {
+     "word": "quack",
+     "uzb": "g‘aqillamoq",
+     "pronunciation": "[kwek]",
+     "examples": {
+      "easy": "Ducks quack."
+     }
+    },
+    {
+     "word": "squeak",
+     "uzb": "chiyillamoq",
+     "pronunciation": "[skwiik]",
+     "examples": {
+      "easy": "Mice squeak."
+     }
+    },
+    {
+     "word": "howl",
+     "uzb": "uvillamoq",
+     "pronunciation": "[haul]",
+     "examples": {
+      "easy": "Wolves howl."
+     }
+    },
+    {
+     "word": "snore",
+     "uzb": "xurrak otmoq",
+     "pronunciation": "[snoor]",
+     "examples": {
+      "easy": "I don’t snore."
+     }
+    },
+    {
+     "word": "sneeze",
+     "uzb": "aksirmoq",
+     "pronunciation": "[sniiz]",
+     "examples": {
+      "easy": "a big sneeze"
+     }
+    },
+    {
+     "word": "cough",
+     "uzb": "yo‘tal",
+     "pronunciation": "[kof]",
+     "examples": {
+      "easy": "a bad cough"
+     }
+    },
+    {
+     "word": "echo",
+     "uzb": "aks sado",
+     "pronunciation": "[ekou]",
+     "examples": {
+      "easy": "a loud echo"
+     }
+    },
+    {
+     "word": "splash",
+     "uzb": "shalop etmoq",
+     "pronunciation": "[splesh]",
+     "examples": {
+      "easy": "a big splash"
+     }
+    },
+    {
+     "word": "chirp",
+     "uzb": "chirqillamoq",
+     "pronunciation": "[cheep]",
+     "examples": {
+      "easy": "Birds chirp."
+     }
+    },
+    {
+     "word": "hum",
+     "uzb": "g‘ingillab kuylamoq",
+     "pronunciation": "[ham]",
+     "examples": {
+      "easy": "hum a song"
+     }
+    },
+    {
+     "word": "thunder",
+     "uzb": "momaqaldiroq",
+     "pronunciation": "[thande]",
+     "examples": {
+      "easy": "loud thunder"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-86",
+   "name": "Lesson 86 - The Food Train",
+   "words": [
+    {
+     "word": "bake",
+     "uzb": "yopmoq (non)",
+     "pronunciation": "[beyk]",
+     "examples": {
+      "easy": "bake a cake"
+     }
+    },
+    {
+     "word": "salt",
+     "uzb": "tuz",
+     "pronunciation": "[soolt]",
+     "examples": {
+      "easy": "a little salt"
+     }
+    },
+    {
+     "word": "bakery",
+     "uzb": "novvoyxona",
+     "pronunciation": "[beykeri]",
+     "examples": {
+      "easy": "a new bakery"
+     }
+    },
+    {
+     "word": "loaf",
+     "uzb": "buxanka non",
+     "pronunciation": "[louf]",
+     "examples": {
+      "easy": "a warm loaf"
+     }
+    },
+    {
+     "word": "crust",
+     "uzb": "non qobig‘i",
+     "pronunciation": "[krast]",
+     "examples": {
+      "easy": "a brown crust"
+     }
+    },
+    {
+     "word": "croissant",
+     "uzb": "kruassan",
+     "pronunciation": "[kwason]",
+     "examples": {
+      "easy": "a fresh croissant"
+     }
+    },
+    {
+     "word": "pretzel",
+     "uzb": "pretsel",
+     "pronunciation": "[pretsl]",
+     "examples": {
+      "easy": "a salty pretzel"
+     }
+    },
+    {
+     "word": "pastry",
+     "uzb": "pishiriq",
+     "pronunciation": "[peystri]",
+     "examples": {
+      "easy": "a sweet pastry"
+     }
+    },
+    {
+     "word": "coin",
+     "uzb": "tanga",
+     "pronunciation": "[koyn]",
+     "examples": {
+      "easy": "a gold coin"
+     }
+    },
+    {
+     "word": "purse",
+     "uzb": "karmon",
+     "pronunciation": "[pees]",
+     "examples": {
+      "easy": "Mum’s purse"
+     }
+    },
+    {
+     "word": "banknote",
+     "uzb": "qog‘oz pul",
+     "pronunciation": "[benknout]",
+     "examples": {
+      "easy": "a new banknote"
+     }
+    },
+    {
+     "word": "receipt",
+     "uzb": "chek",
+     "pronunciation": "[risiit]",
+     "examples": {
+      "easy": "a shop receipt"
+     }
+    },
+    {
+     "word": "till",
+     "uzb": "kassa",
+     "pronunciation": "[til]",
+     "examples": {
+      "easy": "the shop till"
+     }
+    },
+    {
+     "word": "wallet",
+     "uzb": "hamyon",
+     "pronunciation": "[wolit]",
+     "examples": {
+      "easy": "Dad’s wallet"
+     }
+    },
+    {
+     "word": "extra",
+     "uzb": "ortiqcha",
+     "pronunciation": "[ekstre]",
+     "examples": {
+      "easy": "an extra coin"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-87",
+   "name": "Lesson 87 - Where Does Fruit Grow?",
+   "words": [
+    {
+     "word": "pineapple",
+     "uzb": "ananas",
+     "pronunciation": "[paynepl]",
+     "examples": {
+      "easy": "a sweet pineapple"
+     }
+    },
+    {
+     "word": "ground",
+     "uzb": "yer, tuproq",
+     "pronunciation": "[graund]",
+     "examples": {
+      "easy": "on the ground"
+     }
+    },
+    {
+     "word": "spade",
+     "uzb": "belkurak",
+     "pronunciation": "[speyd]",
+     "examples": {
+      "easy": "a garden spade"
+     }
+    },
+    {
+     "word": "place",
+     "uzb": "joy",
+     "pronunciation": "[pleys]",
+     "examples": {
+      "easy": "a warm place"
+     }
+    },
+    {
+     "word": "country",
+     "uzb": "mamlakat",
+     "pronunciation": "[kantri]",
+     "examples": {
+      "easy": "a hot country"
+     }
+    },
+    {
+     "word": "thermometer",
+     "uzb": "termometr",
+     "pronunciation": "[themomite]",
+     "examples": {
+      "easy": "read the thermometer"
+     }
+    },
+    {
+     "word": "orchard",
+     "uzb": "mevazor",
+     "pronunciation": "[oochid]",
+     "examples": {
+      "easy": "an apple orchard"
+     }
+    },
+    {
+     "word": "ripe",
+     "uzb": "pishgan",
+     "pronunciation": "[rayp]",
+     "examples": {
+      "easy": "ripe grapes"
+     }
+    },
+    {
+     "word": "juicy",
+     "uzb": "sersuv",
+     "pronunciation": "[juusi]",
+     "examples": {
+      "easy": "a juicy peach"
+     }
+    },
+    {
+     "word": "sunlight",
+     "uzb": "quyosh nuri",
+     "pronunciation": "[sanlayt]",
+     "examples": {
+      "easy": "warm sunlight"
+     }
+    },
+    {
+     "word": "coconut",
+     "uzb": "kokos",
+     "pronunciation": "[koukenat]",
+     "examples": {
+      "easy": "a big coconut"
+     }
+    },
+    {
+     "word": "pomegranate",
+     "uzb": "anor",
+     "pronunciation": "[pomigrenit]",
+     "examples": {
+      "easy": "a red pomegranate"
+     }
+    },
+    {
+     "word": "raspberry",
+     "uzb": "malina",
+     "pronunciation": "[raazberi]",
+     "examples": {
+      "easy": "a sweet raspberry"
+     }
+    },
+    {
+     "word": "blueberry",
+     "uzb": "ko‘k rezavor",
+     "pronunciation": "[bluuberi]",
+     "examples": {
+      "easy": "a small blueberry"
+     }
+    },
+    {
+     "word": "bunch",
+     "uzb": "bosh, dasta",
+     "pronunciation": "[banch]",
+     "examples": {
+      "easy": "a bunch of bananas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-88",
+   "name": "Lesson 88 - Keep Clean",
+   "words": [
+    {
+     "word": "pick",
+     "uzb": "termoq",
+     "pronunciation": "[pik]",
+     "examples": {
+      "easy": "pick an apple"
+     }
+    },
+    {
+     "word": "germs",
+     "uzb": "mikroblar",
+     "pronunciation": "[jeemz]",
+     "examples": {
+      "easy": "wash off germs"
+     }
+    },
+    {
+     "word": "tissue",
+     "uzb": "qog‘oz salfetka",
+     "pronunciation": "[tishuu]",
+     "examples": {
+      "easy": "a clean tissue"
+     }
+    },
+    {
+     "word": "rinse",
+     "uzb": "chaymoq",
+     "pronunciation": "[rins]",
+     "examples": {
+      "easy": "rinse your cup"
+     }
+    },
+    {
+     "word": "scrub",
+     "uzb": "ishqalab yuvmoq",
+     "pronunciation": "[skrab]",
+     "examples": {
+      "easy": "scrub the pan"
+     }
+    },
+    {
+     "word": "laundry",
+     "uzb": "kir yuvish",
+     "pronunciation": "[loondri]",
+     "examples": {
+      "easy": "dirty laundry"
+     }
+    },
+    {
+     "word": "dentist",
+     "uzb": "tish shifokori",
+     "pronunciation": "[dentist]",
+     "examples": {
+      "easy": "a kind dentist"
+     }
+    },
+    {
+     "word": "sweep",
+     "uzb": "supurmoq",
+     "pronunciation": "[swiip]",
+     "examples": {
+      "easy": "sweep the floor"
+     }
+    },
+    {
+     "word": "mop",
+     "uzb": "shvabra",
+     "pronunciation": "[mop]",
+     "examples": {
+      "easy": "a wet mop"
+     }
+    },
+    {
+     "word": "dust",
+     "uzb": "chang",
+     "pronunciation": "[dast]",
+     "examples": {
+      "easy": "dust on the shelf"
+     }
+    },
+    {
+     "word": "polish",
+     "uzb": "artib yaltiratmoq",
+     "pronunciation": "[polish]",
+     "examples": {
+      "easy": "polish your shoes"
+     }
+    },
+    {
+     "word": "dustbin",
+     "uzb": "axlat qutisi",
+     "pronunciation": "[dastbin]",
+     "examples": {
+      "easy": "a green dustbin"
+     }
+    },
+    {
+     "word": "lunchbox",
+     "uzb": "ovqat qutisi",
+     "pronunciation": "[lanchboks]",
+     "examples": {
+      "easy": "my blue lunchbox"
+     }
+    },
+    {
+     "word": "waste",
+     "uzb": "chiqindi",
+     "pronunciation": "[weyst]",
+     "examples": {
+      "easy": "less waste"
+     }
+    },
+    {
+     "word": "soapy",
+     "uzb": "sovunli",
+     "pronunciation": "[soupi]",
+     "examples": {
+      "easy": "soapy water"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-89",
+   "name": "Lesson 89 - Review - Units 9–12",
+   "words": [
+    {
+     "word": "radio",
+     "uzb": "radio",
+     "pronunciation": "[reydiou]",
+     "examples": {
+      "easy": "an old radio"
+     }
+    },
+    {
+     "word": "newspaper",
+     "uzb": "gazeta",
+     "pronunciation": "[nyuuzpeype]",
+     "examples": {
+      "easy": "read a newspaper"
+     }
+    },
+    {
+     "word": "magazine",
+     "uzb": "jurnal",
+     "pronunciation": "[megeziin]",
+     "examples": {
+      "easy": "a kids’ magazine"
+     }
+    },
+    {
+     "word": "diary",
+     "uzb": "kundalik",
+     "pronunciation": "[dayeri]",
+     "examples": {
+      "easy": "my diary"
+     }
+    },
+    {
+     "word": "envelope",
+     "uzb": "konvert",
+     "pronunciation": "[enveloup]",
+     "examples": {
+      "easy": "a white envelope"
+     }
+    },
+    {
+     "word": "postcard",
+     "uzb": "otkritka",
+     "pronunciation": "[poustkaad]",
+     "examples": {
+      "easy": "a nice postcard"
+     }
+    },
+    {
+     "word": "stamp",
+     "uzb": "pochta markasi",
+     "pronunciation": "[stemp]",
+     "examples": {
+      "easy": "a small stamp"
+     }
+    },
+    {
+     "word": "postman",
+     "uzb": "pochtachi",
+     "pronunciation": "[poustmen]",
+     "examples": {
+      "easy": "a friendly postman"
+     }
+    },
+    {
+     "word": "kangaroo",
+     "uzb": "kenguru",
+     "pronunciation": "[kengeruu]",
+     "examples": {
+      "easy": "a jumping kangaroo"
+     }
+    },
+    {
+     "word": "panda",
+     "uzb": "panda",
+     "pronunciation": "[pende]",
+     "examples": {
+      "easy": "a sleepy panda"
+     }
+    },
+    {
+     "word": "koala",
+     "uzb": "koala",
+     "pronunciation": "[kouaale]",
+     "examples": {
+      "easy": "a grey koala"
+     }
+    },
+    {
+     "word": "leopard",
+     "uzb": "qoplon",
+     "pronunciation": "[leped]",
+     "examples": {
+      "easy": "a fast leopard"
+     }
+    },
+    {
+     "word": "gorilla",
+     "uzb": "gorilla",
+     "pronunciation": "[gerile]",
+     "examples": {
+      "easy": "a strong gorilla"
+     }
+    },
+    {
+     "word": "rhino",
+     "uzb": "karkidon",
+     "pronunciation": "[raynou]",
+     "examples": {
+      "easy": "a heavy rhino"
+     }
+    },
+    {
+     "word": "ostrich",
+     "uzb": "tuyaqush",
+     "pronunciation": "[ostrich]",
+     "examples": {
+      "easy": "a tall ostrich"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-90",
+   "name": "Lesson 90 - Review Game - Units 9–12",
+   "words": [
+    {
+     "word": "lucky",
+     "uzb": "omadli",
+     "pronunciation": "[laki]",
+     "examples": {
+      "easy": "my lucky day"
+     }
+    },
+    {
+     "word": "forwards",
+     "uzb": "oldinga",
+     "pronunciation": "[foowedz]",
+     "examples": {
+      "easy": "Go forwards."
+     }
+    },
+    {
+     "word": "backwards",
+     "uzb": "orqaga",
+     "pronunciation": "[bekwedz]",
+     "examples": {
+      "easy": "Go backwards."
+     }
+    },
+    {
+     "word": "jigsaw",
+     "uzb": "pazl",
+     "pronunciation": "[jigsoo]",
+     "examples": {
+      "easy": "a big jigsaw"
+     }
+    },
+    {
+     "word": "dominoes",
+     "uzb": "domino",
+     "pronunciation": "[dominouz]",
+     "examples": {
+      "easy": "play dominoes"
+     }
+    },
+    {
+     "word": "chessboard",
+     "uzb": "shaxmat taxtasi",
+     "pronunciation": "[chesbood]",
+     "examples": {
+      "easy": "on the chessboard"
+     }
+    },
+    {
+     "word": "bowling",
+     "uzb": "bouling",
+     "pronunciation": "[bouling]",
+     "examples": {
+      "easy": "go bowling"
+     }
+    },
+    {
+     "word": "hockey",
+     "uzb": "xokkey",
+     "pronunciation": "[hoki]",
+     "examples": {
+      "easy": "play hockey"
+     }
+    },
+    {
+     "word": "baseball",
+     "uzb": "beysbol",
+     "pronunciation": "[beysbool]",
+     "examples": {
+      "easy": "play baseball"
+     }
+    },
+    {
+     "word": "golf",
+     "uzb": "golf",
+     "pronunciation": "[golf]",
+     "examples": {
+      "easy": "play golf"
+     }
+    },
+    {
+     "word": "table tennis",
+     "uzb": "stol tennisi",
+     "pronunciation": "[teybl tenis]",
+     "examples": {
+      "easy": "play table tennis"
+     }
+    },
+    {
+     "word": "tortoise",
+     "uzb": "toshbaqa",
+     "pronunciation": "[tootes]",
+     "examples": {
+      "easy": "a slow tortoise"
+     }
+    },
+    {
+     "word": "weigh",
+     "uzb": "tarozida tortmoq",
+     "pronunciation": "[wey]",
+     "examples": {
+      "easy": "weigh the bag"
+     }
+    },
+    {
+     "word": "spare",
+     "uzb": "zaxira",
+     "pronunciation": "[speer]",
+     "examples": {
+      "easy": "a spare key"
+     }
+    },
+    {
+     "word": "finish line",
+     "uzb": "marra",
+     "pronunciation": "[finish layn]",
+     "examples": {
+      "easy": "the finish line"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-91",
+   "name": "Lesson 91 - Hello Again!",
+   "words": [
+    {
+     "word": "welcome",
+     "uzb": "xush kelibsiz",
+     "pronunciation": "[welkem]",
+     "examples": {
+      "easy": "Welcome to class!"
+     }
+    },
+    {
+     "word": "grandparents",
+     "uzb": "buva va buvi",
+     "pronunciation": "[grenpeerents]",
+     "examples": {
+      "easy": "my grandparents"
+     }
+    },
+    {
+     "word": "countryside",
+     "uzb": "qishloq joy",
+     "pronunciation": "[kantrisayd]",
+     "examples": {
+      "easy": "the green countryside"
+     }
+    },
+    {
+     "word": "meadow",
+     "uzb": "o‘tloq",
+     "pronunciation": "[medou]",
+     "examples": {
+      "easy": "a green meadow"
+     }
+    },
+    {
+     "word": "valley",
+     "uzb": "vodiy",
+     "pronunciation": "[veli]",
+     "examples": {
+      "easy": "a deep valley"
+     }
+    },
+    {
+     "word": "lawn",
+     "uzb": "maysazor",
+     "pronunciation": "[loon]",
+     "examples": {
+      "easy": "a green lawn"
+     }
+    },
+    {
+     "word": "mansion",
+     "uzb": "qasrdek uy",
+     "pronunciation": "[menshn]",
+     "examples": {
+      "easy": "a big mansion"
+     }
+    },
+    {
+     "word": "stream",
+     "uzb": "soy",
+     "pronunciation": "[striim]",
+     "examples": {
+      "easy": "a cold stream"
+     }
+    },
+    {
+     "word": "waistcoat",
+     "uzb": "nimcha",
+     "pronunciation": "[weystkout]",
+     "examples": {
+      "easy": "a red waistcoat"
+     }
+    },
+    {
+     "word": "cardigan",
+     "uzb": "tugmali kofta",
+     "pronunciation": "[kaadigen]",
+     "examples": {
+      "easy": "a blue cardigan"
+     }
+    },
+    {
+     "word": "label",
+     "uzb": "yorliq",
+     "pronunciation": "[leybl]",
+     "examples": {
+      "easy": "a name label"
+     }
+    },
+    {
+     "word": "introduce",
+     "uzb": "tanishtirmoq",
+     "pronunciation": "[intredyuus]",
+     "examples": {
+      "easy": "introduce a friend"
+     }
+    },
+    {
+     "word": "adult",
+     "uzb": "katta yoshli odam",
+     "pronunciation": "[edalt]",
+     "examples": {
+      "easy": "Ask an adult."
+     }
+    },
+    {
+     "word": "toddler",
+     "uzb": "kichkintoy",
+     "pronunciation": "[todle]",
+     "examples": {
+      "easy": "a happy toddler"
+     }
+    },
+    {
+     "word": "teenager",
+     "uzb": "o‘smir",
+     "pronunciation": "[tiineyje]",
+     "examples": {
+      "easy": "a tall teenager"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-92",
+   "name": "Lesson 92 - Who’s Who?",
+   "words": [
+    {
+     "word": "zero",
+     "uzb": "nol",
+     "pronunciation": "[zierou]",
+     "examples": {
+      "easy": "number zero"
+     }
+    },
+    {
+     "word": "plus",
+     "uzb": "qo‘shuv, plyus",
+     "pronunciation": "[plas]",
+     "examples": {
+      "easy": "two plus one"
+     }
+    },
+    {
+     "word": "equals",
+     "uzb": "teng",
+     "pronunciation": "[iikwelz]",
+     "examples": {
+      "easy": "It equals ten."
+     }
+    },
+    {
+     "word": "sum",
+     "uzb": "yig‘indi",
+     "pronunciation": "[sam]",
+     "examples": {
+      "easy": "an easy sum"
+     }
+    },
+    {
+     "word": "total",
+     "uzb": "jami",
+     "pronunciation": "[toutl]",
+     "examples": {
+      "easy": "the total"
+     }
+    },
+    {
+     "word": "maths",
+     "uzb": "matematika",
+     "pronunciation": "[meths]",
+     "examples": {
+      "easy": "a maths lesson"
+     }
+    },
+    {
+     "word": "digit",
+     "uzb": "raqam",
+     "pronunciation": "[dijit]",
+     "examples": {
+      "easy": "the first digit"
+     }
+    },
+    {
+     "word": "left",
+     "uzb": "chap",
+     "pronunciation": "[left]",
+     "examples": {
+      "easy": "Turn left."
+     }
+    },
+    {
+     "word": "bottom",
+     "uzb": "past, ost",
+     "pronunciation": "[botem]",
+     "examples": {
+      "easy": "at the bottom"
+     }
+    },
+    {
+     "word": "corner",
+     "uzb": "burchak",
+     "pronunciation": "[koone]",
+     "examples": {
+      "easy": "in the corner"
+     }
+    },
+    {
+     "word": "raise",
+     "uzb": "ko‘tarmoq",
+     "pronunciation": "[reyz]",
+     "examples": {
+      "easy": "raise your hand"
+     }
+    },
+    {
+     "word": "muscle",
+     "uzb": "mushak",
+     "pronunciation": "[masl]",
+     "examples": {
+      "easy": "a strong muscle"
+     }
+    },
+    {
+     "word": "badge",
+     "uzb": "ko‘krak nishoni",
+     "pronunciation": "[bej]",
+     "examples": {
+      "easy": "a name badge"
+     }
+    },
+    {
+     "word": "solve",
+     "uzb": "yechmoq",
+     "pronunciation": "[solv]",
+     "examples": {
+      "easy": "solve the puzzle"
+     }
+    },
+    {
+     "word": "nickname",
+     "uzb": "laqab",
+     "pronunciation": "[nikneym]",
+     "examples": {
+      "easy": "my nickname"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-93",
+   "name": "Lesson 93 - The Alphabet",
+   "words": [
+    {
+     "word": "capital",
+     "uzb": "bosh harf",
+     "pronunciation": "[kepitl]",
+     "examples": {
+      "easy": "a capital letter"
+     }
+    },
+    {
+     "word": "consonant",
+     "uzb": "undosh",
+     "pronunciation": "[konsenent]",
+     "examples": {
+      "easy": "B is a consonant."
+     }
+    },
+    {
+     "word": "roller",
+     "uzb": "valik",
+     "pronunciation": "[roule]",
+     "examples": {
+      "easy": "a paint roller"
+     }
+    },
+    {
+     "word": "drip",
+     "uzb": "tomchilamoq",
+     "pronunciation": "[drip]",
+     "examples": {
+      "easy": "Paint can drip."
+     }
+    },
+    {
+     "word": "spill",
+     "uzb": "to‘kib yubormoq",
+     "pronunciation": "[spil]",
+     "examples": {
+      "easy": "Don’t spill it."
+     }
+    },
+    {
+     "word": "footprint",
+     "uzb": "oyoq izi",
+     "pronunciation": "[futprint]",
+     "examples": {
+      "easy": "a small footprint"
+     }
+    },
+    {
+     "word": "colourful",
+     "uzb": "rang-barang",
+     "pronunciation": "[kaleful]",
+     "examples": {
+      "easy": "a colourful kite"
+     }
+    },
+    {
+     "word": "bright",
+     "uzb": "yorqin",
+     "pronunciation": "[brayt]",
+     "examples": {
+      "easy": "a bright colour"
+     }
+    },
+    {
+     "word": "pale",
+     "uzb": "och, rangsiz",
+     "pronunciation": "[peyl]",
+     "examples": {
+      "easy": "pale blue"
+     }
+    },
+    {
+     "word": "outline",
+     "uzb": "kontur",
+     "pronunciation": "[autlayn]",
+     "examples": {
+      "easy": "draw the outline"
+     }
+    },
+    {
+     "word": "rhyme",
+     "uzb": "qofiya",
+     "pronunciation": "[raym]",
+     "examples": {
+      "easy": "a funny rhyme"
+     }
+    },
+    {
+     "word": "decorate",
+     "uzb": "bezamoq",
+     "pronunciation": "[dekereyt]",
+     "examples": {
+      "easy": "decorate the room"
+     }
+    },
+    {
+     "word": "crest",
+     "uzb": "toj, kokil",
+     "pronunciation": "[krest]",
+     "examples": {
+      "easy": "a red crest"
+     }
+    },
+    {
+     "word": "syllable",
+     "uzb": "bo‘g‘in",
+     "pronunciation": "[silebl]",
+     "examples": {
+      "easy": "clap each syllable"
+     }
+    },
+    {
+     "word": "explain",
+     "uzb": "tushuntirmoq",
+     "pronunciation": "[ikspleyn]",
+     "examples": {
+      "easy": "Please explain it."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-94",
+   "name": "Lesson 94 - Spell the Colours",
+   "words": [
+    {
+     "word": "address",
+     "uzb": "manzil",
+     "pronunciation": "[edres]",
+     "examples": {
+      "easy": "my home address"
+     }
+    },
+    {
+     "word": "title",
+     "uzb": "sarlavha",
+     "pronunciation": "[taytl]",
+     "examples": {
+      "easy": "the book title"
+     }
+    },
+    {
+     "word": "exam",
+     "uzb": "imtihon",
+     "pronunciation": "[igzem]",
+     "examples": {
+      "easy": "an English exam"
+     }
+    },
+    {
+     "word": "classmate",
+     "uzb": "sinfdosh",
+     "pronunciation": "[klaasmeyt]",
+     "examples": {
+      "easy": "my new classmate"
+     }
+    },
+    {
+     "word": "list",
+     "uzb": "ro‘yxat",
+     "pronunciation": "[list]",
+     "examples": {
+      "easy": "a long list"
+     }
+    },
+    {
+     "word": "pile",
+     "uzb": "uyum",
+     "pronunciation": "[payl]",
+     "examples": {
+      "easy": "a pile of books"
+     }
+    },
+    {
+     "word": "sort",
+     "uzb": "saralamoq",
+     "pronunciation": "[soot]",
+     "examples": {
+      "easy": "sort the cards"
+     }
+    },
+    {
+     "word": "last",
+     "uzb": "oxirgi",
+     "pronunciation": "[laast]",
+     "examples": {
+      "easy": "the last page"
+     }
+    },
+    {
+     "word": "spray",
+     "uzb": "purkamoq",
+     "pronunciation": "[sprey]",
+     "examples": {
+      "easy": "spray the paint"
+     }
+    },
+    {
+     "word": "lean",
+     "uzb": "suyanmoq",
+     "pronunciation": "[liin]",
+     "examples": {
+      "easy": "lean on the wall"
+     }
+    },
+    {
+     "word": "blank",
+     "uzb": "bo‘sh",
+     "pronunciation": "[blenk]",
+     "examples": {
+      "easy": "a blank page"
+     }
+    },
+    {
+     "word": "bunting",
+     "uzb": "bayroqchalar",
+     "pronunciation": "[banting]",
+     "examples": {
+      "easy": "party bunting"
+     }
+    },
+    {
+     "word": "turquoise",
+     "uzb": "feruza rang",
+     "pronunciation": "[teekwoyz]",
+     "examples": {
+      "easy": "a turquoise sea"
+     }
+    },
+    {
+     "word": "silver",
+     "uzb": "kumush rang",
+     "pronunciation": "[silve]",
+     "examples": {
+      "easy": "a silver star"
+     }
+    },
+    {
+     "word": "trail",
+     "uzb": "iz, so‘qmoq",
+     "pronunciation": "[treyl]",
+     "examples": {
+      "easy": "a garden trail"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-95",
+   "name": "Lesson 95 - Sounds and Spelling - WH",
+   "words": [
+    {
+     "word": "whale",
+     "uzb": "kit",
+     "pronunciation": "[weyl]",
+     "examples": {
+      "easy": "a big whale"
+     }
+    },
+    {
+     "word": "whisper",
+     "uzb": "shivirlamoq",
+     "pronunciation": "[wispe]",
+     "examples": {
+      "easy": "Please whisper."
+     }
+    },
+    {
+     "word": "whistle",
+     "uzb": "hushtak",
+     "pronunciation": "[wisl]",
+     "examples": {
+      "easy": "blow a whistle"
+     }
+    },
+    {
+     "word": "wrong",
+     "uzb": "noto‘g‘ri",
+     "pronunciation": "[rong]",
+     "examples": {
+      "easy": "a wrong answer"
+     }
+    },
+    {
+     "word": "blowhole",
+     "uzb": "kitning nafas teshigi",
+     "pronunciation": "[blouhoul]",
+     "examples": {
+      "easy": "a whale’s blowhole"
+     }
+    },
+    {
+     "word": "flipper",
+     "uzb": "suzgich",
+     "pronunciation": "[flipe]",
+     "examples": {
+      "easy": "a dolphin’s flipper"
+     }
+    },
+    {
+     "word": "which",
+     "uzb": "qaysi",
+     "pronunciation": "[wich]",
+     "examples": {
+      "easy": "Which one?"
+     }
+    },
+    {
+     "word": "strap",
+     "uzb": "tasma",
+     "pronunciation": "[strep]",
+     "examples": {
+      "easy": "a watch strap"
+     }
+    },
+    {
+     "word": "tile",
+     "uzb": "kafel",
+     "pronunciation": "[tayl]",
+     "examples": {
+      "easy": "a blue tile"
+     }
+    },
+    {
+     "word": "duvet",
+     "uzb": "ko‘rpa",
+     "pronunciation": "[duuvey]",
+     "examples": {
+      "easy": "a warm duvet"
+     }
+    },
+    {
+     "word": "wheat",
+     "uzb": "bug‘doy",
+     "pronunciation": "[wiit]",
+     "examples": {
+      "easy": "a field of wheat"
+     }
+    },
+    {
+     "word": "whisk",
+     "uzb": "ko‘pirtirgich",
+     "pronunciation": "[wisk]",
+     "examples": {
+      "easy": "an egg whisk"
+     }
+    },
+    {
+     "word": "search",
+     "uzb": "qidirmoq",
+     "pronunciation": "[seech]",
+     "examples": {
+      "easy": "search for a word"
+     }
+    },
+    {
+     "word": "why",
+     "uzb": "nega",
+     "pronunciation": "[way]",
+     "examples": {
+      "easy": "Why is he sad?"
+     }
+    },
+    {
+     "word": "wheelbarrow",
+     "uzb": "zambilg‘altak",
+     "pronunciation": "[wiilberou]",
+     "examples": {
+      "easy": "a garden wheelbarrow"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-96",
+   "name": "Lesson 96 - Story and Review - Can You Spell It?",
+   "words": [
+    {
+     "word": "learn",
+     "uzb": "o‘rganmoq",
+     "pronunciation": "[leen]",
+     "examples": {
+      "easy": "learn new words"
+     }
+    },
+    {
+     "word": "know",
+     "uzb": "bilmoq",
+     "pronunciation": "[nou]",
+     "examples": {
+      "easy": "I know it!"
+     }
+    },
+    {
+     "word": "lesson",
+     "uzb": "dars",
+     "pronunciation": "[lesn]",
+     "examples": {
+      "easy": "an English lesson"
+     }
+    },
+    {
+     "word": "polite",
+     "uzb": "odobli",
+     "pronunciation": "[pelayt]",
+     "examples": {
+      "easy": "a polite boy"
+     }
+    },
+    {
+     "word": "delicious",
+     "uzb": "juda mazali",
+     "pronunciation": "[dilishes]",
+     "examples": {
+      "easy": "delicious food"
+     }
+    },
+    {
+     "word": "shocked",
+     "uzb": "hayratda",
+     "pronunciation": "[shokt]",
+     "examples": {
+      "easy": "I’m shocked!"
+     }
+    },
+    {
+     "word": "progress",
+     "uzb": "olg‘a siljish",
+     "pronunciation": "[prougres]",
+     "examples": {
+      "easy": "good progress"
+     }
+    },
+    {
+     "word": "unit",
+     "uzb": "bo‘lim",
+     "pronunciation": "[yuunit]",
+     "examples": {
+      "easy": "a new unit"
+     }
+    },
+    {
+     "word": "speed",
+     "uzb": "tezlik",
+     "pronunciation": "[spiid]",
+     "examples": {
+      "easy": "top speed"
+     }
+    },
+    {
+     "word": "knob",
+     "uzb": "eshik tutqichi",
+     "pronunciation": "[nob]",
+     "examples": {
+      "easy": "a door knob"
+     }
+    },
+    {
+     "word": "apologise",
+     "uzb": "uzr so‘ramoq",
+     "pronunciation": "[epolejayz]",
+     "examples": {
+      "easy": "apologise to a friend"
+     }
+    },
+    {
+     "word": "honest",
+     "uzb": "halol, rostgo‘y",
+     "pronunciation": "[onist]",
+     "examples": {
+      "easy": "an honest girl"
+     }
+    },
+    {
+     "word": "joke",
+     "uzb": "hazil",
+     "pronunciation": "[jouk]",
+     "examples": {
+      "easy": "a funny joke"
+     }
+    },
+    {
+     "word": "crow",
+     "uzb": "qarg‘a",
+     "pronunciation": "[krou]",
+     "examples": {
+      "easy": "a black crow"
+     }
+    },
+    {
+     "word": "pebble",
+     "uzb": "mayda tosh",
+     "pronunciation": "[pebl]",
+     "examples": {
+      "easy": "a small pebble"
+     }
+    }
+   ]
+  }
+ ]
+}

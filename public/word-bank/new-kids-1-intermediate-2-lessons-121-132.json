@@ -1,0 +1,1518 @@
+{
+ "level": "New Kids 1 · Intermediate 2",
+ "source": "Kids 1 - all materials / Intermediate 2 - Student Book.pdf (New Words pages)",
+ "units": [
+  {
+   "id": "new-kids-1-lesson-121",
+   "name": "Lesson 121 - Meet My Family",
+   "words": [
+    {
+     "word": "pushchair",
+     "uzb": "bolalar aravachasi",
+     "pronunciation": "[pushchee]",
+     "examples": {
+      "easy": "push the pushchair"
+     }
+    },
+    {
+     "word": "newborn",
+     "uzb": "yangi tug‘ilgan chaqaloq",
+     "pronunciation": "[nyuubon]",
+     "examples": {
+      "easy": "a newborn baby"
+     }
+    },
+    {
+     "word": "elderly",
+     "uzb": "keksa",
+     "pronunciation": "[eldeli]",
+     "examples": {
+      "easy": "an elderly man"
+     }
+    },
+    {
+     "word": "bald",
+     "uzb": "kal",
+     "pronunciation": "[boold]",
+     "examples": {
+      "easy": "He is bald."
+     }
+    },
+    {
+     "word": "twins",
+     "uzb": "egizaklar",
+     "pronunciation": "[twinz]",
+     "examples": {
+      "easy": "They are twins."
+     }
+    },
+    {
+     "word": "siblings",
+     "uzb": "aka-uka, opa-singillar",
+     "pronunciation": "[siblingz]",
+     "examples": {
+      "easy": "two siblings"
+     }
+    },
+    {
+     "word": "relative",
+     "uzb": "qarindosh",
+     "pronunciation": "[reletiv]",
+     "examples": {
+      "easy": "my relative"
+     }
+    },
+    {
+     "word": "photo album",
+     "uzb": "rasm albomi",
+     "pronunciation": "[foutou elbem]",
+     "examples": {
+      "easy": "a family photo album"
+     }
+    },
+    {
+     "word": "older",
+     "uzb": "kattaroq",
+     "pronunciation": "[oulde]",
+     "examples": {
+      "easy": "my older brother"
+     }
+    },
+    {
+     "word": "younger",
+     "uzb": "kichikroq",
+     "pronunciation": "[yange]",
+     "examples": {
+      "easy": "my younger sister"
+     }
+    },
+    {
+     "word": "look like",
+     "uzb": "o‘xshamoq",
+     "pronunciation": "[luk layk]",
+     "examples": {
+      "easy": "I look like my dad."
+     }
+    },
+    {
+     "word": "brain",
+     "uzb": "miya",
+     "pronunciation": "[breyn]",
+     "examples": {
+      "easy": "a clever brain"
+     }
+    },
+    {
+     "word": "skull",
+     "uzb": "bosh suyagi",
+     "pronunciation": "[skal]",
+     "examples": {
+      "easy": "a hard skull"
+     }
+    },
+    {
+     "word": "spine",
+     "uzb": "umurtqa",
+     "pronunciation": "[spayn]",
+     "examples": {
+      "easy": "a straight spine"
+     }
+    },
+    {
+     "word": "hip",
+     "uzb": "son (tana a’zosi)",
+     "pronunciation": "[hip]",
+     "examples": {
+      "easy": "Hand on your hip."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-122",
+   "name": "Lesson 122 - Our Family Tree",
+   "words": [
+    {
+     "word": "wife",
+     "uzb": "xotin",
+     "pronunciation": "[wayf]",
+     "examples": {
+      "easy": "his wife"
+     }
+    },
+    {
+     "word": "husband",
+     "uzb": "er",
+     "pronunciation": "[hazbend]",
+     "examples": {
+      "easy": "her husband"
+     }
+    },
+    {
+     "word": "nephew",
+     "uzb": "jiyan (o‘g‘il)",
+     "pronunciation": "[nefyuu]",
+     "examples": {
+      "easy": "my aunt’s nephew"
+     }
+    },
+    {
+     "word": "niece",
+     "uzb": "jiyan (qiz)",
+     "pronunciation": "[niis]",
+     "examples": {
+      "easy": "my uncle’s niece"
+     }
+    },
+    {
+     "word": "grandson",
+     "uzb": "nevara (o‘g‘il)",
+     "pronunciation": "[grensan]",
+     "examples": {
+      "easy": "her grandson"
+     }
+    },
+    {
+     "word": "granddaughter",
+     "uzb": "nevara (qiz)",
+     "pronunciation": "[grendoote]",
+     "examples": {
+      "easy": "his granddaughter"
+     }
+    },
+    {
+     "word": "married",
+     "uzb": "turmush qurgan",
+     "pronunciation": "[merid]",
+     "examples": {
+      "easy": "They are married."
+     }
+    },
+    {
+     "word": "only child",
+     "uzb": "yolg‘iz farzand",
+     "pronunciation": "[ounli chayld]",
+     "examples": {
+      "easy": "an only child"
+     }
+    },
+    {
+     "word": "generation",
+     "uzb": "avlod",
+     "pronunciation": "[jenereyshn]",
+     "examples": {
+      "easy": "a new generation"
+     }
+    },
+    {
+     "word": "youngest",
+     "uzb": "eng kichigi",
+     "pronunciation": "[yangest]",
+     "examples": {
+      "easy": "the youngest boy"
+     }
+    },
+    {
+     "word": "oldest",
+     "uzb": "eng kattasi",
+     "pronunciation": "[ouldest]",
+     "examples": {
+      "easy": "the oldest man"
+     }
+    },
+    {
+     "word": "troll",
+     "uzb": "trol",
+     "pronunciation": "[troul]",
+     "examples": {
+      "easy": "a green troll"
+     }
+    },
+    {
+     "word": "tooth",
+     "uzb": "tish",
+     "pronunciation": "[tuuth]",
+     "examples": {
+      "easy": "one white tooth"
+     }
+    },
+    {
+     "word": "sight",
+     "uzb": "ko‘rish",
+     "pronunciation": "[sayt]",
+     "examples": {
+      "easy": "good sight"
+     }
+    },
+    {
+     "word": "sound",
+     "uzb": "tovush",
+     "pronunciation": "[saund]",
+     "examples": {
+      "easy": "a loud sound"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-123",
+   "name": "Lesson 123 - What Are You Doing?",
+   "words": [
+    {
+     "word": "easel",
+     "uzb": "molbert",
+     "pronunciation": "[iizl]",
+     "examples": {
+      "easy": "paint on an easel"
+     }
+    },
+    {
+     "word": "chase",
+     "uzb": "quvmoq",
+     "pronunciation": "[cheys]",
+     "examples": {
+      "easy": "chase the cat"
+     }
+    },
+    {
+     "word": "balance",
+     "uzb": "muvozanat saqlamoq",
+     "pronunciation": "[belens]",
+     "examples": {
+      "easy": "balance on one leg"
+     }
+    },
+    {
+     "word": "nod",
+     "uzb": "bosh irg‘amoq",
+     "pronunciation": "[nod]",
+     "examples": {
+      "easy": "nod your head"
+     }
+    },
+    {
+     "word": "shake",
+     "uzb": "silkitmoq",
+     "pronunciation": "[sheyk]",
+     "examples": {
+      "easy": "shake hands"
+     }
+    },
+    {
+     "word": "stir",
+     "uzb": "aralashtirmoq",
+     "pronunciation": "[stöö]",
+     "examples": {
+      "easy": "stir the soup"
+     }
+    },
+    {
+     "word": "squeeze",
+     "uzb": "siqmoq",
+     "pronunciation": "[skwiiz]",
+     "examples": {
+      "easy": "squeeze a lemon"
+     }
+    },
+    {
+     "word": "scent",
+     "uzb": "xushbo‘y hid",
+     "pronunciation": "[sent]",
+     "examples": {
+      "easy": "a sweet scent"
+     }
+    },
+    {
+     "word": "lick",
+     "uzb": "yalamoq",
+     "pronunciation": "[lik]",
+     "examples": {
+      "easy": "lick the ice cream"
+     }
+    },
+    {
+     "word": "sip",
+     "uzb": "ho‘plamoq",
+     "pronunciation": "[sip]",
+     "examples": {
+      "easy": "sip hot tea"
+     }
+    },
+    {
+     "word": "swallow",
+     "uzb": "yutmoq",
+     "pronunciation": "[swolou]",
+     "examples": {
+      "easy": "swallow the water"
+     }
+    },
+    {
+     "word": "crunch",
+     "uzb": "qarsillatib yemoq",
+     "pronunciation": "[kranch]",
+     "examples": {
+      "easy": "crunch a carrot"
+     }
+    },
+    {
+     "word": "crumbs",
+     "uzb": "ushoqlar",
+     "pronunciation": "[kramz]",
+     "examples": {
+      "easy": "biscuit crumbs"
+     }
+    },
+    {
+     "word": "yucky",
+     "uzb": "bemaza",
+     "pronunciation": "[yaki]",
+     "examples": {
+      "easy": "It smells yucky."
+     }
+    },
+    {
+     "word": "paper towel",
+     "uzb": "qog‘oz sochiq",
+     "pronunciation": "[peype tauel]",
+     "examples": {
+      "easy": "a roll of paper towel"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-124",
+   "name": "Lesson 124 - My Grandpa Isn’t Walking",
+   "words": [
+    {
+     "word": "spinach",
+     "uzb": "ismaloq",
+     "pronunciation": "[spinich]",
+     "examples": {
+      "easy": "green spinach"
+     }
+    },
+    {
+     "word": "broccoli",
+     "uzb": "brokkoli",
+     "pronunciation": "[brokeli]",
+     "examples": {
+      "easy": "eat broccoli"
+     }
+    },
+    {
+     "word": "peas",
+     "uzb": "no‘xat (ko‘k)",
+     "pronunciation": "[piiz]",
+     "examples": {
+      "easy": "small green peas"
+     }
+    },
+    {
+     "word": "exercise",
+     "uzb": "mashq",
+     "pronunciation": "[eksesayz]",
+     "examples": {
+      "easy": "do exercise"
+     }
+    },
+    {
+     "word": "jogging",
+     "uzb": "sekin yugurish",
+     "pronunciation": "[joging]",
+     "examples": {
+      "easy": "go jogging"
+     }
+    },
+    {
+     "word": "stretch",
+     "uzb": "cho‘zilmoq",
+     "pronunciation": "[strech]",
+     "examples": {
+      "easy": "stretch your arms"
+     }
+    },
+    {
+     "word": "warm up",
+     "uzb": "badan qizdirmoq",
+     "pronunciation": "[woom ap]",
+     "examples": {
+      "easy": "warm up before sport"
+     }
+    },
+    {
+     "word": "sit-ups",
+     "uzb": "press mashqi",
+     "pronunciation": "[sit aps]",
+     "examples": {
+      "easy": "do ten sit-ups"
+     }
+    },
+    {
+     "word": "skipping rope",
+     "uzb": "arg‘amchi",
+     "pronunciation": "[skiping roup]",
+     "examples": {
+      "easy": "a long skipping rope"
+     }
+    },
+    {
+     "word": "swimming pool",
+     "uzb": "suzish havzasi",
+     "pronunciation": "[swiming puul]",
+     "examples": {
+      "easy": "a big swimming pool"
+     }
+    },
+    {
+     "word": "runner",
+     "uzb": "yuguruvchi",
+     "pronunciation": "[rane]",
+     "examples": {
+      "easy": "a fast runner"
+     }
+    },
+    {
+     "word": "teammate",
+     "uzb": "jamoadosh",
+     "pronunciation": "[tiimmeyt]",
+     "examples": {
+      "easy": "my teammate"
+     }
+    },
+    {
+     "word": "three times",
+     "uzb": "uch marta",
+     "pronunciation": "[thrii taymz]",
+     "examples": {
+      "easy": "Do it three times."
+     }
+    },
+    {
+     "word": "week",
+     "uzb": "hafta",
+     "pronunciation": "[wiik]",
+     "examples": {
+      "easy": "once a week"
+     }
+    },
+    {
+     "word": "picnic basket",
+     "uzb": "piknik savati",
+     "pronunciation": "[piknik baaskit]",
+     "examples": {
+      "easy": "a full picnic basket"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-125",
+   "name": "Lesson 125 - Sounds and Spelling - C, CK, K",
+   "words": [
+    {
+     "word": "coat",
+     "uzb": "palto",
+     "pronunciation": "[kout]",
+     "examples": {
+      "easy": "a cat in a coat"
+     }
+    },
+    {
+     "word": "cow",
+     "uzb": "sigir",
+     "pronunciation": "[kau]",
+     "examples": {
+      "easy": "a brown cow"
+     }
+    },
+    {
+     "word": "truck",
+     "uzb": "yuk mashinasi",
+     "pronunciation": "[trak]",
+     "examples": {
+      "easy": "a big truck"
+     }
+    },
+    {
+     "word": "hook",
+     "uzb": "ilgak",
+     "pronunciation": "[huk]",
+     "examples": {
+      "easy": "Put it on the hook."
+     }
+    },
+    {
+     "word": "vest",
+     "uzb": "nimcha",
+     "pronunciation": "[vest]",
+     "examples": {
+      "easy": "a blue vest"
+     }
+    },
+    {
+     "word": "sneak",
+     "uzb": "poylab yurmoq",
+     "pronunciation": "[sniik]",
+     "examples": {
+      "easy": "sneak into the kitchen"
+     }
+    },
+    {
+     "word": "escape",
+     "uzb": "qochib qutulmoq",
+     "pronunciation": "[iskeyp]",
+     "examples": {
+      "easy": "The cat can escape."
+     }
+    },
+    {
+     "word": "nap",
+     "uzb": "mizg‘ish",
+     "pronunciation": "[nep]",
+     "examples": {
+      "easy": "take a nap"
+     }
+    },
+    {
+     "word": "asleep",
+     "uzb": "uxlayotgan",
+     "pronunciation": "[esliip]",
+     "examples": {
+      "easy": "He is asleep."
+     }
+    },
+    {
+     "word": "awake",
+     "uzb": "uyg‘oq",
+     "pronunciation": "[eweyk]",
+     "examples": {
+      "easy": "I am awake."
+     }
+    },
+    {
+     "word": "nightmare",
+     "uzb": "yomon tush",
+     "pronunciation": "[naytmee]",
+     "examples": {
+      "easy": "a bad nightmare"
+     }
+    },
+    {
+     "word": "sleepover",
+     "uzb": "do‘stnikida tunash",
+     "pronunciation": "[sliipouve]",
+     "examples": {
+      "easy": "a fun sleepover"
+     }
+    },
+    {
+     "word": "litre",
+     "uzb": "litr",
+     "pronunciation": "[liite]",
+     "examples": {
+      "easy": "one litre of water"
+     }
+    },
+    {
+     "word": "thirst",
+     "uzb": "chanqoq",
+     "pronunciation": "[thööst]",
+     "examples": {
+      "easy": "a big thirst"
+     }
+    },
+    {
+     "word": "bottle of water",
+     "uzb": "bir shisha suv",
+     "pronunciation": "[botl ov woote]",
+     "examples": {
+      "easy": "a cold bottle of water"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-126",
+   "name": "Lesson 126 - Story - Oh No, Trevor!",
+   "words": [
+    {
+     "word": "mess",
+     "uzb": "tartibsizlik",
+     "pronunciation": "[mes]",
+     "examples": {
+      "easy": "What a mess!"
+     }
+    },
+    {
+     "word": "tin",
+     "uzb": "tunuka quti",
+     "pronunciation": "[tin]",
+     "examples": {
+      "easy": "a green tin"
+     }
+    },
+    {
+     "word": "doll’s house",
+     "uzb": "qo‘g‘irchoq uyi",
+     "pronunciation": "[dolz haus]",
+     "examples": {
+      "easy": "a pink doll’s house"
+     }
+    },
+    {
+     "word": "stain",
+     "uzb": "dog‘",
+     "pronunciation": "[steyn]",
+     "examples": {
+      "easy": "a black stain"
+     }
+    },
+    {
+     "word": "duster",
+     "uzb": "chang artgich",
+     "pronunciation": "[daste]",
+     "examples": {
+      "easy": "a soft duster"
+     }
+    },
+    {
+     "word": "shoe brush",
+     "uzb": "poyabzal cho‘tkasi",
+     "pronunciation": "[shuu brash]",
+     "examples": {
+      "easy": "an old shoe brush"
+     }
+    },
+    {
+     "word": "spotless",
+     "uzb": "top-toza",
+     "pronunciation": "[spotles]",
+     "examples": {
+      "easy": "a spotless room"
+     }
+    },
+    {
+     "word": "accident",
+     "uzb": "baxtsiz hodisa",
+     "pronunciation": "[eksident]",
+     "examples": {
+      "easy": "It was an accident!"
+     }
+    },
+    {
+     "word": "headache",
+     "uzb": "bosh og‘rig‘i",
+     "pronunciation": "[hedeyk]",
+     "examples": {
+      "easy": "a bad headache"
+     }
+    },
+    {
+     "word": "toothache",
+     "uzb": "tish og‘rig‘i",
+     "pronunciation": "[tuutheyk]",
+     "examples": {
+      "easy": "I have a toothache."
+     }
+    },
+    {
+     "word": "stomach",
+     "uzb": "qorin",
+     "pronunciation": "[stamek]",
+     "examples": {
+      "easy": "My stomach hurts."
+     }
+    },
+    {
+     "word": "pain",
+     "uzb": "og‘riq",
+     "pronunciation": "[peyn]",
+     "examples": {
+      "easy": "a strong pain"
+     }
+    },
+    {
+     "word": "sore",
+     "uzb": "og‘riyotgan",
+     "pronunciation": "[soo]",
+     "examples": {
+      "easy": "a sore foot"
+     }
+    },
+    {
+     "word": "tired",
+     "uzb": "charchagan",
+     "pronunciation": "[tayed]",
+     "examples": {
+      "easy": "I feel tired."
+     }
+    },
+    {
+     "word": "matter",
+     "uzb": "muammo",
+     "pronunciation": "[mete]",
+     "examples": {
+      "easy": "What’s the matter?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-127",
+   "name": "Lesson 127 - Dinner Time",
+   "words": [
+    {
+     "word": "carton",
+     "uzb": "karton quti",
+     "pronunciation": "[kaatn]",
+     "examples": {
+      "easy": "a carton of juice"
+     }
+    },
+    {
+     "word": "egg box",
+     "uzb": "tuxum qutisi",
+     "pronunciation": "[eg boks]",
+     "examples": {
+      "easy": "a full egg box"
+     }
+    },
+    {
+     "word": "shopping list",
+     "uzb": "xarid ro‘yxati",
+     "pronunciation": "[shoping list]",
+     "examples": {
+      "easy": "a long shopping list"
+     }
+    },
+    {
+     "word": "freezer",
+     "uzb": "muzlatkich kamerasi",
+     "pronunciation": "[friize]",
+     "examples": {
+      "easy": "a cold freezer"
+     }
+    },
+    {
+     "word": "garlic",
+     "uzb": "sarimsoq",
+     "pronunciation": "[gaalik]",
+     "examples": {
+      "easy": "a lot of garlic"
+     }
+    },
+    {
+     "word": "ginger",
+     "uzb": "zanjabil",
+     "pronunciation": "[jinje]",
+     "examples": {
+      "easy": "ginger tea"
+     }
+    },
+    {
+     "word": "roast chicken",
+     "uzb": "qovurilgan tovuq",
+     "pronunciation": "[roust chiken]",
+     "examples": {
+      "easy": "roast chicken and rice"
+     }
+    },
+    {
+     "word": "raw",
+     "uzb": "xom",
+     "pronunciation": "[roo]",
+     "examples": {
+      "easy": "raw meat"
+     }
+    },
+    {
+     "word": "cooked",
+     "uzb": "pishgan",
+     "pronunciation": "[kukt]",
+     "examples": {
+      "easy": "cooked food"
+     }
+    },
+    {
+     "word": "sore throat",
+     "uzb": "tomoq og‘rig‘i",
+     "pronunciation": "[soo throut]",
+     "examples": {
+      "easy": "I have a sore throat."
+     }
+    },
+    {
+     "word": "runny nose",
+     "uzb": "burun oqishi",
+     "pronunciation": "[rani nouz]",
+     "examples": {
+      "easy": "a red, runny nose"
+     }
+    },
+    {
+     "word": "nosebleed",
+     "uzb": "burun qonashi",
+     "pronunciation": "[nouzbliid]",
+     "examples": {
+      "easy": "He has a nosebleed."
+     }
+    },
+    {
+     "word": "flu",
+     "uzb": "gripp",
+     "pronunciation": "[fluu]",
+     "examples": {
+      "easy": "I have the flu."
+     }
+    },
+    {
+     "word": "hot drink",
+     "uzb": "issiq ichimlik",
+     "pronunciation": "[hot drink]",
+     "examples": {
+      "easy": "have a hot drink"
+     }
+    },
+    {
+     "word": "get well",
+     "uzb": "sog‘aymoq",
+     "pronunciation": "[get wel]",
+     "examples": {
+      "easy": "Get well soon!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-128",
+   "name": "Lesson 128 - Meals of the Day",
+   "words": [
+    {
+     "word": "lunchtime",
+     "uzb": "tushlik vaqti",
+     "pronunciation": "[lanchtaym]",
+     "examples": {
+      "easy": "It’s lunchtime!"
+     }
+    },
+    {
+     "word": "afternoon",
+     "uzb": "tushdan keyin",
+     "pronunciation": "[aaftenuun]",
+     "examples": {
+      "easy": "a warm afternoon"
+     }
+    },
+    {
+     "word": "noon",
+     "uzb": "kunduzgi o‘n ikki",
+     "pronunciation": "[nuun]",
+     "examples": {
+      "easy": "at noon"
+     }
+    },
+    {
+     "word": "midnight",
+     "uzb": "yarim tun",
+     "pronunciation": "[midnayt]",
+     "examples": {
+      "easy": "at midnight"
+     }
+    },
+    {
+     "word": "chocolate cake",
+     "uzb": "shokoladli tort",
+     "pronunciation": "[choklet keyk]",
+     "examples": {
+      "easy": "a big chocolate cake"
+     }
+    },
+    {
+     "word": "packed lunch",
+     "uzb": "uydan olingan tushlik",
+     "pronunciation": "[pekt lanch]",
+     "examples": {
+      "easy": "my packed lunch"
+     }
+    },
+    {
+     "word": "main course",
+     "uzb": "asosiy taom",
+     "pronunciation": "[meyn koos]",
+     "examples": {
+      "easy": "a hot main course"
+     }
+    },
+    {
+     "word": "nurse",
+     "uzb": "hamshira",
+     "pronunciation": "[nöös]",
+     "examples": {
+      "easy": "a kind nurse"
+     }
+    },
+    {
+     "word": "patient",
+     "uzb": "bemor",
+     "pronunciation": "[peyshnt]",
+     "examples": {
+      "easy": "a sick patient"
+     }
+    },
+    {
+     "word": "medicine",
+     "uzb": "dori",
+     "pronunciation": "[medsin]",
+     "examples": {
+      "easy": "take medicine"
+     }
+    },
+    {
+     "word": "pill",
+     "uzb": "tabletka",
+     "pronunciation": "[pil]",
+     "examples": {
+      "easy": "a small pill"
+     }
+    },
+    {
+     "word": "syrup",
+     "uzb": "sirop",
+     "pronunciation": "[sirep]",
+     "examples": {
+      "easy": "a spoon of syrup"
+     }
+    },
+    {
+     "word": "advice",
+     "uzb": "maslahat",
+     "pronunciation": "[edvays]",
+     "examples": {
+      "easy": "good advice"
+     }
+    },
+    {
+     "word": "clinic",
+     "uzb": "klinika",
+     "pronunciation": "[klinik]",
+     "examples": {
+      "easy": "a new clinic"
+     }
+    },
+    {
+     "word": "check-up",
+     "uzb": "tibbiy ko‘rik",
+     "pronunciation": "[chek ap]",
+     "examples": {
+      "easy": "a yearly check-up"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-129",
+   "name": "Lesson 129 - Can I Have Some Bread, Please?",
+   "words": [
+    {
+     "word": "brown bread",
+     "uzb": "qora non",
+     "pronunciation": "[braun bred]",
+     "examples": {
+      "easy": "some brown bread"
+     }
+    },
+    {
+     "word": "placemat",
+     "uzb": "likopcha tagligi",
+     "pronunciation": "[pleysmet]",
+     "examples": {
+      "easy": "a green placemat"
+     }
+    },
+    {
+     "word": "dinner time",
+     "uzb": "kechki ovqat vaqti",
+     "pronunciation": "[dine taym]",
+     "examples": {
+      "easy": "It’s dinner time!"
+     }
+    },
+    {
+     "word": "serve",
+     "uzb": "dasturxonga tortmoq",
+     "pronunciation": "[sööv]",
+     "examples": {
+      "easy": "serve the soup"
+     }
+    },
+    {
+     "word": "salt shaker",
+     "uzb": "tuzdon",
+     "pronunciation": "[soolt sheyke]",
+     "examples": {
+      "easy": "Pass the salt shaker."
+     }
+    },
+    {
+     "word": "serving spoon",
+     "uzb": "katta qoshiq",
+     "pronunciation": "[sööving spuun]",
+     "examples": {
+      "easy": "a big serving spoon"
+     }
+    },
+    {
+     "word": "second helping",
+     "uzb": "ikkinchi likopcha ovqat",
+     "pronunciation": "[sekend helping]",
+     "examples": {
+      "easy": "Can I have a second helping?"
+     }
+    },
+    {
+     "word": "toothpick",
+     "uzb": "tish kovlagich",
+     "pronunciation": "[tuuthpik]",
+     "examples": {
+      "easy": "a wooden toothpick"
+     }
+    },
+    {
+     "word": "pharmacy",
+     "uzb": "dorixona",
+     "pronunciation": "[faamesi]",
+     "examples": {
+      "easy": "a pharmacy near my home"
+     }
+    },
+    {
+     "word": "chemist",
+     "uzb": "dorixonachi",
+     "pronunciation": "[kemist]",
+     "examples": {
+      "easy": "Ask the chemist."
+     }
+    },
+    {
+     "word": "ambulance",
+     "uzb": "tez yordam mashinasi",
+     "pronunciation": "[embyulens]",
+     "examples": {
+      "easy": "a fast ambulance"
+     }
+    },
+    {
+     "word": "emergency",
+     "uzb": "favqulodda holat",
+     "pronunciation": "[imööjensi]",
+     "examples": {
+      "easy": "in an emergency"
+     }
+    },
+    {
+     "word": "first aid",
+     "uzb": "birinchi yordam",
+     "pronunciation": "[fööst eyd]",
+     "examples": {
+      "easy": "a first aid box"
+     }
+    },
+    {
+     "word": "bandage",
+     "uzb": "bint",
+     "pronunciation": "[bendij]",
+     "examples": {
+      "easy": "a white bandage"
+     }
+    },
+    {
+     "word": "crutches",
+     "uzb": "qo‘ltiqtayoqlar",
+     "pronunciation": "[krachiz]",
+     "examples": {
+      "easy": "walk on crutches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-130",
+   "name": "Lesson 130 - Food Bingo",
+   "words": [
+    {
+     "word": "meatballs",
+     "uzb": "go‘shtli kuftalar",
+     "pronunciation": "[miitboolz]",
+     "examples": {
+      "easy": "hot meatballs"
+     }
+    },
+    {
+     "word": "bingo",
+     "uzb": "bingo o‘yini",
+     "pronunciation": "[bingou]",
+     "examples": {
+      "easy": "play bingo"
+     }
+    },
+    {
+     "word": "egg cup",
+     "uzb": "tuxum qadahi",
+     "pronunciation": "[eg kap]",
+     "examples": {
+      "easy": "a blue egg cup"
+     }
+    },
+    {
+     "word": "fried egg",
+     "uzb": "qovurilgan tuxum",
+     "pronunciation": "[frayd eg]",
+     "examples": {
+      "easy": "a hot fried egg"
+     }
+    },
+    {
+     "word": "mashed potato",
+     "uzb": "kartoshka pyuresi",
+     "pronunciation": "[mesht peteytou]",
+     "examples": {
+      "easy": "warm mashed potato"
+     }
+    },
+    {
+     "word": "porridge",
+     "uzb": "bo‘tqa",
+     "pronunciation": "[porij]",
+     "examples": {
+      "easy": "a bowl of porridge"
+     }
+    },
+    {
+     "word": "bun",
+     "uzb": "bulochka",
+     "pronunciation": "[ban]",
+     "examples": {
+      "easy": "a soft bun"
+     }
+    },
+    {
+     "word": "mood",
+     "uzb": "kayfiyat",
+     "pronunciation": "[muud]",
+     "examples": {
+      "easy": "a good mood"
+     }
+    },
+    {
+     "word": "ill",
+     "uzb": "kasal",
+     "pronunciation": "[il]",
+     "examples": {
+      "easy": "She is ill."
+     }
+    },
+    {
+     "word": "weak",
+     "uzb": "kuchsiz",
+     "pronunciation": "[wiik]",
+     "examples": {
+      "easy": "I feel weak."
+     }
+    },
+    {
+     "word": "calm",
+     "uzb": "xotirjam",
+     "pronunciation": "[kaam]",
+     "examples": {
+      "easy": "Stay calm."
+     }
+    },
+    {
+     "word": "bored",
+     "uzb": "zerikkan",
+     "pronunciation": "[bood]",
+     "examples": {
+      "easy": "I am bored."
+     }
+    },
+    {
+     "word": "nervous",
+     "uzb": "hayajonlangan",
+     "pronunciation": "[nööves]",
+     "examples": {
+      "easy": "He is nervous."
+     }
+    },
+    {
+     "word": "lonely",
+     "uzb": "yolg‘iz",
+     "pronunciation": "[lounli]",
+     "examples": {
+      "easy": "I feel lonely."
+     }
+    },
+    {
+     "word": "dizzy",
+     "uzb": "boshi aylangan",
+     "pronunciation": "[dizi]",
+     "examples": {
+      "easy": "I feel dizzy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-131",
+   "name": "Lesson 131 - Sounds and Spelling - CH",
+   "words": [
+    {
+     "word": "bib",
+     "uzb": "bolalar peshbandi",
+     "pronunciation": "[bib]",
+     "examples": {
+      "easy": "a baby’s bib"
+     }
+    },
+    {
+     "word": "fish and chips",
+     "uzb": "baliq va kartoshka fri",
+     "pronunciation": "[fish end chips]",
+     "examples": {
+      "easy": "hot fish and chips"
+     }
+    },
+    {
+     "word": "chop",
+     "uzb": "to‘g‘ramoq",
+     "pronunciation": "[chop]",
+     "examples": {
+      "easy": "chop the carrots"
+     }
+    },
+    {
+     "word": "peck",
+     "uzb": "cho‘qimoq",
+     "pronunciation": "[pek]",
+     "examples": {
+      "easy": "Hens peck the corn."
+     }
+    },
+    {
+     "word": "champion",
+     "uzb": "chempion",
+     "pronunciation": "[champien]",
+     "examples": {
+      "easy": "a chess champion"
+     }
+    },
+    {
+     "word": "lunch break",
+     "uzb": "tushlik tanaffusi",
+     "pronunciation": "[lanch breyk]",
+     "examples": {
+      "easy": "a long lunch break"
+     }
+    },
+    {
+     "word": "should",
+     "uzb": "kerak",
+     "pronunciation": "[shud]",
+     "examples": {
+      "easy": "You should sleep."
+     }
+    },
+    {
+     "word": "shouldn’t",
+     "uzb": "kerak emas",
+     "pronunciation": "[shudnt]",
+     "examples": {
+      "easy": "You shouldn’t shout."
+     }
+    },
+    {
+     "word": "early",
+     "uzb": "erta",
+     "pronunciation": "[ööli]",
+     "examples": {
+      "easy": "get up early"
+     }
+    },
+    {
+     "word": "late",
+     "uzb": "kech",
+     "pronunciation": "[leyt]",
+     "examples": {
+      "easy": "go to bed late"
+     }
+    },
+    {
+     "word": "bad",
+     "uzb": "yomon",
+     "pronunciation": "[bed]",
+     "examples": {
+      "easy": "bad for your teeth"
+     }
+    },
+    {
+     "word": "useful",
+     "uzb": "foydali",
+     "pronunciation": "[yuusfl]",
+     "examples": {
+      "easy": "useful advice"
+     }
+    },
+    {
+     "word": "harmful",
+     "uzb": "zararli",
+     "pronunciation": "[haamfl]",
+     "examples": {
+      "easy": "a harmful habit"
+     }
+    },
+    {
+     "word": "sweets",
+     "uzb": "shirinliklar",
+     "pronunciation": "[swiits]",
+     "examples": {
+      "easy": "too many sweets"
+     }
+    },
+    {
+     "word": "junk food",
+     "uzb": "zararli tez ovqat",
+     "pronunciation": "[jank fuud]",
+     "examples": {
+      "easy": "no junk food"
+     }
+    }
+   ]
+  },
+  {
+   "id": "new-kids-1-lesson-132",
+   "name": "Lesson 132 - The Picnic Story",
+   "words": [
+    {
+     "word": "cake stand",
+     "uzb": "tort tagligi",
+     "pronunciation": "[keyk stend]",
+     "examples": {
+      "easy": "a tall cake stand"
+     }
+    },
+    {
+     "word": "picnic blanket",
+     "uzb": "piknik ko‘rpachasi",
+     "pronunciation": "[piknik blenkit]",
+     "examples": {
+      "easy": "a red picnic blanket"
+     }
+    },
+    {
+     "word": "any",
+     "uzb": "biror, hech qanday",
+     "pronunciation": "[eni]",
+     "examples": {
+      "easy": "Is there any cake?"
+     }
+    },
+    {
+     "word": "whipped cream",
+     "uzb": "ko‘pirtirilgan qaymoq",
+     "pronunciation": "[wipt kriim]",
+     "examples": {
+      "easy": "whipped cream on the cake"
+     }
+    },
+    {
+     "word": "sprinkles",
+     "uzb": "shirin sepki",
+     "pronunciation": "[sprinklz]",
+     "examples": {
+      "easy": "colourful sprinkles"
+     }
+    },
+    {
+     "word": "leftovers",
+     "uzb": "qolgan ovqat",
+     "pronunciation": "[leftouvez]",
+     "examples": {
+      "easy": "eat the leftovers"
+     }
+    },
+    {
+     "word": "steak",
+     "uzb": "stek (go‘sht)",
+     "pronunciation": "[steyk]",
+     "examples": {
+      "easy": "a big steak"
+     }
+    },
+    {
+     "word": "wasp",
+     "uzb": "ari (sariq)",
+     "pronunciation": "[wosp]",
+     "examples": {
+      "easy": "a small wasp"
+     }
+    },
+    {
+     "word": "habit",
+     "uzb": "odat",
+     "pronunciation": "[hebit]",
+     "examples": {
+      "easy": "a good habit"
+     }
+    },
+    {
+     "word": "active",
+     "uzb": "faol",
+     "pronunciation": "[ektiv]",
+     "examples": {
+      "easy": "Be active!"
+     }
+    },
+    {
+     "word": "relax",
+     "uzb": "dam olmoq",
+     "pronunciation": "[rileks]",
+     "examples": {
+      "easy": "relax at home"
+     }
+    },
+    {
+     "word": "fresh air",
+     "uzb": "toza havo",
+     "pronunciation": "[fresh ee]",
+     "examples": {
+      "easy": "walk in the fresh air"
+     }
+    },
+    {
+     "word": "lifestyle",
+     "uzb": "turmush tarzi",
+     "pronunciation": "[layfstayl]",
+     "examples": {
+      "easy": "a healthy lifestyle"
+     }
+    },
+    {
+     "word": "target",
+     "uzb": "nishon, maqsad",
+     "pronunciation": "[taagit]",
+     "examples": {
+      "easy": "my new target"
+     }
+    },
+    {
+     "word": "improve",
+     "uzb": "yaxshilamoq",
+     "pronunciation": "[impruuv]",
+     "examples": {
+      "easy": "improve my health"
+     }
+    }
+   ]
+  }
+ ]
+}
