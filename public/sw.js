@@ -4,7 +4,7 @@
    - Other files (pictures, scripts, word lists, fonts, PDF tools) are
      served from the cache and refreshed in the background.
    - /api/ calls (AI import, Telegram, cloud sync) always go to the network. */
-const VERSION = 'lexigo-v4';
+const VERSION = 'lexigo-v6';
 const CORE = [
   '/', '/index.html', '/legacy/lexigo.html', '/legacy/lexify-promo.js', '/legacy/lexify-qr.svg', '/legacy/lexify-icon.png',
   '/site.webmanifest', '/favicon.ico', '/favicon-32.png', '/icon-192.png', '/icon-512.png', '/apple-touch-icon.png',
