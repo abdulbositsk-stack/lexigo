@@ -3217,9 +3217,9 @@
   #sec-quiz .step-dot { width: 14px; height: 14px; border-width: 2px; }
   #sec-quiz .step-dot.current { transform: scale(1.25); box-shadow: 0 0 0 4px rgba(47,91,255,.18); }
 
-  #sec-quiz .word-card { min-height: clamp(260px, 42vh, 560px); padding: 52px 40px 30px; border-radius: 32px; margin-bottom: 8px; }
+  #sec-quiz .word-card { min-height: 260px; padding: 46px 32px 26px; border-radius: 28px; margin-bottom: 8px; }
   #sec-quiz .word-num { font-size: 14px; top: 22px; color: #52607e; }
-  #sec-quiz .word-front { font-size: clamp(64px, min(8.5vw, 14vh), 150px); line-height: 1.02; letter-spacing: -0.025em; }
+  #sec-quiz .word-front { font-size: clamp(56px, min(6.5vw, 10vh), 120px); line-height: 1.02; letter-spacing: -0.025em; }
   #sec-quiz .word-front-row { gap: 22px; margin-bottom: 14px; }
   #sec-quiz .btn-speak { width: 64px; height: 64px; font-size: 30px; }
   #sec-quiz .kids-phon { font-size: clamp(20px, 1.8vw, 30px); color: #52607e; }
@@ -3234,53 +3234,12 @@
   #sec-quiz .awa-block-label, #sec-quiz .awa-label { font-size: 13px; }
   #sec-quiz .awa-facet-btn { font-size: 19px; padding: 14px 26px; min-height: 56px; }
 
-  /* The two marking buttons: solid, big and far apart, so a wrong click is unlikely. */
-  #sec-quiz .mark-row { gap: 28px; padding: 14px 0 4px; }
-  #sec-quiz .mark-row .btn-danger,
-  #sec-quiz .mark-row .btn-success {
-    min-width: clamp(220px, 20vw, 320px); min-height: clamp(64px, 9vh, 88px); padding: 0 36px;
-    font-size: clamp(24px, 2vw, 32px); font-weight: 800; border-radius: 22px;
-    color: #fff; border: 0; letter-spacing: .01em;
-    display: inline-flex; align-items: center; justify-content: center; gap: 14px;
-    transition: transform .12s ease, box-shadow .12s ease, filter .12s ease;
-  }
-  #sec-quiz .mark-row .btn-danger  { background: #d93b3b; box-shadow: 0 6px 0 #a82626, 0 14px 30px rgba(217,59,59,.28); }
-  #sec-quiz .mark-row .btn-success { background: #17935a; box-shadow: 0 6px 0 #0f6d41, 0 14px 30px rgba(23,147,90,.28); }
-  #sec-quiz .mark-row .btn-danger:hover, #sec-quiz .mark-row .btn-success:hover { filter: brightness(1.06); transform: translateY(-2px); }
-  #sec-quiz .mark-row .btn-danger:active, #sec-quiz .mark-row .btn-success:active { transform: translateY(4px); box-shadow: 0 2px 0 rgba(0,0,0,.25); }
-  #sec-quiz .mark-row .btn-danger:focus-visible, #sec-quiz .mark-row .btn-success:focus-visible { outline: 4px solid #2f5bff; outline-offset: 4px; }
-  /* Which arrow key does what, printed on the button itself. */
-  #sec-quiz .mark-row .btn-danger::before, #sec-quiz .mark-row .btn-success::before {
-    font-size: 15px; font-weight: 800; line-height: 1; padding: 6px 9px; border-radius: 8px;
-    background: rgba(255,255,255,.22); color: #fff; font-family: 'Inter', system-ui, sans-serif;
-  }
-  #sec-quiz .mark-row .btn-danger::before { content: "\2190"; }
-  #sec-quiz .mark-row .btn-success::before { content: "\2192"; order: 2; }
-}
-/* Wide screens: Wrong sits left of the word and Correct sits right, like the arrow keys.
-   This keeps the word and both buttons on one screen, even on a 768px-tall projector. */
-@media (min-width: 1100px) {
-  #sec-quiz #quizWords { display: grid; grid-template-columns: minmax(150px, 190px) minmax(0, 1fr) minmax(150px, 190px); gap: 22px; align-items: stretch; }
-  #sec-quiz #quizWords > .word-card { grid-column: 2; grid-row: 1; margin-bottom: 0; }
-  #sec-quiz #quizWords > .mark-row { display: contents; }
-  #sec-quiz #quizWords .mark-row .btn-danger { grid-column: 1; grid-row: 1; }
-  #sec-quiz #quizWords .mark-row .btn-success { grid-column: 3; grid-row: 1; }
-  #sec-quiz #quizWords .mark-row .btn-danger,
-  #sec-quiz #quizWords .mark-row .btn-success {
-    min-width: 0; width: 100%; min-height: 0; padding: 20px 12px; flex-direction: column; gap: 16px;
-    font-size: clamp(24px, 1.9vw, 34px); border-radius: 28px;
-  }
-  #sec-quiz #quizWords .mark-row .btn-success::before { order: 0; }
-  #sec-quiz #quizWords .mark-row .btn-danger::before, #sec-quiz #quizWords .mark-row .btn-success::before { font-size: 22px; padding: 10px 14px; border-radius: 12px; }
-  #sec-quiz #quizWords > .mark-row > :not(.btn-danger):not(.btn-success) { grid-column: 1 / -1; justify-self: center; }
 }
 @media (min-width: 900px) {
   #sec-quiz .quiz-footer { gap: 12px; margin-top: 18px; }
   #sec-quiz .quiz-footer .btn-sm { min-height: 50px; padding: 0 22px; font-size: 16px; border-radius: 14px; }
   #sec-quiz .quiz-keys-hint { font-size: 14px; color: #3f4b66; opacity: 1; margin-top: 12px; }
 }
-@media (hover: none) { #sec-quiz .mark-row .btn-danger::before, #sec-quiz .mark-row .btn-success::before { display: none; } }
-@media (prefers-reduced-motion: reduce) { #sec-quiz .mark-row .btn-danger, #sec-quiz .mark-row .btn-success { transition: none; } }
 /* ===== Dars tab: two numbered steps, then the big start button =====
    Step 1 is choosing the words, step 2 is picking a student. They really are a
    sequence, so they get numbers; everything else on the tab stays quiet. */
