@@ -3219,7 +3219,7 @@
 
   #sec-quiz .word-card { min-height: 260px; padding: 46px 32px 26px; border-radius: 28px; margin-bottom: 8px; }
   #sec-quiz .word-num { font-size: 14px; top: 22px; color: #52607e; }
-  #sec-quiz .word-front { font-size: clamp(56px, min(6.5vw, 10vh), 120px); line-height: 1.02; letter-spacing: -0.025em; }
+  #sec-quiz .word-front { white-space: nowrap; font-size: calc(clamp(56px, min(6.5vw, 10vh), 120px) * var(--lg-fit, 1)); line-height: 1.02; letter-spacing: -0.025em; }
   #sec-quiz .word-front-row { gap: 22px; margin-bottom: 14px; }
   #sec-quiz .btn-speak { width: 64px; height: 64px; font-size: 30px; }
   #sec-quiz .kids-phon { font-size: clamp(20px, 1.8vw, 30px); color: #52607e; }
@@ -3346,6 +3346,12 @@ body.adult-mode .lxp-card .lxp-x { color: #aeb8d3; }
   .class-bar-name { font-size: 16px !important; flex: 1 1 auto; }
   .class-bar > .btn-sm { padding: 8px 10px !important; font-size: 13px !important; white-space: nowrap; min-height: 38px; }
 }
+
+/* Quiz marking buttons: the original look, one size up. */
+#sec-quiz .mark-row { gap: 18px; padding-top: 16px; }
+#sec-quiz .mark-row .btn-danger, #sec-quiz .mark-row .btn-success { font-size: 24px; padding: 16px 46px; min-width: 170px; border-radius: 16px; }
+@media (max-width: 560px) { #sec-quiz .mark-row .btn-danger, #sec-quiz .mark-row .btn-success { font-size: 20px; padding: 13px 24px; min-width: 0; flex: 1; } }
+#sec-quiz .awa-word { white-space: nowrap; }
 </style>
 
 <body>
@@ -18175,6 +18181,21 @@ function qwqRender() {
   if (typeof f === 'function') window.renderVocabSummary = function () { var r = f.apply(this, arguments); flag(); return r; };
   var g = window.showSection;
   if (typeof g === 'function') window.showSection = function () { var r = g.apply(this, arguments); flag(); return r; };
+  // Long words (more than 8 letters) get smaller so they always fit on one line.
+  function fitWord() {
+    document.querySelectorAll('#sec-quiz .word-front, #sec-quiz .awa-word').forEach(function (el) {
+      el.style.removeProperty('--lg-fit'); el.style.fontSize = '';
+      var n = (el.textContent || '').trim().length;
+      if (n > 8) el.style.setProperty('--lg-fit', String(Math.max(0.4, 8 / n)));
+      var box = el.closest('.word-card') || el.parentElement, max = box ? box.clientWidth - 160 : 0, guard = 0;
+      while (max > 0 && el.scrollWidth > max && guard++ < 30) {
+        el.style.fontSize = (parseFloat(getComputedStyle(el).fontSize) * 0.94) + 'px';
+      }
+    });
+  }
+  var rq = window.renderQuiz;
+  if (typeof rq === 'function') window.renderQuiz = function () { var r = rq.apply(this, arguments); try { fitWord(); } catch (e) {} return r; };
+  window.addEventListener('resize', function () { try { fitWord(); } catch (e) {} });
   flag();
 })();
 </script>
